@@ -22,7 +22,7 @@ function Test-IsBlankLine {
     return [string]::IsNullOrWhiteSpace($Line)
 }
 
-function Fix-HeadingSpacing {
+function Update-HeadingSpacing {
     param(
         [string[]]$Lines
     )
@@ -72,9 +72,9 @@ if (Test-Path -Path $Path -PathType Leaf) {
 }
 else {
     $searchOptions = @{
-        Path = $Path
+        Path   = $Path
         Filter = '*.md'
-        File = $true
+        File   = $true
     }
 
     if ($Recurse) {
@@ -86,7 +86,7 @@ else {
 
 foreach ($file in $files) {
     $original = Get-Content -Path $file.FullName
-    $updated = Fix-HeadingSpacing -Lines $original
+    $updated = Update-HeadingSpacing -Lines $original
 
     if (($original -join "`n") -ne ($updated -join "`n")) {
         Set-Content -Path $file.FullName -Value $updated -Encoding utf8
