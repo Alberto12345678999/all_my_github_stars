@@ -592,7 +592,7 @@ Volt (VPhysics Jolt) is a replacement physics module for the Source Engine.
 C++
 robotboy655/gmod-animations
 ⭐ 86
-Source files for Garry's Mod's player model animations and view model hands, automatically exported from https://code.google.com/p/gmod-animations
+Source files for Garry's Mod's player model animations and view model hands, automatically exported from <https://code.google.com/p/gmod-animations>
 Batchfile
 handsomematt/freeking
 ⭐ 1
@@ -924,7 +924,7 @@ No description available
 Python
 twhl-community/halflife-unified-sdk-assets
 ⭐ 11
-Asset sources for the Half-Life Unified SDK. See https://github.com/twhl-community/halflife-unified-sdk
+Asset sources for the Half-Life Unified SDK. See <https://github.com/twhl-community/halflife-unified-sdk>
 Batchfile
 twhl-community/VHLT-V34
 ⭐ 19
@@ -936,7 +936,7 @@ Contains the source code for the Half-Life 1 SDK as a series of commits chronicl
 C++
 sm64-port/sm64-port
 ⭐ 1.2k
-A port of https://www.github.com/n64decomp/sm64 for modern devices.
+A port of <https://www.github.com/n64decomp/sm64> for modern devices.
 C
 sm64-port/sm64_3ds
 ⭐ 216
@@ -2150,7 +2150,7 @@ No description available
 C
 LaroldsJubilantJunkyard/space-invaders-gameboy
 ⭐ 9
-Remaking Space Invaders for the gameboy, from scratch. Using GBDK 2020. Tutorial here: https://laroldsjubilantjunkyard.com/tutorials/recreating-gameboy-games/space-invaders/
+Remaking Space Invaders for the gameboy, from scratch. Using GBDK 2020. Tutorial here: <https://laroldsjubilantjunkyard.com/tutorials/recreating-gameboy-games/space-invaders/>
 C
 2d
 game
@@ -2340,7 +2340,7 @@ game
 ide
 AntonioND/nitro-engine
 ⭐ 234
-3D engine for the Nintendo DS. Now in Codeberg. https://codeberg.org/SkyLyrac/nitro-engine
+3D engine for the Nintendo DS. Now in Codeberg. <https://codeberg.org/SkyLyrac/nitro-engine>
 C
 3d-engine
 blocksds
@@ -2662,7 +2662,7 @@ A modification of the SMS engine to provide nifty features like audio streaming,
 C++
 DotKuribo/llvm-project
 ⭐ 4
-The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Note: the repository does not accept github pull requests at this moment. Please submit your patches at http://reviews.llvm.org.
+The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Note: the repository does not accept github pull requests at this moment. Please submit your patches at <http://reviews.llvm.org>.
 ilazoja/BrawlStageModule
 ⭐ 5
 Experimental C++ reimplementation of Super Smash Bros. Brawl stage module (.rel) files
@@ -2791,7 +2791,7 @@ Sequenced music editor for first-party N64 games
 C++
 Kingcom/armips
 ⭐ 395
-An assembler for various ARM and MIPS platforms. Builds available at http://buildbot.orphis.net/armips/
+An assembler for various ARM and MIPS platforms. Builds available at <http://buildbot.orphis.net/armips/>
 C++
 phoboslab/pl_mpeg
 ⭐ 922
@@ -2836,7 +2836,7 @@ A Visual Studio Code extension that provides formatting with the use of ClangFor
 TypeScript
 CodeZombieCH/vscode-gitignore
 ⭐ 87
-A simple extension for Visual Studio Code that lets you pull .gitignore files from the https://github.com/github/gitignore repository
+A simple extension for Visual Studio Code that lets you pull .gitignore files from the <https://github.com/github/gitignore> repository
 TypeScript
 extension
 gitignore
@@ -3127,7 +3127,7 @@ A menu with custom functionality.
 C++
 ermaccer/RockstarAudioTool
 ⭐ 16
-A tool to edit SFX.RAW/SDT from R* games.
+A tool to edit SFX.RAW/SDT from R*games.
 C++
 ermaccer/Manhunt.AudioFix
 ⭐ 18
@@ -3668,7 +3668,7 @@ CodeWarrior C++ symbol demangler
 Rust
 CelestialAmber/GC-Wii-Decomp-Splitting-Guide
 ⭐ 3
-https://celestialamber.github.io/GC-Wii-Decomp-Splitting-Guide/
+<https://celestialamber.github.io/GC-Wii-Decomp-Splitting-Guide/>
 Unity-Technologies/2d-techdemos
 ⭐ 994
 Tech Demos for Unity 2D Features
@@ -3683,7 +3683,7 @@ nintendo-ds-homebrew
 nintendo-dsi
 blocksds/dswifi
 ⭐ 14
-WiFi library for Nintendo DS and Nintendo DSi with NiFi (local multiplayer) support. https://codeberg.org/blocksds/dswifi
+WiFi library for Nintendo DS and Nintendo DSi with NiFi (local multiplayer) support. <https://codeberg.org/blocksds/dswifi>
 C
 blocksds
 nintendo-ds
@@ -3696,7 +3696,7 @@ Texture Packer for Game Development Using MaxRects Algorithm
 C
 blocksds/libteak
 ⭐ 3
-Library to develop applications for the Teak DSP of the DSi and 3DS. https://codeberg.org/blocksds/libteak
+Library to develop applications for the Teak DSP of the DSi and 3DS. <https://codeberg.org/blocksds/libteak>
 CSS
 blocksds
 nintendo-ds-homebrew
@@ -3707,7 +3707,7 @@ CMake based toolchain for GBA homebrew development
 CMake
 blocksds/grit
 ⭐ 5
-Graphics conversion tool for GameBoy Advance and Nintendo DS. https://codeberg.org/blocksds/grit
+Graphics conversion tool for GameBoy Advance and Nintendo DS. <https://codeberg.org/blocksds/grit>
 C
 blocksds
 nintendo-ds
@@ -3716,7 +3716,7 @@ nintendo-dsi
 nintendo-gba
 blocksds/maxmod
 ⭐ 14
-Audio library for GameBoy Advance and Nintendo DS that can play module songs and sound effects. https://codeberg.org/blocksds/maxmod
+Audio library for GameBoy Advance and Nintendo DS that can play module songs and sound effects. <https://codeberg.org/blocksds/maxmod>
 C
 blocksds
 module-player
@@ -3725,7 +3725,7 @@ nintendo-ds-homebrew
 nintendo-gba
 blocksds/sdk
 ⭐ 232
-Free and Open Source SDK to develop applications for the Nintendo DS and DSi. https://codeberg.org/blocksds/sdk
+Free and Open Source SDK to develop applications for the Nintendo DS and DSi. <https://codeberg.org/blocksds/sdk>
 C
 blocksds
 nintendo-ds
@@ -3741,7 +3741,7 @@ nintendo-ds-homebrew
 nintendo-dsi
 blocksds/libnds
 ⭐ 65
-Development library for Nintendo DS and DSi. https://codeberg.org/blocksds/libnds
+Development library for Nintendo DS and DSi. <https://codeberg.org/blocksds/libnds>
 C
 blocksds
 nintendo-ds
@@ -4744,7 +4744,7 @@ VisualScript as a Godot Engine c++ module
 C++
 godotengine/godot-build-scripts
 ⭐ 107
-Build scripts used for official Godot Engine builds with https://github.com/godotengine/build-containers
+Build scripts used for official Godot Engine builds with <https://github.com/godotengine/build-containers>
 Shell
 chriskempson/base16
 ⭐ 902
@@ -4849,7 +4849,7 @@ WIP Banjo Tooie Decompilation w/ Splat
 C
 inkscape/inkscape
 ⭐ 3.2k
-Project Website: https://inkscape.org - Code Repository: https://gitlab.com/inkscape/inkscape - Draw freely. 🖌
+Project Website: <https://inkscape.org> - Code Repository: <https://gitlab.com/inkscape/inkscape> - Draw freely. 🖌
 dtlindsey/bifrost-dl-core
 ⭐ 76
 bifrost nodes and helper scripts
@@ -4888,7 +4888,7 @@ doldecomp/assets
 Static web assets for doldecomp projects.
 GNOME/gimp
 ⭐ 6.0k
-Read-only mirror of https://gitlab.gnome.org/GNOME/gimp
+Read-only mirror of <https://gitlab.gnome.org/GNOME/gimp>
 C
 Unity-Technologies/NavMeshComponents
 ⭐ 3.1k
@@ -5064,7 +5064,7 @@ Decompilation of the Peach's Castle Tech Demo
 Assembly
 criticalfault/JavaDragonQuest1
 ⭐ 14
-Dragon Quest 1 / Dragon Warrior 1 implemented in java 8 using only standard libraries (java 2D, AWT, Swing & Java Sound API) so no external libraries required. Video: https://youtu.be/EjklKCcPskg
+Dragon Quest 1 / Dragon Warrior 1 implemented in java 8 using only standard libraries (java 2D, AWT, Swing & Java Sound API) so no external libraries required. Video: <https://youtu.be/EjklKCcPskg>
 ntsc-rs/ntsc-rs
 ⭐ 1.6k
 Free, open-source VHS effect. Standalone application + plugin (After Effects, Premiere, and OpenFX).
@@ -6022,7 +6022,7 @@ A very, very fast 2D/3D grid Wave Function Collapse solver
 Rust
 RootCubed/nsmbw-symbols
 ⭐ 2
-Collection of NSMBW symbols, hosted at https://rootcubed.dev/nsmbw-symbols
+Collection of NSMBW symbols, hosted at <https://rootcubed.dev/nsmbw-symbols>
 JavaScript
 NSMBW-Community/NSMBW-Decomp
 ⭐ 92
@@ -6523,15 +6523,15 @@ adding Irix (and, to a lesser extent, Solaris) userland emulation to QEMU
 C
 n64decomp/banjo-kazooie
 ⭐ 618
-A decompilation of Banjo Kazooie. (MIRROR of https://gitlab.com/banjo.decomp/banjo-kazooie)
+A decompilation of Banjo Kazooie. (MIRROR of <https://gitlab.com/banjo.decomp/banjo-kazooie>)
 C
 n64decomp/007
 ⭐ 506
-A decompilation of Goldeneye 007 brought to you by a bunch of clever folks. (MIRROR of https://gitlab.com/kholdfuzion/goldeneye_src)
+A decompilation of Goldeneye 007 brought to you by a bunch of clever folks. (MIRROR of <https://gitlab.com/kholdfuzion/goldeneye_src>)
 C
 n64decomp/perfect_dark
 ⭐ 783
-A decompilation of Perfect Dark. (MIRROR of https://gitlab.com/ryandwyer/perfect-dark)
+A decompilation of Perfect Dark. (MIRROR of <https://gitlab.com/ryandwyer/perfect-dark>)
 C
 n64decomp/ido
 ⭐ 36
@@ -6622,7 +6622,7 @@ reverse-engineering
 software-analysis
 sm64pc/sm64ex
 ⭐ 1.8k
-Fork of https://github.com/sm64-port/sm64-port with additional features.
+Fork of <https://github.com/sm64-port/sm64-port> with additional features.
 C
 rizsotto/Bear
 ⭐ 6.2k
