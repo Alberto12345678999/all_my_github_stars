@@ -28,7 +28,7 @@
 
 ### ⭐ 660
 
-#### A library that helps tokenize text using Text Mate grammars.
+#### A library that helps tokenize text using Text Mate grammars
 
 ##### TypeScript
 
@@ -82,15 +82,15 @@
 
 #### A collection of various awesome lists for hackers, pentesters and security researchers
 
-###### android
+##### android
 
-###### awesome
+##### awesome
 
-###### bug-bounty
+##### bug-bounty
 
-###### fuzzing
+##### fuzzing
 
-###### hacking
+##### hacking
 
 ## practical-tutorials/project-based-learning
 
@@ -98,21 +98,21 @@
 
 #### Curated list of project-based tutorials
 
-###### beginner-project
+##### beginner-project
 
-###### cpp
+##### cpp
 
-###### golang
+##### golang
 
-###### javascript
+##### javascript
 
-###### project
+##### project
 
 ## x64dbg/x64dbg
 
 ### ⭐ 47.8k
 
-#### An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.
+#### An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis
 
 ##### C++
 
@@ -152,7 +152,7 @@
 
 ### ⭐ 8
 
-#### Repository for TomHarte-style tests for Hitachi SH4 variant found in the Dreamcast, made from Reicast's interpreter.
+#### Repository for TomHarte-style tests for Hitachi SH4 variant found in the Dreamcast, made from Reicast's interpreter
 
 ##### Python
 
@@ -160,7 +160,7 @@
 
 ### ⭐ 11
 
-#### A language-agnostic JSON-encoded instruction-by-instruction test suite for the 65816 that includes bus activity.
+#### A language-agnostic JSON-encoded instruction-by-instruction test suite for the 65816 that includes bus activity
 
 ## SingleStepTests/z80
 
@@ -180,23 +180,23 @@
 
 ### ⭐ 72
 
-#### A language-agnostic JSON-encoded instruction-by-instruction test suite for the 65[c]02 that includes bus activity.
+#### A language-agnostic JSON-encoded instruction-by-instruction test suite for the 65[c]02 that includes bus activity
 
-###### 6502
+##### 6502
 
-###### 65c02
+##### 65c02
 
-###### 65c02-emulation
+##### 65c02-emulation
 
-###### test
+##### test
 
-###### unit-testing
+##### unit-testing
 
 ## SingleStepTests/m68000
 
 ### ⭐ 38
 
-#### Repository for TomHarte-style JSON tests for the Motorola 68000. Generated using the microcoded core in MAME.
+#### Repository for TomHarte-style JSON tests for the Motorola 68000. Generated using the microcoded core in MAME
 
 ##### Python
 
@@ -362,7 +362,7 @@
 
 ### ⭐ 18
 
-#### A platforming demo for the NES wirtten in 6502 assembly!
+#### A platforming demo for the NES wirtten in 6502 assembly
 
 ##### Assembly
 
@@ -398,7 +398,7 @@
 
 ### ⭐ 36
 
-#### An infinite runner NES game!
+#### An infinite runner NES game
 
 ##### Assembly
 
@@ -430,7 +430,7 @@
 
 ### ⭐ 24
 
-#### A Lua Script for the Mesen NES emulator. Displays APU activity in realtime during gameplay.
+#### A Lua Script for the Mesen NES emulator. Displays APU activity in realtime during gameplay
 
 ##### Lua
 
@@ -438,7 +438,7 @@
 
 ### ⭐ 33
 
-#### An emulator for Ricoh 2A03-based systems! Runs in the browser and natively on desktop.
+#### An emulator for Ricoh 2A03-based systems! Runs in the browser and natively on desktop
 
 ##### Rust
 
@@ -472,7 +472,7 @@
 
 ### ⭐ 1.1k
 
-#### The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries.
+#### The development kit for over a hundred z80 family machines - c compiler, assembler, linker, libraries
 
 ##### Assembly
 
@@ -590,7 +590,7 @@
 
 ### ⭐ 1.1k
 
-#### Subtly change the color of your Visual Studio Code workspace. Ideal when you have multiple VS Code instances, use VS Live Share, or use VS Code's Remote features, and you want to quickly identify your editor.
+#### Subtly change the color of your Visual Studio Code workspace. Ideal when you have multiple VS Code instances, use VS Live Share, or use VS Code's Remote features, and you want to quickly identify your editor
 
 ##### TypeScript
 
@@ -608,7 +608,7 @@
 
 ### ⭐ 17
 
-#### Volt (VPhysics Jolt) is a replacement physics module for the Source Engine.
+#### Volt (VPhysics Jolt) is a replacement physics module for the Source Engine
 
 ##### C++
 
@@ -634,7 +634,7 @@
 
 ### ⭐ 141
 
-#### A repository of common bits for compilation projects based on Garry's Mod.
+#### A repository of common bits for compilation projects based on Garry's Mod
 
 ##### C++
 
@@ -652,7 +652,7 @@
 
 ### ⭐ 143
 
-#### A library that contains many functions and some optimizations and bug fixes for gmod.
+#### A library that contains many functions and some optimizations and bug fixes for gmod
 
 ##### Rich Text Format
 
@@ -680,15 +680,15 @@
 
 ### ⭐ 3
 
-#### Experimental Sonic Adventure (DX) model viewer.
+#### Experimental Sonic Adventure (DX) model viewer
 
-##### C#
+##### C-Sharp
 
 ## michael-fadely/sadx-dc-lighting
 
 ### ⭐ 47
 
-#### Sonic Adventure 1 palette lighting for SADX PC.
+#### Sonic Adventure 1 palette lighting for SADX PC
 
 ##### C++
 
@@ -726,7 +726,7 @@
 
 ### ⭐ 67
 
-#### A library with various features for Gmod.
+#### A library with various features for Gmod
 
 ##### Lua
 
@@ -748,7 +748,7 @@
 
 ### ⭐ 28
 
-#### RTX for Garry's Mod.
+#### RTX for Garry's Mod
 
 ##### C++
 
@@ -766,13 +766,13 @@
 
 #### Easily Install, Configure and Mod Garry's Mod w/ RTX Remix
 
-##### C#
+##### C-Sharp
 
 ## Xenthio/Snake-NES
 
 ### ⭐ 4
 
-#### Snake for NES. Made in C.
+#### Snake for NES. Made in C
 
 ##### C
 
@@ -780,9 +780,9 @@
 
 ### ⭐ 637
 
-#### A Unity extension tool for inspector enhancement and data serialization.
+#### A Unity extension tool for inspector enhancement and data serialization
 
-##### C#
+##### C-Sharp
 
 ###### unity
 
@@ -806,7 +806,7 @@
 
 ### ⭐ 4.5k
 
-#### A curated list of quality Lua packages and resources.
+#### A curated list of quality Lua packages and resources
 
 ## bluisblu/simpsons-wii
 
@@ -852,7 +852,7 @@
 
 ### ⭐ 1.4k
 
-#### A cross-platform, top-down 2D space shooter written in C using only platform libraries.
+#### A cross-platform, top-down 2D space shooter written in C using only platform libraries
 
 ##### C
 
@@ -888,7 +888,7 @@
 
 ### ⭐ 827
 
-#### Disassembler focused on comprehensive rust support.
+#### Disassembler focused on comprehensive rust support
 
 ##### Rust
 
@@ -954,7 +954,7 @@
 
 ### ⭐ 7
 
-#### Hoverboards addon for Garry's Mod.
+#### Hoverboards addon for Garry's Mod
 
 ##### Lua
 
@@ -972,7 +972,7 @@
 
 ### ⭐ 172
 
-#### A Lua powered ( No HTML ) main menu for Garry's Mod.
+#### A Lua powered ( No HTML ) main menu for Garry's Mod
 
 ##### Lua
 
@@ -980,7 +980,7 @@
 
 ### ⭐ 18
 
-#### Small addons/mods created by me for the game Garry's Mod.
+#### Small addons/mods created by me for the game Garry's Mod
 
 ##### Lua
 
@@ -1050,7 +1050,7 @@
 
 #### A map exploration game for s&box
 
-##### C#
+##### C-Sharp
 
 ## Facepunch/gmod-module-base
 
@@ -1066,7 +1066,7 @@
 
 #### s&box is a modern game engine, built on Valve's Source 2 and the latest .NET technology, it provides a modern intuitive editor for creating games
 
-##### C#
+##### C-Sharp
 
 ###### gamedev
 
@@ -1124,7 +1124,7 @@
 
 ### ⭐ 39
 
-#### Scrapes the Garry's Mod Wiki in order to build Lua Language Server comments that will provide IDE suggestions and autocompletion.
+#### Scrapes the Garry's Mod Wiki in order to build Lua Language Server comments that will provide IDE suggestions and autocompletion
 
 ##### TypeScript
 
@@ -1150,7 +1150,7 @@
 
 ### ⭐ 608
 
-#### The Peacock Project is a HITMAN™ World of Assassination trilogy server replacement.
+#### The Peacock Project is a HITMAN™ World of Assassination trilogy server replacement
 
 ##### TypeScript
 
@@ -1176,7 +1176,7 @@
 
 ### ⭐ 1.4k
 
-#### Volt (VPhysics Jolt) is a replacement physics module for the Source Engine.
+#### Volt (VPhysics Jolt) is a replacement physics module for the Source Engine
 
 ##### C++
 
@@ -1230,7 +1230,7 @@
 
 #### The Legend of Zelda: Breath of the Wild - Editor
 
-##### C#
+##### C-Sharp
 
 ###### botw
 
@@ -1248,7 +1248,7 @@
 
 #### The Legend of Zelda: Breath of the Wild - Class Library
 
-##### C#
+##### C-Sharp
 
 ###### botw
 
@@ -1266,7 +1266,7 @@
 
 #### The Legend of Zelda: Breath of the Wild - Modding Documentation and Tools
 
-##### C#
+##### C-Sharp
 
 ###### botw
 
@@ -1282,9 +1282,9 @@
 
 ### ⭐ 1
 
-#### This is a collection of common framework elements used by various Wind Waker tools providing a common repository for math libraries, WPF extensions, etc.
+#### This is a collection of common framework elements used by various Wind Waker tools providing a common repository for math libraries, WPF extensions, etc
 
-##### C#
+##### C-Sharp
 
 ## LagoLunatic/DSVania_C_Hacking
 
@@ -1352,7 +1352,7 @@
 
 ### ⭐ 655
 
-#### CLI tool for extracting images and sounds from visual novels.
+#### CLI tool for extracting images and sounds from visual novels
 
 ##### C++
 
@@ -1360,7 +1360,7 @@
 
 ### ⭐ 9
 
-#### A Python library for reading and writing the memory of an emulated game in Dolphin.
+#### A Python library for reading and writing the memory of an emulated game in Dolphin
 
 ##### Python
 
@@ -1430,7 +1430,7 @@
 
 ### ⭐ 108
 
-#### A fork of loopy's ASM6, a 6502 assembler.
+#### A fork of loopy's ASM6, a 6502 assembler
 
 ##### C
 
@@ -1470,7 +1470,7 @@
 
 ### ⭐ 13
 
-#### happy birthday tcrf!
+#### happy birthday tcrf
 
 ##### Assembly
 
@@ -1478,7 +1478,7 @@
 
 ### ⭐ 39
 
-#### GGSound: A lightweight sound engine for your NES homebrew game.
+#### GGSound: A lightweight sound engine for your NES homebrew game
 
 ##### Assembly
 
@@ -1552,7 +1552,7 @@
 
 ### ⭐ 173
 
-#### Pokémon Red/Blue overhauled with full GBC support. Made by FroggestSpirit, Drenn, and dannye. Also check out the crysaudio branch.
+#### Pokémon Red/Blue overhauled with full GBC support. Made by FroggestSpirit, Drenn, and dannye. Also check out the crysaudio branch
 
 ##### Assembly
 
@@ -1560,15 +1560,15 @@
 
 ### ⭐ 1
 
-#### The core code of Booldozer, an all-purpose editor for the 2001 GameCube game Luigi's Mansion.
+#### The core code of Booldozer, an all-purpose editor for the 2001 GameCube game Luigi's Mansion
 
-##### C#
+##### C-Sharp
 
 ## Sage-of-Mirrors/Snake_3DS
 
 ### ⭐ 1
 
-#### A homebrew Snake clone written in C++ for the Nintendo 3DS.
+#### A homebrew Snake clone written in C++ for the Nintendo 3DS
 
 ##### C++
 
@@ -1576,7 +1576,7 @@
 
 ### ⭐ 1
 
-#### A homebrew PONG clone written in C for the Nintendo 3DS.
+#### A homebrew PONG clone written in C for the Nintendo 3DS
 
 ##### C
 
@@ -1584,7 +1584,7 @@
 
 ### ⭐ 1
 
-#### A suite of physics simulations for the 3DS written for practice.
+#### A suite of physics simulations for the 3DS written for practice
 
 ##### C++
 
@@ -1592,21 +1592,21 @@
 
 ### ⭐ 2
 
-#### A tool and library for working with the event data from Luigi's Mansion and its 3DS remake.
+#### A tool and library for working with the event data from Luigi's Mansion and its 3DS remake
 
-##### C#
+##### C-Sharp
 
 ## Sage-of-Mirrors/LuigisMansion_Ghidra_NTSC
 
 ### ⭐ 5
 
-#### A ghidra project for the NTSC-U version of Luigi's Mansion for the Nintendo GameCube.
+#### A ghidra project for the NTSC-U version of Luigi's Mansion for the Nintendo GameCube
 
 ## Sage-of-Mirrors/libflipper
 
 ### ⭐ 2
 
-#### A C++ library providing utilities for dealing with 3D model data meant for the GameCube's GPU, the ATI Flipper.
+#### A C++ library providing utilities for dealing with 3D model data meant for the GameCube's GPU, the ATI Flipper
 
 ##### HTML
 
@@ -1638,13 +1638,13 @@
 
 #### Level editor for Zelda: Oracle of Ages & Seasons based on the disassembly
 
-##### C#
+##### C-Sharp
 
 ## Sage-of-Mirrors/J3DUltra
 
 ### ⭐ 10
 
-#### A library for rendering Nintendo's BMD and BDL model formats using OpenGL.
+#### A library for rendering Nintendo's BMD and BDL model formats using OpenGL
 
 ##### C++
 
@@ -1720,29 +1720,29 @@
 
 ### ⭐ 19
 
-#### A text editor for The Legend of Zelda: Ocarina of Time.
+#### A text editor for The Legend of Zelda: Ocarina of Time
 
-##### C#
+##### C-Sharp
 
 ## Sage-of-Mirrors/Custom-Wind-Waker-Player-Models
 
 ### ⭐ 81
 
-#### A repository containing the player models that can be used with LagoLunatic's TWW Randomizer.
+#### A repository containing the player models that can be used with LagoLunatic's TWW Randomizer
 
 ## Sage-of-Mirrors/SuperBMD
 
 ### ⭐ 41
 
-#### A library to import and export various 3D model formats into the Binary Model (BMD) format.
+#### A library to import and export various 3D model formats into the Binary Model (BMD) format
 
-##### C#
+##### C-Sharp
 
 ## Sage-of-Mirrors/Booldozer
 
 ### ⭐ 38
 
-#### A map editor for the GameCube version of Luigi's Mansion.
+#### A map editor for the GameCube version of Luigi's Mansion
 
 ##### C
 
@@ -1750,9 +1750,9 @@
 
 ### ⭐ 57
 
-#### The latest revision of a The Legend of Zelda: The Wind Waker map editor!
+#### The latest revision of a The Legend of Zelda: The Wind Waker map editor
 
-##### C#
+##### C-Sharp
 
 ## InLiothixi/stabledecompile
 
@@ -1872,7 +1872,7 @@
 
 ### ⭐ 1.2k
 
-#### A port of <https://www.github.com/n64decomp/sm64> for modern devices.
+#### A port of <https://www.github.com/n64decomp/sm64> for modern devices
 
 ##### C
 
@@ -1914,7 +1914,7 @@
 
 ### ⭐ 332
 
-#### QuakeSpasm -- A modern, cross-platform Quake game engine based on FitzQuake.
+#### QuakeSpasm -- A modern, cross-platform Quake game engine based on FitzQuake
 
 ##### C
 
@@ -2002,7 +2002,7 @@
 
 ### ⭐ 19
 
-#### A collection of code mods to help with speedrun practice and reverse engineering for Super Paper Mario.
+#### A collection of code mods to help with speedrun practice and reverse engineering for Super Paper Mario
 
 ##### C
 
@@ -2144,7 +2144,7 @@
 
 ### ⭐ 253
 
-#### The official place to discuss all things VS Code!
+#### The official place to discuss all things VS Code
 
 ## microsoft/vscode-icons
 
@@ -2152,11 +2152,11 @@
 
 #### Icons for Visual Studio Code
 
-###### figma
+##### figma
 
-###### icons
+##### icons
 
-###### visual-studio-code
+##### visual-studio-code
 
 ## alefragnani/vscode-bookmarks
 
@@ -2234,7 +2234,7 @@
 
 ### ⭐ 3.1k
 
-#### Blender addons that improve the game development workflow between Blender and Unreal.
+#### Blender addons that improve the game development workflow between Blender and Unreal
 
 ##### Python
 
@@ -2252,7 +2252,7 @@
 
 ### ⭐ 6.7k
 
-#### A native, user-mode, multi-process, graphical debugger.
+#### A native, user-mode, multi-process, graphical debugger
 
 ##### C
 
@@ -2352,7 +2352,7 @@
 
 ### ⭐ 3
 
-#### PowerPC Assembly and tools providing access to in-game data of Super Smash Bros. Melee for users via EXI<->USB devices, such as the USB Gecko.
+#### PowerPC Assembly and tools providing access to in-game data of Super Smash Bros. Melee for users via EXI<->USB devices, such as the USB Gecko
 
 ##### Java
 
@@ -2360,7 +2360,7 @@
 
 ### ⭐ 497
 
-#### CodeVisualizer is a powerful VS Code extension that provides two main visualization capabilities: function-level flowcharts for understanding code control flow, and codebase-level dependency graphs for analyzing project structure and module relationships.
+#### CodeVisualizer is a powerful VS Code extension that provides two main visualization capabilities: function-level flowcharts for understanding code control flow, and codebase-level dependency graphs for analyzing project structure and module relationships
 
 ##### TypeScript
 
@@ -2404,7 +2404,7 @@
 
 ### ⭐ 1.9k
 
-#### A library of Shaders created using Unity's Shader Graph.
+#### A library of Shaders created using Unity's Shader Graph
 
 ##### ShaderLab
 
@@ -2412,7 +2412,7 @@
 
 ### ⭐ 11.9k
 
-#### Boost LaTeX typesetting efficiency with preview, compile, autocomplete, colorize, and more.
+#### Boost LaTeX typesetting efficiency with preview, compile, autocomplete, colorize, and more
 
 ##### TypeScript
 
@@ -2428,7 +2428,7 @@
 
 ### ⭐ 93
 
-#### An addon allowing variable previews for .gdshader files.
+#### An addon allowing variable previews for .gdshader files
 
 ##### GDScript
 
@@ -2484,13 +2484,13 @@
 
 #### Resources for the Bungie.net API
 
-###### bnet
+##### bnet
 
-###### bungie
+##### bungie
 
-###### destiny
+##### destiny
 
-###### openapi-spec
+##### openapi-spec
 
 ## Scony/godot-gdscript-toolkit
 
@@ -2556,7 +2556,7 @@
 
 ### ⭐ 370
 
-#### A Free Krita plugin to batch export layers and groups with maximum flexibility. Scale, trim, export multiple copies of your layers...
+#### A Free Krita plugin to batch export layers and groups with maximum flexibility. Scale, trim, export multiple copies of your layers
 
 ##### Python
 
@@ -2574,7 +2574,7 @@
 
 ### ⭐ 2.6k
 
-#### Learn Godot's GDScript programming language from zero, right in your browser, for free.
+#### Learn Godot's GDScript programming language from zero, right in your browser, for free
 
 ##### GDScript
 
@@ -2592,7 +2592,7 @@
 
 ### ⭐ 1.5k
 
-#### A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D.
+#### A complete framework for Godot to create beautiful and complex AI motion. Works both in 2D and in 3D
 
 ##### GDScript
 
@@ -2610,7 +2610,7 @@
 
 ### ⭐ 778
 
-#### The FLARE team's open-source extension to add Python 3 scripting to Ghidra.
+#### The FLARE team's open-source extension to add Python 3 scripting to Ghidra
 
 ##### Java
 
@@ -2644,7 +2644,7 @@
 
 ### ⭐ 292
 
-#### GDExtension template that automatically builds into a self-contained addon for the Godot Asset Library. Updated to Godot 4.3.
+#### GDExtension template that automatically builds into a self-contained addon for the Godot Asset Library. Updated to Godot 4.3
 
 ##### C++
 
@@ -2694,7 +2694,7 @@
 
 ### ⭐ 56.1k
 
-#### A curated list of Rust code and resources.
+#### A curated list of Rust code and resources
 
 ##### Rust
 
@@ -2706,15 +2706,15 @@
 
 ### ⭐ 66.9k
 
-#### :books: List of awesome university courses for learning Computer Science!
+#### :books: List of awesome university courses for learning Computer Science
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### computer-science
+##### computer-science
 
-###### courses
+##### courses
 
 ## dethrace-labs/carm95_detours
 
@@ -2760,7 +2760,7 @@
 
 ### ⭐ 17
 
-#### Decompilation of Mario Golf for the Nintendo 64.
+#### Decompilation of Mario Golf for the Nintendo 64
 
 ##### C
 
@@ -2814,7 +2814,7 @@
 
 ### ⭐ 169
 
-#### Tools for working with SI files.
+#### Tools for working with SI files
 
 ##### C++
 
@@ -2822,7 +2822,7 @@
 
 ### ⭐ 12
 
-#### Generates C++ headers comprised of enums representing LEGO Island Interleaf actions.
+#### Generates C++ headers comprised of enums representing LEGO Island Interleaf actions
 
 ##### C++
 
@@ -2830,7 +2830,7 @@
 
 ### ⭐ 509
 
-#### A launcher and mod/patch tool for the 1997 video game LEGO Island.
+#### A launcher and mod/patch tool for the 1997 video game LEGO Island
 
 ##### C++
 
@@ -2838,7 +2838,7 @@
 
 ### ⭐ 106
 
-#### Collection of decompilation tools.
+#### Collection of decompilation tools
 
 ##### Python
 
@@ -2910,7 +2910,7 @@
 
 ### ⭐ 4.5k
 
-#### extract text from any document. no muss. no fuss.
+#### extract text from any document. no muss. no fuss
 
 ##### HTML
 
@@ -2926,7 +2926,7 @@
 
 ### ⭐ 90.4k
 
-#### Python tool for converting files and office documents to Markdown.
+#### Python tool for converting files and office documents to Markdown
 
 ##### Python
 
@@ -2944,7 +2944,7 @@
 
 ### ⭐ 100.9k
 
-#### Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models.
+#### Collection of awesome LLM apps with AI Agents and RAG using OpenAI, Anthropic, Gemini and opensource models
 
 ##### Python
 
@@ -2960,7 +2960,7 @@
 
 ### ⭐ 2.7k
 
-#### :octocat: Github action to retrieve all (added, copied, modified, deleted, renamed, type changed, unmerged, unknown) files and directories.
+#### :octocat: Github action to retrieve all (added, copied, modified, deleted, renamed, type changed, unmerged, unknown) files and directories
 
 ##### TypeScript
 
@@ -2994,13 +2994,13 @@
 
 ### ⭐ 23.4k
 
-#### 🧛🏻‍♂️ One theme. All platforms.
+#### 🧛🏻‍♂️ One theme. All platforms
 
 ## raphamorim/awesome-canvas
 
 ### ⭐ 1.8k
 
-#### A curated list of awesome HTML5 Canvas with examples, related articles and posts.
+#### A curated list of awesome HTML5 Canvas with examples, related articles and posts
 
 ##### Markdown
 
@@ -3036,7 +3036,7 @@
 
 ### ⭐ 577
 
-#### Collection of test ROMs for testing a NES emulator.
+#### Collection of test ROMs for testing a NES emulator
 
 ##### Assembly
 
@@ -3044,7 +3044,7 @@
 
 ### ⭐ 596
 
-#### Collection of Game Boy test roms.
+#### Collection of Game Boy test roms
 
 ##### Assembly
 
@@ -3052,7 +3052,7 @@
 
 ### ⭐ 6.5k
 
-#### A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.
+#### A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers
 
 ##### Rust
 
@@ -3246,7 +3246,7 @@
 
 ### ⭐ 31.2k
 
-#### 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported.
+#### 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported
 
 ##### TypeScript
 
@@ -3282,7 +3282,7 @@
 
 ### ⭐ 1.7k
 
-#### A recreation of Neuro-Sama originally created in 7 days.
+#### A recreation of Neuro-Sama originally created in 7 days
 
 ##### Python
 
@@ -3290,7 +3290,7 @@
 
 ### ⭐ 595
 
-#### 🤖💬 extra-small AI SDK.
+#### 🤖💬 extra-small AI SDK
 
 ##### TypeScript
 
@@ -3308,7 +3308,7 @@
 
 ### ⭐ 1.8k
 
-#### The OpenEXR project provides the specification and reference implementation of the EXR file format, the professional-grade image storage format of the motion picture industry.
+#### The OpenEXR project provides the specification and reference implementation of the EXR file format, the professional-grade image storage format of the motion picture industry
 
 ##### C
 
@@ -3326,7 +3326,7 @@
 
 ### ⭐ 2.0k
 
-#### A color management framework for visual effects and animation.
+#### A color management framework for visual effects and animation
 
 ##### C++
 
@@ -3336,7 +3336,7 @@
 
 ### ⭐ 2.1k
 
-#### MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers.
+#### MaterialX is an open standard for the exchange of rich material and look-development content across applications and renderers
 
 ##### C++
 
@@ -3354,7 +3354,7 @@
 
 ### ⭐ 2.3k
 
-#### Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications.
+#### Reading, writing, and processing images in a wide variety of file formats, using a format-agnostic API, aimed at VFX applications
 
 ##### C++
 
@@ -3434,7 +3434,7 @@
 
 ### ⭐ 186
 
-#### Graphical automation tool for building and publishing Godot games.
+#### Graphical automation tool for building and publishing Godot games
 
 ##### GDScript
 
@@ -3444,7 +3444,7 @@
 
 ### ⭐ 1.4k
 
-#### General-purpose framework for creating metroidvania games in Godot.
+#### General-purpose framework for creating metroidvania games in Godot
 
 ##### GDScript
 
@@ -3490,7 +3490,7 @@
 
 ### ⭐ 73
 
-#### Tensor math and scientific computation for the Godot game engine.
+#### Tensor math and scientific computation for the Godot game engine
 
 ##### C++
 
@@ -3556,7 +3556,7 @@
 
 ### ⭐ 12
 
-#### Library for N64: Recompiled projects that provides menus and input handling.
+#### Library for N64: Recompiled projects that provides menus and input handling
 
 ##### C++
 
@@ -3564,7 +3564,7 @@
 
 ### ⭐ 1.5k
 
-#### RT64 is an N64 graphics renderer for playing with enhancements in emulators and native ports.
+#### RT64 is an N64 graphics renderer for playing with enhancements in emulators and native ports
 
 ##### C++
 
@@ -3594,7 +3594,7 @@
 
 ### ⭐ 22
 
-#### A tool for generating animation & skeleton data for Sonic games that use Havok.
+#### A tool for generating animation & skeleton data for Sonic games that use Havok
 
 ##### C++
 
@@ -3626,7 +3626,7 @@
 
 ### ⭐ 45
 
-#### Real-time GPU raytracing in Sonic Generations.
+#### Real-time GPU raytracing in Sonic Generations
 
 ##### C++
 
@@ -3636,7 +3636,7 @@
 
 #### Tools for modifying CRIWARE file formats
 
-##### C#
+##### C-Sharp
 
 ###### acb
 
@@ -3660,7 +3660,7 @@
 
 ### ⭐ 45
 
-#### Extension for Visual Studio Code allows configuring commands that get run whenever a file is saved or folder is changed in vscode.
+#### Extension for Visual Studio Code allows configuring commands that get run whenever a file is saved or folder is changed in vscode
 
 ##### TypeScript
 
@@ -3686,7 +3686,7 @@
 
 #### dad jokes
 
-###### cringe
+##### cringe
 
 ###### dad-jokes
 
@@ -3702,9 +3702,9 @@
 
 #### Cobalt2 Theme for VS Code
 
-###### hacktoberfest
+##### hacktoberfest
 
-###### vscode
+##### vscode
 
 ## niv/neverwinter.nim
 
@@ -3728,7 +3728,7 @@
 
 ### ⭐ 93
 
-#### A cute Material Design Icons icon picker for your web browser.
+#### A cute Material Design Icons icon picker for your web browser
 
 ##### Vue
 
@@ -3770,9 +3770,9 @@
 
 ### ⭐ 42.3k
 
-#### A modern file manager that helps users organize their files and folders.
+#### A modern file manager that helps users organize their files and folders
 
-##### C#
+##### C-Sharp
 
 ###### alternatives
 
@@ -3790,15 +3790,15 @@
 
 #### ✒7000+ Material Design Icons from the Community
 
-###### android
+##### android
 
-###### bootstrap
+##### bootstrap
 
-###### donations
+##### donations
 
-###### google-material
+##### google-material
 
-###### icons
+##### icons
 
 ## material-extensions/vscode-material-product-icons
 
@@ -3956,7 +3956,7 @@
 
 ### ⭐ 106
 
-#### Generate call graph for vscode in svg or graphviz dot.
+#### Generate call graph for vscode in svg or graphviz dot
 
 ##### TypeScript
 
@@ -4056,7 +4056,7 @@
 
 ### ⭐ 9.2k
 
-#### EASTL stands for Electronic Arts Standard Template Library. It is an extensive and robust implementation that has an emphasis on high performance.
+#### EASTL stands for Electronic Arts Standard Template Library. It is an extensive and robust implementation that has an emphasis on high performance
 
 ##### C++
 
@@ -4106,7 +4106,7 @@
 
 ### ⭐ 68
 
-#### A bunch of tools I've made for creating/editing Wii U file formats.
+#### A bunch of tools I've made for creating/editing Wii U file formats
 
 ##### Python
 
@@ -4146,7 +4146,7 @@
 
 ### ⭐ 57
 
-#### Low Level ARM Machine Amulator - but really, a low-level emulator for the Nintendo 3DS. Main focus on its ARM9 security processor.
+#### Low Level ARM Machine Amulator - but really, a low-level emulator for the Nintendo 3DS. Main focus on its ARM9 security processor
 
 ##### Rust
 
@@ -4164,7 +4164,7 @@
 
 ### ⭐ 3
 
-#### Converts a 3DS program's EXEFS to an (IDA-loadable) ELF, ported from Python 2.X to Python 3.X!
+#### Converts a 3DS program's EXEFS to an (IDA-loadable) ELF, ported from Python 2.X to Python 3.X
 
 ##### Linker Script
 
@@ -4180,7 +4180,7 @@
 
 ### ⭐ 3
 
-#### A toy path tracing renderer.
+#### A toy path tracing renderer
 
 ##### C
 
@@ -4212,7 +4212,7 @@
 
 ### ⭐ 990
 
-#### Decompilation in progress of Animal Crossing for the Nintendo GameCube.
+#### Decompilation in progress of Animal Crossing for the Nintendo GameCube
 
 ##### C
 
@@ -4228,9 +4228,9 @@
 
 ### ⭐ 973
 
-#### A customizable 2D platformer motor that handles mechanics such as double jumps, wall jumps, and corner grabs. Includes a player controlled prefab that can be dropped into any scene for immediate support.
+#### A customizable 2D platformer motor that handles mechanics such as double jumps, wall jumps, and corner grabs. Includes a player controlled prefab that can be dropped into any scene for immediate support
 
-##### C#
+##### C-Sharp
 
 ## squidgy617/XV2ShaderSwap
 
@@ -4238,13 +4238,13 @@
 
 #### Tool for mass editing .xml files converted from .emms for Xenoverse 2
 
-##### C#
+##### C-Sharp
 
 ## squidgy617/BrawlCodes
 
 ### ⭐ 1
 
-#### My personal Gecko/ASM codes for Super Smash Bros. Brawl.
+#### My personal Gecko/ASM codes for Super Smash Bros. Brawl
 
 ##### Assembly
 
@@ -4318,7 +4318,7 @@
 
 ### ⭐ 11
 
-#### Pacman re-made for gameboy color using GBDK.
+#### Pacman re-made for gameboy color using GBDK
 
 ##### C
 
@@ -4326,7 +4326,7 @@
 
 ### ⭐ 12
 
-#### Flappy Bird Gameboy Homebrew. Now you can play the popular hyper casual game on your nintendo gameboy.
+#### Flappy Bird Gameboy Homebrew. Now you can play the popular hyper casual game on your nintendo gameboy
 
 ##### C
 
@@ -4396,7 +4396,7 @@
 
 ### ⭐ 32
 
-#### A Visual Studio Code extension which provides language support for the ca65 macro assembler.
+#### A Visual Studio Code extension which provides language support for the ca65 macro assembler
 
 ##### TypeScript
 
@@ -4428,7 +4428,7 @@
 
 ### ⭐ 3
 
-#### Decompilation of Beetle Adventure Racing!
+#### Decompilation of Beetle Adventure Racing
 
 ##### C
 
@@ -4462,7 +4462,7 @@
 
 ### ⭐ 2.4k
 
-#### A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom level system!
+#### A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom level system
 
 ##### GDScript
 
@@ -4470,7 +4470,7 @@
 
 ### ⭐ 87
 
-#### A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements!
+#### A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements
 
 ##### GDScript
 
@@ -4478,17 +4478,17 @@
 
 ### ⭐ 309
 
-#### KNI is a cross-platform C# game framework.
+#### KNI is a cross-platform C-Sharp game framework
 
-##### C#
+##### C-Sharp
 
 ## BigheadSMZ/Zelda-LA-DX-HD-Updated
 
 ### ⭐ 470
 
-#### A PC Port of The Legend of Zelda: Link's Awakening.
+#### A PC Port of The Legend of Zelda: Link's Awakening
 
-##### C#
+##### C-Sharp
 
 ## FabricMC/mcsrc
 
@@ -4502,7 +4502,7 @@
 
 ### ⭐ 2.0k
 
-#### Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler.
+#### Modern Java decompiler aiming to be as accurate as possible, with an emphasis on output quality. Fork of the Fernflower decompiler
 
 ##### Java
 
@@ -4526,7 +4526,7 @@
 
 ### ⭐ 11
 
-#### My SMW workspace for all of my public stuff. Contributions via pull requests are welcome!
+#### My SMW workspace for all of my public stuff. Contributions via pull requests are welcome
 
 ##### GLSL
 
@@ -4534,17 +4534,17 @@
 
 ### ⭐ 1.9k
 
-#### Various shaders.
+#### Various shaders
 
-###### gpu
+##### gpu
 
-###### hlsl
+##### hlsl
 
-###### shader
+##### shader
 
-###### shaders
+##### shaders
 
-###### unity
+##### unity
 
 ## riscv/riscv-memory-tagging
 
@@ -4574,13 +4574,13 @@
 
 ### ⭐ 1.5k
 
-#### Tracking RISC-V Actions on Education, Training, Courses, Monitorships, etc.
+#### Tracking RISC-V Actions on Education, Training, Courses, Monitorships, etc
 
 ## riscv/riscv-docs-base-container-image
 
 ### ⭐ 19
 
-#### A base container image populated with the dependencies to build the RISC-V Documentation.
+#### A base container image populated with the dependencies to build the RISC-V Documentation
 
 ## riscv/riscv-isa-manual
 
@@ -4626,9 +4626,9 @@
 
 ### ⭐ 2.5k
 
-#### Reko is a binary decompiler.
+#### Reko is a binary decompiler
 
-##### C#
+##### C-Sharp
 
 ###### aarch64
 
@@ -4644,7 +4644,7 @@
 
 ### ⭐ 17
 
-#### 🕹️ A NES Emulator made in JavaScript for educational purposes.
+#### 🕹️ A NES Emulator made in JavaScript for educational purposes
 
 ##### JavaScript
 
@@ -4662,7 +4662,7 @@
 
 ### ⭐ 252
 
-#### 🕹️ A game about building emulators!
+#### 🕹️ A game about building emulators
 
 ##### JavaScript
 
@@ -4738,9 +4738,9 @@
 
 ### ⭐ 3.2k
 
-#### .NET Interactive combines the power of .NET with many other languages to create notebooks, REPLs, and embedded coding experiences. Share code, explore data, write, and learn across your apps in ways you couldn't before.
+#### .NET Interactive combines the power of .NET with many other languages to create notebooks, REPLs, and embedded coding experiences. Share code, explore data, write, and learn across your apps in ways you couldn't before
 
-##### C#
+##### C-Sharp
 
 ###### csharp
 
@@ -4790,7 +4790,7 @@
 
 ### ⭐ 1.5k
 
-#### openblack is an open-source game engine that supports playing Black & White (2001).
+#### openblack is an open-source game engine that supports playing Black & White (2001)
 
 ##### C++
 
@@ -4808,7 +4808,7 @@
 
 ### ⭐ 16.8k
 
-#### Cross-platform, graphics API agnostic, "Bring Your Own Engine/Framework" style rendering library.
+#### Cross-platform, graphics API agnostic, "Bring Your Own Engine/Framework" style rendering library
 
 ##### C++
 
@@ -4852,7 +4852,7 @@
 
 ### ⭐ 2
 
-#### RPG Maker MV/MZ plugins.
+#### RPG Maker MV/MZ plugins
 
 ##### JavaScript
 
@@ -4868,17 +4868,17 @@
 
 ### ⭐ 61
 
-#### A world-fixed object, held in place with a constraint.
+#### A world-fixed object, held in place with a constraint
 
-##### C#
+##### C-Sharp
 
 ## VRLabs/Avatars-3.0-Manager
 
 ### ⭐ 285
 
-#### A tool for managing playable layers and parameters for Avatars 3.0.
+#### A tool for managing playable layers and parameters for Avatars 3.0
 
-##### C#
+##### C-Sharp
 
 ###### avatars
 
@@ -4892,7 +4892,7 @@
 
 ### ⭐ 178
 
-#### Download Notion pages as markdown and image files, preserving hierarchy and enabling workflow properties. Works with Docusaurus.
+#### Download Notion pages as markdown and image files, preserving hierarchy and enabling workflow properties. Works with Docusaurus
 
 ##### TypeScript
 
@@ -4910,7 +4910,7 @@
 
 ### ⭐ 1.9k
 
-#### Place to store our documentation, code samples, etc for public consumption.
+#### Place to store our documentation, code samples, etc for public consumption
 
 ##### PowerShell
 
@@ -4918,7 +4918,7 @@
 
 ### ⭐ 2.3k
 
-#### Source code behind the Windows Subsystem for Linux documentation.
+#### Source code behind the Windows Subsystem for Linux documentation
 
 ## MicrosoftDocs/PowerShell-Docs
 
@@ -4954,9 +4954,9 @@
 
 ### ⭐ 51.8k
 
-#### PowerShell for every system!
+#### PowerShell for every system
 
-##### C#
+##### C-Sharp
 
 ###### command-line
 
@@ -5004,7 +5004,7 @@
 
 ### ⭐ 34.5k
 
-#### A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
+#### A collection of notebooks/recipes showcasing some fun and effective ways of using Claude
 
 ##### Jupyter Notebook
 
@@ -5022,7 +5022,7 @@
 
 ### ⭐ 75.3k
 
-#### Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
+#### Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands
 
 ##### Shell
 
@@ -5030,7 +5030,7 @@
 
 ### ⭐ 9.5k
 
-#### Official, Anthropic-managed directory of high quality Claude Code Plugins.
+#### Official, Anthropic-managed directory of high quality Claude Code Plugins
 
 ##### Python
 
@@ -5098,7 +5098,7 @@
 
 ### ⭐ 16
 
-#### Some useful libraries converted to WatcomC++.
+#### Some useful libraries converted to WatcomC++
 
 ##### C++
 
@@ -5134,7 +5134,7 @@
 
 ### ⭐ 38
 
-#### C++20 module binding for ImGui.
+#### C++20 module binding for ImGui
 
 ##### C++
 
@@ -5142,7 +5142,7 @@
 
 ### ⭐ 130
 
-#### Unreal Engine 5.6 Plugin with Dear ImGUI, customizable performance metric charts (including Shipping builds), Shader compiler monitoring and STAT commands control panel for Unreal Engine GameViewports.
+#### Unreal Engine 5.6 Plugin with Dear ImGUI, customizable performance metric charts (including Shipping builds), Shader compiler monitoring and STAT commands control panel for Unreal Engine GameViewports
 
 ##### C++
 
@@ -5186,7 +5186,7 @@
 
 ### ⭐ 4.6k
 
-#### MoonRay is DreamWorks’ open-source, award-winning, state-of-the-art production MCRT renderer.
+#### MoonRay is DreamWorks’ open-source, award-winning, state-of-the-art production MCRT renderer
 
 ##### CMake
 
@@ -5316,7 +5316,7 @@
 
 ### ⭐ 54
 
-#### A modification of the SMS engine to provide nifty features like audio streaming, no boot shines, extra shines, and more.
+#### A modification of the SMS engine to provide nifty features like audio streaming, no boot shines, extra shines, and more
 
 ##### C++
 
@@ -5324,7 +5324,7 @@
 
 ### ⭐ 4
 
-#### The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Note: the repository does not accept github pull requests at this moment. Please submit your patches at <http://reviews.llvm.org>.
+#### The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Note: the repository does not accept github pull requests at this moment. Please submit your patches at <http://reviews.llvm.org>
 
 ## ilazoja/BrawlStageModule
 
@@ -5356,7 +5356,7 @@
 
 #### Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration
 
-##### C#
+##### C-Sharp
 
 ## microsoft/vscode-react-native
 
@@ -5380,17 +5380,17 @@
 
 ### ⭐ 2.8k
 
-#### Free tech resources for faculty, students, researchers, life-long learners, and academic community builders for use in tech based courses, workshops, and hackathons.
+#### Free tech resources for faculty, students, researchers, life-long learners, and academic community builders for use in tech based courses, workshops, and hackathons
 
-###### azure
+##### azure
 
-###### classroom
+##### classroom
 
-###### computer-science
+##### computer-science
 
-###### faculty
+##### faculty
 
-###### hackathons
+##### hackathons
 
 ## microsoft/TypeScriptSamples
 
@@ -5430,7 +5430,7 @@
 
 ### ⭐ 6.1k
 
-#### Official repository for the Microsoft C/C++ extension for VS Code.
+#### Official repository for the Microsoft C/C++ extension for VS Code
 
 ##### TypeScript
 
@@ -5454,7 +5454,7 @@
 
 ### ⭐ 9.1k
 
-#### Collection of helpful tips and tricks for VS Code.
+#### Collection of helpful tips and tricks for VS Code
 
 ## microsoft/inshellisense
 
@@ -5478,7 +5478,7 @@
 
 ### ⭐ 10.4k
 
-#### Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.
+#### Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft
 
 ##### HTML
 
@@ -5496,7 +5496,7 @@
 
 ### ⭐ 11.0k
 
-#### MSVC's implementation of the C++ Standard Library.
+#### MSVC's implementation of the C++ Standard Library
 
 ##### C++
 
@@ -5566,7 +5566,7 @@
 
 ### ⭐ 10.0k
 
-#### Sample code illustrating the VS Code extension API.
+#### Sample code illustrating the VS Code extension API
 
 ##### TypeScript
 
@@ -5622,7 +5622,7 @@
 
 ### ⭐ 12.7k
 
-#### The open-source voice synthesis studio powered by Qwen3-TTS.
+#### The open-source voice synthesis studio powered by Qwen3-TTS
 
 ##### TypeScript
 
@@ -5640,7 +5640,7 @@
 
 ### ⭐ 6
 
-#### SDL2 clone of the 1989 arcade game Pang! by Mitchell Corporation.
+#### SDL2 clone of the 1989 arcade game Pang! by Mitchell Corporation
 
 ##### C
 
@@ -5658,7 +5658,7 @@
 
 ### ⭐ 260
 
-#### Quickly browse, search, edit, and commit to any GitHub or Azure Repos repository directly from within Visual Studio Code.
+#### Quickly browse, search, edit, and commit to any GitHub or Azure Repos repository directly from within Visual Studio Code
 
 ## seaube/vscode-clang-format
 
@@ -5686,7 +5686,7 @@
 
 ### ⭐ 4.1k
 
-#### Visual Studio Code Remote Development: Open any folder in WSL, in a Docker container, or on a remote machine using SSH and take advantage of VS Code's full feature set.
+#### Visual Studio Code Remote Development: Open any folder in WSL, in a Docker container, or on a remote machine using SSH and take advantage of VS Code's full feature set
 
 ##### Dockerfile
 
@@ -5738,7 +5738,7 @@
 
 ### ⭐ 60
 
-#### Syntax highlighting for Python Docstring in VSCode.
+#### Syntax highlighting for Python Docstring in VSCode
 
 ##### Python
 
@@ -5806,21 +5806,21 @@
 
 #### 🌌 NIGHT OWL: A VS Code dark theme for contrast for nighttime coding, 🦉 LIGHT OWL: a daytime light theme
 
-###### dark-syntax-theme
+##### dark-syntax-theme
 
-###### dark-theme
+##### dark-theme
 
-###### dark-vscode-theme
+##### dark-vscode-theme
 
-###### editor-theme
+##### editor-theme
 
-###### night
+##### night
 
 ## MagicStack/MagicPython
 
 ### ⭐ 1.4k
 
-#### Cutting edge Python syntax highlighter for Sublime Text, Atom and Visual Studio Code. Used by GitHub to highlight your Python code!
+#### Cutting edge Python syntax highlighter for Sublime Text, Atom and Visual Studio Code. Used by GitHub to highlight your Python code
 
 ##### JavaScript
 
@@ -5854,7 +5854,7 @@
 
 ### ⭐ 17
 
-#### Visual Studio Code extension that provides fast and easy way to peek other forms of a hexadecimal value.
+#### Visual Studio Code extension that provides fast and easy way to peek other forms of a hexadecimal value
 
 ##### TypeScript
 
@@ -5922,9 +5922,9 @@
 
 ### ⭐ 41
 
-#### CMake Language Support implements your favorite code editor features and is currently available for Visual Studio Code.
+#### CMake Language Support implements your favorite code editor features and is currently available for Visual Studio Code
 
-###### vscode-extension
+##### vscode-extension
 
 ## twxs/vs.language.cmake
 
@@ -5950,7 +5950,7 @@
 
 ### ⭐ 7.2k
 
-#### Space exploration, trading, and combat game.
+#### Space exploration, trading, and combat game
 
 ##### C++
 
@@ -5968,9 +5968,9 @@
 
 ### ⭐ 1.3k
 
-#### Darkest Dungeon port in Unity. Almost completely identical to the original. Platforms: PC/Android.
+#### Darkest Dungeon port in Unity. Almost completely identical to the original. Platforms: PC/Android
 
-##### C#
+##### C-Sharp
 
 ###### dungeon
 
@@ -6090,7 +6090,7 @@
 
 ### ⭐ 37
 
-#### Toolchain and system library enabling hobby/homebrew software to be developed for the Sega Naomi platform.
+#### Toolchain and system library enabling hobby/homebrew software to be developed for the Sega Naomi platform
 
 ##### C
 
@@ -6098,7 +6098,7 @@
 
 ### ⭐ 29
 
-#### Doom for the Sega Naomi.
+#### Doom for the Sega Naomi
 
 ##### C++
 
@@ -6106,7 +6106,7 @@
 
 ### ⭐ 1.1k
 
-#### Open source library for N64 development.
+#### Open source library for N64 development
 
 ##### C
 
@@ -6140,7 +6140,7 @@
 
 ### ⭐ 1.6k
 
-#### ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation.
+#### ares is a cross-platform, open source, multi-system emulator, focusing on accuracy and preservation
 
 ##### C++
 
@@ -6166,9 +6166,9 @@
 
 ### ⭐ 2.3k
 
-#### This project contains a collection of Custom Renderer examples. This will be updated as we refine the feature and add more options.
+#### This project contains a collection of Custom Renderer examples. This will be updated as we refine the feature and add more options
 
-##### C#
+##### C-Sharp
 
 ## Fire-Head/debugmenu_mh
 
@@ -6214,7 +6214,7 @@
 
 ### ⭐ 22
 
-#### A free and open source toolkit to quickly modify Rockstar`s game Manhunt.
+#### A free and open source toolkit to quickly modify Rockstar`s game Manhunt
 
 ##### PHP
 
@@ -6230,7 +6230,7 @@
 
 ### ⭐ 11
 
-#### Extract and create .csa archives from Nosferatu: The Wrath of Malachi and Star X series.
+#### Extract and create .csa archives from Nosferatu: The Wrath of Malachi and Star X series
 
 ##### C++
 
@@ -6238,7 +6238,7 @@
 
 ### ⭐ 12
 
-#### Remove censorship from PSP version of Manhunt 2.
+#### Remove censorship from PSP version of Manhunt 2
 
 ##### C
 
@@ -6246,7 +6246,7 @@
 
 ### ⭐ 13
 
-#### A menu with custom functionality.
+#### A menu with custom functionality
 
 ##### C++
 
@@ -6254,7 +6254,7 @@
 
 ### ⭐ 16
 
-#### A tool to edit SFX.RAW/SDT from R*games.
+#### A tool to edit SFX.RAW/SDT from R*games
 
 ##### C++
 
@@ -6262,7 +6262,7 @@
 
 ### ⭐ 18
 
-#### Fixes audio and music looping.
+#### Fixes audio and music looping
 
 ##### C++
 
@@ -6270,7 +6270,7 @@
 
 ### ⭐ 37
 
-#### Firearms execution restoration, 60 fps patch and more!
+#### Firearms execution restoration, 60 fps patch and more
 
 ##### C++
 
@@ -6278,7 +6278,7 @@
 
 ### ⭐ 37
 
-#### Free camera, first person mode and more!
+#### Free camera, first person mode and more
 
 ##### C
 
@@ -6294,7 +6294,7 @@
 
 ### ⭐ 145
 
-#### A gui tool to fix Manhunt.
+#### A gui tool to fix Manhunt
 
 ##### C
 
@@ -6302,7 +6302,7 @@
 
 ### ⭐ 110
 
-#### Enhanced implementation of xbox rain droplets from SkyGFX for other games.
+#### Enhanced implementation of xbox rain droplets from SkyGFX for other games
 
 ##### C
 
@@ -6330,7 +6330,7 @@
 
 ### ⭐ 341
 
-#### Project2DFX is a set of plugins for GTA III, Vice City, San Andreas, GTA IV: The Complete Edition, GTA Liberty City Stories and GTA Vice City Stories, which adds LOD corona effect to a game map, making LOD-world look a lot better.
+#### Project2DFX is a set of plugins for GTA III, Vice City, San Andreas, GTA IV: The Complete Edition, GTA Liberty City Stories and GTA Vice City Stories, which adds LOD corona effect to a game map, making LOD-world look a lot better
 
 ##### C
 
@@ -6348,7 +6348,7 @@
 
 ### ⭐ 236
 
-#### Celeste Classic C source port for 3DS and PC.
+#### Celeste Classic C source port for 3DS and PC
 
 ##### C
 
@@ -6702,7 +6702,7 @@
 
 ### ⭐ 27
 
-#### A portable Celeste Classic C source port.
+#### A portable Celeste Classic C source port
 
 ##### C
 
@@ -6730,7 +6730,7 @@
 
 ### ⭐ 63
 
-#### ZX Spectrum emulator for Windows, Linux and MacOS.
+#### ZX Spectrum emulator for Windows, Linux and MacOS
 
 ##### C
 
@@ -6756,7 +6756,7 @@
 
 ### ⭐ 9.8k
 
-#### List of single-file C/C++ libraries, with emphasis on clause-less licenses.
+#### List of single-file C/C++ libraries, with emphasis on clause-less licenses
 
 ## HebronFramework/Hebron
 
@@ -6764,7 +6764,7 @@
 
 #### Framework for converting C libraries to other languages
 
-##### C#
+##### C-Sharp
 
 ## rds1983/RacingGame
 
@@ -6772,7 +6772,7 @@
 
 #### Port of XNA RacingGame Sample to MonoGame/FNA
 
-##### C#
+##### C-Sharp
 
 ## official-stockfish/Stockfish
 
@@ -6804,7 +6804,7 @@
 
 ### ⭐ 1.6k
 
-#### CMake Tools provides a robust, convenient workflow for CMake projects in VS Code. It simplifies configurations with CMake presets, supports IntelliSense and built-in debugging for CMake scripts, and offers configurable tasks. Its customizable interface allows for efficient project control, while also simplifying test execution and monitoring.
+#### CMake Tools provides a robust, convenient workflow for CMake projects in VS Code. It simplifies configurations with CMake presets, supports IntelliSense and built-in debugging for CMake scripts, and offers configurable tasks. Its customizable interface allows for efficient project control, while also simplifying test execution and monitoring
 
 ##### TypeScript
 
@@ -6822,7 +6822,7 @@
 
 ### ⭐ 27
 
-#### DSP algorithms and utilities written in Rust. Performant, embedded friendly and no_std compatible.
+#### DSP algorithms and utilities written in Rust. Performant, embedded friendly and no_std compatible
 
 ##### Rust
 
@@ -6874,7 +6874,7 @@
 
 ### ⭐ 35.9k
 
-#### Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.
+#### Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications
 
 ##### Rust
 
@@ -6920,7 +6920,7 @@
 
 ### ⭐ 111.0k
 
-#### Empowering everyone to build reliable and efficient software.
+#### Empowering everyone to build reliable and efficient software
 
 ##### Rust
 
@@ -6934,7 +6934,7 @@
 
 ### ⭐ 1.8k
 
-#### Simple, hackable offline speech to text - using the VOSK-API.
+#### Simple, hackable offline speech to text - using the VOSK-API
 
 ##### Python
 
@@ -6942,17 +6942,17 @@
 
 ### ⭐ 691
 
-#### A few cross-platform game samples using MonoGame.
+#### A few cross-platform game samples using MonoGame
 
-##### C#
+##### C-Sharp
 
 ## MonoGame/MonoGame
 
 ### ⭐ 13.3k
 
-#### One framework for creating powerful cross-platform games.
+#### One framework for creating powerful cross-platform games
 
-##### C#
+##### C-Sharp
 
 ###### 3d
 
@@ -6968,7 +6968,7 @@
 
 ### ⭐ 6
 
-#### 一个Blender插件，作为在Blender和ComfyUI之间进行实时、双向通信的桥梁。
+#### 一个Blender插件，作为在Blender和ComfyUI之间进行实时、双向通信的桥梁
 
 ##### Python
 
@@ -6976,7 +6976,7 @@
 
 ### ⭐ 2
 
-#### MCP server integration for AI-assisted Blender automation. Features a 4-layer architecture with 26 specialized tools for deep scene perception, node editing, and imperative control.
+#### MCP server integration for AI-assisted Blender automation. Features a 4-layer architecture with 26 specialized tools for deep scene perception, node editing, and imperative control
 
 ##### Python
 
@@ -6984,7 +6984,7 @@
 
 ### ⭐ 10
 
-#### ブループリントをドキュメント化するプラグインです。
+#### ブループリントをドキュメント化するプラグインです
 
 ##### C++
 
@@ -7028,7 +7028,7 @@
 
 ### ⭐ 413
 
-#### The Complete "Game Development with Blender" Book. Now Free.
+#### The Complete "Game Development with Blender" Book. Now Free
 
 ##### Python
 
@@ -7168,7 +7168,7 @@
 
 ### ⭐ 12
 
-#### A decompilation of New Play Control! Pikmin 2 (USA) brought to you by fans of the series.
+#### A decompilation of New Play Control! Pikmin 2 (USA) brought to you by fans of the series
 
 ##### C++
 
@@ -7176,7 +7176,7 @@
 
 ### ⭐ 5
 
-#### A decompilation of New Play Control! Pikmin 1 (USA) brought to you by fans of the series.
+#### A decompilation of New Play Control! Pikmin 1 (USA) brought to you by fans of the series
 
 ##### C
 
@@ -7184,9 +7184,9 @@
 
 ### ⭐ 1
 
-#### A command-line C# program to clean-up the Pikmin 2 repository before a commit.
+#### A command-line C-Sharp program to clean-up the Pikmin 2 repository before a commit
 
-##### C#
+##### C-Sharp
 
 ## projectPiki/pikmin1-syscore
 
@@ -7200,7 +7200,7 @@
 
 ### ⭐ 332
 
-#### A decompilation of Pikmin 2 (USA) brought to you by fans of the series.
+#### A decompilation of Pikmin 2 (USA) brought to you by fans of the series
 
 ##### Assembly
 
@@ -7216,9 +7216,9 @@
 
 ### ⭐ 12
 
-#### A set of tools developed in C# aiding disassembly and conversion of PowerPC to C++
+#### A set of tools developed in C-Sharp aiding disassembly and conversion of PowerPC to C++
 
-##### C#
+##### C-Sharp
 
 ## intns/mapdas
 
@@ -7226,7 +7226,7 @@
 
 #### A set of tools surrounding Gekko/Dolphin Metrowerks symbol map (*.map) and executable (*.dol) files
 
-##### C#
+##### C-Sharp
 
 ###### codewarrior
 
@@ -7238,7 +7238,7 @@
 
 ### ⭐ 1.8k
 
-#### Smaller, easier, more powerful, and more reliable than make. An implementation of djb's redo.
+#### Smaller, easier, more powerful, and more reliable than make. An implementation of djb's redo
 
 ##### Python
 
@@ -7288,7 +7288,7 @@
 
 ### ⭐ 105
 
-#### A decompilation of Rock Band 3 brought to you by a bunch of clever folks.
+#### A decompilation of Rock Band 3 brought to you by a bunch of clever folks
 
 ##### C++
 
@@ -7304,7 +7304,7 @@
 
 ### ⭐ 12
 
-#### Rust disassembler and assembler for the PowerPC ISA.
+#### Rust disassembler and assembler for the PowerPC ISA
 
 ##### Rust
 
@@ -7344,13 +7344,13 @@
 
 #### Tech Demos for Unity 2D Features
 
-##### C#
+##### C-Sharp
 
 ## blocksds/ndstool
 
 ### ⭐ 10
 
-#### Tool to manipulate Nintendo DS ROMs.
+#### Tool to manipulate Nintendo DS ROMs
 
 ##### C++
 
@@ -7466,17 +7466,17 @@
 
 ### ⭐ 31
 
-#### List of awesome projects related to BlocksDS.
+#### List of awesome projects related to BlocksDS
 
-###### awesome-list
+##### awesome-list
 
-###### blocksds
+##### blocksds
 
-###### nintendo-ds
+##### nintendo-ds
 
-###### nintendo-ds-homebrew
+##### nintendo-ds-homebrew
 
-###### nintendo-dsi
+##### nintendo-dsi
 
 ## blocksds/libnds
 
@@ -7498,7 +7498,7 @@
 
 ### ⭐ 42.0k
 
-#### Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!
+#### Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work
 
 ##### Python
 
@@ -7532,7 +7532,7 @@
 
 ### ⭐ 8.5k
 
-#### A powerful and user-friendly binary analysis platform!
+#### A powerful and user-friendly binary analysis platform
 
 ##### Python
 
@@ -7566,7 +7566,7 @@
 
 ### ⭐ 11.6k
 
-#### A framework for few-shot evaluation of language models.
+#### A framework for few-shot evaluation of language models
 
 ##### Python
 
@@ -7638,7 +7638,7 @@
 
 ### ⭐ 9.2k
 
-#### GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
+#### GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal
 
 ##### Shell
 
@@ -7678,7 +7678,7 @@
 
 ### ⭐ 24.2k
 
-#### Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot.
+#### Community-contributed instructions, prompts, and configurations to help you make the most of GitHub Copilot
 
 ##### Python
 
@@ -7696,9 +7696,9 @@
 
 #### A collection of useful .gitignore templates
 
-###### git
+##### git
 
-###### gitignore
+##### gitignore
 
 ## StefanoCecere/awesome-opensource-unity
 
@@ -7706,15 +7706,15 @@
 
 #### a list of curated opensource Unity packages for future proof Game Developers
 
-###### assets
+##### assets
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### creative-commons
+##### creative-commons
 
-###### game
+##### game
 
 ## CookiePLMonster/SilentPatchNFSUG
 
@@ -7854,7 +7854,7 @@
 
 ### ⭐ 2.3k
 
-#### Black hole simulation project:
+#### Black hole simulation project
 
 ##### C++
 
@@ -7954,7 +7954,7 @@
 
 #### Sonic CD PC Disassembly
 
-##### C#
+##### C-Sharp
 
 ## sonicretro/s2smsdisasm
 
@@ -7984,7 +7984,7 @@
 
 #### Editor for Sonic Generations .ar.00/.pfd archives
 
-##### C#
+##### C-Sharp
 
 ## sonicretro/ristar
 
@@ -8128,7 +8128,7 @@
 
 ### ⭐ 623
 
-#### Awesome website for reverse engineering retro games:
+#### Awesome website for reverse engineering retro games
 
 ##### JavaScript
 
@@ -8144,7 +8144,7 @@
 
 ### ⭐ 35
 
-#### List of Game Decompilations i could gather from around the internet.
+#### List of Game Decompilations i could gather from around the internet
 
 ##### HTML
 
@@ -8164,9 +8164,9 @@
 
 #### The Decompilation Wiki: info on all things decompilation
 
-###### decompilation
+##### decompilation
 
-###### wiki
+##### wiki
 
 ## lab313ru/quackshot_src
 
@@ -8204,7 +8204,7 @@
 
 ### ⭐ 33
 
-#### dedicated to learning the C programming language! Whether you're a programming novice or transitioning to C from another language, this repository aims to provide a structured and supportive environment for your learning journey.
+#### dedicated to learning the C programming language! Whether you're a programming novice or transitioning to C from another language, this repository aims to provide a structured and supportive environment for your learning journey
 
 ##### C
 
@@ -8220,7 +8220,7 @@
 
 ### ⭐ 6.7k
 
-#### An open-source 3DS emulator project based on Citra.
+#### An open-source 3DS emulator project based on Citra
 
 ##### C++
 
@@ -8228,7 +8228,7 @@
 
 ### ⭐ 3.5k
 
-#### Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent. Stop babysitting your terminal. Employ a Peon today.
+#### Warcraft III Peon voice notifications (+ more!) for Claude Code, Codex, IDEs, and any AI agent. Stop babysitting your terminal. Employ a Peon today
 
 ##### Shell
 
@@ -8262,7 +8262,7 @@
 
 ### ⭐ 61
 
-#### Reverse-engineering project of the 1999 PlayStation game Legacy of Kain: Soul Reaver, from MIPS to C.
+#### Reverse-engineering project of the 1999 PlayStation game Legacy of Kain: Soul Reaver, from MIPS to C
 
 ##### C
 
@@ -8270,7 +8270,7 @@
 
 ### ⭐ 22
 
-#### Decompilation project of Resident Evil - Code: Veronica X (GC) which aims to reconstruct the source code of the game.
+#### Decompilation project of Resident Evil - Code: Veronica X (GC) which aims to reconstruct the source code of the game
 
 ##### C
 
@@ -8286,7 +8286,7 @@
 
 ### ⭐ 16
 
-#### Decompilation project of Resident Evil - Code: Veronica (DC) which aims to reconstruct the source code of the game.
+#### Decompilation project of Resident Evil - Code: Veronica (DC) which aims to reconstruct the source code of the game
 
 ##### C
 
@@ -8328,7 +8328,7 @@
 
 ### ⭐ 141
 
-#### Decompilation project of Resident Evil - Code: Veronica X (PS2) which aims to reconstruct the source code of the game.
+#### Decompilation project of Resident Evil - Code: Veronica X (PS2) which aims to reconstruct the source code of the game
 
 ##### C
 
@@ -8376,7 +8376,7 @@
 
 ### ⭐ 37.3k
 
-#### The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
+#### The LLVM Project is a collection of modular and reusable compiler and toolchain technologies
 
 ##### LLVM
 
@@ -8682,7 +8682,7 @@
 
 ### ⭐ 310
 
-#### Let's try to make a Wii U Toolchain / SDK for creating rpx/rpl.
+#### Let's try to make a Wii U Toolchain / SDK for creating rpx/rpl
 
 ##### C
 
@@ -8760,7 +8760,7 @@
 
 ### ⭐ 2.1k
 
-#### vgmstream - A library for playback of various streamed audio formats used in video games.
+#### vgmstream - A library for playback of various streamed audio formats used in video games
 
 ##### C
 
@@ -8778,7 +8778,7 @@
 
 ### ⭐ 2
 
-#### Decompilation of "sph_util", the set of speech sample generation utilities from the Game.Com SDK.
+#### Decompilation of "sph_util", the set of speech sample generation utilities from the Game.Com SDK
 
 ##### C
 
@@ -8818,7 +8818,7 @@
 
 ### ⭐ 5
 
-#### A WIP decompilation of the Switch version of Retro City Rampage DX.
+#### A WIP decompilation of the Switch version of Retro City Rampage DX
 
 ##### C++
 
@@ -8826,7 +8826,7 @@
 
 ### ⭐ 5
 
-#### Encrypts & hashes / decrypts & verifies Tetris 99 save files.
+#### Encrypts & hashes / decrypts & verifies Tetris 99 save files
 
 ##### C
 
@@ -8834,7 +8834,7 @@
 
 ### ⭐ 5
 
-#### Decompresses and decrypts files from Phantasy Star 0.
+#### Decompresses and decrypts files from Phantasy Star 0
 
 ##### C
 
@@ -8850,7 +8850,7 @@
 
 ### ⭐ 6
 
-#### Decodes Mario Kart DS Time Trial codes and prints info.
+#### Decodes Mario Kart DS Time Trial codes and prints info
 
 ##### C
 
@@ -8866,7 +8866,7 @@
 
 ### ⭐ 8
 
-#### A decompressor implementation for Mario Tennis Aces' type-0x50 compression made by reverse engineering its code.
+#### A decompressor implementation for Mario Tennis Aces' type-0x50 compression made by reverse engineering its code
 
 ##### C
 
@@ -8876,13 +8876,13 @@
 
 #### Extracts/repacks XBOX 360 XPR2 archives, as used in Zuma and possible a few other games
 
-##### C#
+##### C-Sharp
 
 ## simontime/ArikaTools
 
 ### ⭐ 11
 
-#### Tools for extracting data from Arika-developed Dr. Mario games.
+#### Tools for extracting data from Arika-developed Dr. Mario games
 
 ##### C
 
@@ -8890,7 +8890,7 @@
 
 ### ⭐ 90
 
-#### Decrypts course data from Super Mario Maker 2.
+#### Decrypts course data from Super Mario Maker 2
 
 ##### C
 
@@ -8898,7 +8898,7 @@
 
 ### ⭐ 1
 
-#### Extracts the snddata.obj files from Wave Race: Blue Storm and 1080 Avalanche for Gamecube.
+#### Extracts the snddata.obj files from Wave Race: Blue Storm and 1080 Avalanche for Gamecube
 
 ##### C
 
@@ -8922,7 +8922,7 @@
 
 ### ⭐ 5
 
-#### Accurate decompilation of Mario Kart DS' Time Trial code encoder.
+#### Accurate decompilation of Mario Kart DS' Time Trial code encoder
 
 ##### C
 
@@ -8952,7 +8952,7 @@
 
 ### ⭐ 42
 
-#### Reverse engineering work of Nintendo's SEAD library.
+#### Reverse engineering work of Nintendo's SEAD library
 
 ##### C++
 
@@ -8968,7 +8968,7 @@
 
 ### ⭐ 24
 
-#### Extracts assets from NVIDIA Shield iQiyi Nintendo games.
+#### Extracts assets from NVIDIA Shield iQiyi Nintendo games
 
 ##### C++
 
@@ -9076,7 +9076,7 @@
 
 ### ⭐ 705
 
-#### Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol!
+#### Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol
 
 ##### C
 
@@ -9136,15 +9136,15 @@
 
 #### Information on the WIP Custom Nintendo WiiU/3DS/2DS server and service replacements
 
-###### custom-server
+##### custom-server
 
-###### custom-service
+##### custom-service
 
-###### custom-services
+##### custom-services
 
-###### hacktoberfest
+##### hacktoberfest
 
-###### reverse-engineering
+##### reverse-engineering
 
 ## PretendoNetwork/Inkay
 
@@ -9158,7 +9158,7 @@
 
 ### ⭐ 77
 
-#### Motorola 68000 assembler, clone of SN 68k (A.K.A. asm68k).
+#### Motorola 68000 assembler, clone of SN 68k (A.K.A. asm68k)
 
 ##### C
 
@@ -9192,7 +9192,7 @@
 
 ### ⭐ 23
 
-#### This project contains the article "Collision Detection with Swept Spheres and Ellipsoids" by Jorrit Rouwé and source code. An article about collision detection between swept ellipsoids and polygons written in 2003.
+#### This project contains the article "Collision Detection with Swept Spheres and Ellipsoids" by Jorrit Rouwé and source code. An article about collision detection between swept ellipsoids and polygons written in 2003
 
 ##### C++
 
@@ -9260,13 +9260,13 @@
 
 #### Combined repo for the RTX-Remix runtime and toolkit
 
-###### nvidia
+##### nvidia
 
-###### path-tracing
+##### path-tracing
 
-###### rtx
+##### rtx
 
-###### rtx-remix
+##### rtx-remix
 
 ## nodejs/node
 
@@ -9292,7 +9292,7 @@
 
 #### Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows
 
-##### C#
+##### C-Sharp
 
 ###### advanced-paste
 
@@ -9308,7 +9308,7 @@
 
 ### ⭐ 19.9k
 
-#### Fluent UI web represents a collection of utilities, React components, and web components for building web applications.
+#### Fluent UI web represents a collection of utilities, React components, and web components for building web applications
 
 ##### TypeScript
 
@@ -9336,7 +9336,7 @@
 
 ### ⭐ 108.1k
 
-#### TypeScript is a superset of JavaScript that compiles to clean JavaScript output.
+#### TypeScript is a superset of JavaScript that compiles to clean JavaScript output
 
 ##### TypeScript
 
@@ -9352,7 +9352,7 @@
 
 ### ⭐ 102.1k
 
-#### The new Windows Terminal and the original Windows console host, all in the same place!
+#### The new Windows Terminal and the original Windows console host, all in the same place
 
 ##### C++
 
@@ -9426,7 +9426,7 @@
 
 ### ⭐ 409
 
-#### A command-line tool for the conversion of 3D model assets on the FBX file format to the glTF file format.
+#### A command-line tool for the conversion of 3D model assets on the FBX file format to the glTF file format
 
 ##### C++
 
@@ -9440,7 +9440,7 @@
 
 ### ⭐ 396
 
-#### Headers for the Godot API supplied by the GDNative module.
+#### Headers for the Godot API supplied by the GDNative module
 
 ##### C
 
@@ -9464,15 +9464,15 @@
 
 ### ⭐ 272
 
-#### Godot C# extension for Visual Studio
+#### Godot C-Sharp extension for Visual Studio
 
-##### C#
+##### C-Sharp
 
 ## godotengine/godot-csharp-vscode
 
 ### ⭐ 160
 
-#### Debugger and utilities for working with Godot C# projects in VSCode
+#### Debugger and utilities for working with Godot C-Sharp projects in VSCode
 
 ##### TypeScript
 
@@ -9498,15 +9498,15 @@
 
 #### A Framework for building Themes
 
-###### base16
+##### base16
 
-###### colour-schemes
+##### colour-schemes
 
-###### framework
+##### framework
 
-###### guidelines
+##### guidelines
 
-###### themes
+##### themes
 
 ## godotengine/godot-syntax-themes
 
@@ -9514,15 +9514,15 @@
 
 #### Syntax themes for the Godot Engine script editor
 
-###### ayu
+##### ayu
 
-###### ayu-mirage
+##### ayu-mirage
 
-###### ayu-mirage-theme
+##### ayu-mirage-theme
 
-###### ayu-theme
+##### ayu-theme
 
-###### darcula
+##### darcula
 
 ## godotengine/godot-git-plugin
 
@@ -9564,15 +9564,15 @@
 
 #### A collection of (mostly) technical things every software developer should know about
 
-###### cc-by
+##### cc-by
 
-###### collection
+##### collection
 
-###### computer-science
+##### computer-science
 
-###### educational
+##### educational
 
-###### novice
+##### novice
 
 ## godotengine/godot-docs
 
@@ -9580,17 +9580,17 @@
 
 #### Godot Engine official documentation
 
-###### reStructuredText
+##### reStructuredText
 
-###### docs
+##### docs
 
-###### documentation
+##### documentation
 
-###### game-development
+##### game-development
 
-###### game-engine
+##### game-engine
 
-###### gamedev
+##### gamedev
 
 ## godotengine/godot-proposals
 
@@ -9618,7 +9618,7 @@
 
 ### ⭐ 452
 
-#### A module to simplify the use of the Blender Python API.
+#### A module to simplify the use of the Blender Python API
 
 ##### Python
 
@@ -9626,7 +9626,7 @@
 
 ### ⭐ 1.1k
 
-#### Render framework for NPR.
+#### Render framework for NPR
 
 ##### Python
 
@@ -9642,7 +9642,7 @@
 
 ### ⭐ 6
 
-#### Static recompilation of Pilotwings 64 (WIP).
+#### Static recompilation of Pilotwings 64 (WIP)
 
 ##### C++
 
@@ -9650,7 +9650,7 @@
 
 ### ⭐ 9
 
-#### Decompilation of Pilotwings 64 (WIP).
+#### Decompilation of Pilotwings 64 (WIP)
 
 ##### C
 
@@ -9658,7 +9658,7 @@
 
 ### ⭐ 149
 
-#### Runtime for traditional ports or recompilations of N64 games.
+#### Runtime for traditional ports or recompilations of N64 games
 
 ##### C++
 
@@ -9714,15 +9714,15 @@
 
 #### Technical articles about console architecture
 
-###### architecture
+##### architecture
 
-###### articles
+##### articles
 
-###### computer-architecture
+##### computer-architecture
 
-###### console
+##### console
 
-###### cpu
+##### cpu
 
 ## GTAmodding/Community-Plugins
 
@@ -9734,7 +9734,7 @@
 
 ### ⭐ 7
 
-#### Silent's ASI Loader. For education purposes only.
+#### Silent's ASI Loader. For education purposes only
 
 ##### C++
 
@@ -9762,7 +9762,7 @@
 
 ### ⭐ 98
 
-#### Framerate Vigilante mission is a reverse engineering based side mission in Grand Theft Auto: San Andreas, in which the player is required to chase down and fix the framerate related issues in the game with unlocked framelimiter.
+#### Framerate Vigilante mission is a reverse engineering based side mission in Grand Theft Auto: San Andreas, in which the player is required to chase down and fix the framerate related issues in the game with unlocked framelimiter
 
 ##### C++
 
@@ -9770,7 +9770,7 @@
 
 ### ⭐ 3
 
-#### Static web assets for doldecomp projects.
+#### Static web assets for doldecomp projects
 
 ## GNOME/gimp
 
@@ -9786,7 +9786,7 @@
 
 #### High Level API Components for Runtime NavMesh Building
 
-##### C#
+##### C-Sharp
 
 ## Unity-Technologies/BoatAttack
 
@@ -9794,7 +9794,7 @@
 
 #### Demo Project using the Universal RP from Unity3D
 
-##### C#
+##### C-Sharp
 
 ## Unity-Technologies/FPSSample
 
@@ -9802,7 +9802,7 @@
 
 #### A first person multiplayer shooter example project in Unity
 
-##### C#
+##### C-Sharp
 
 ## Unity-Technologies/EntityComponentSystemSamples
 
@@ -9810,7 +9810,7 @@
 
 #### No description available
 
-##### C#
+##### C-Sharp
 
 ###### auto-vectorisation
 
@@ -9826,17 +9826,17 @@
 
 ### ⭐ 12.7k
 
-#### Unity C# reference source code.
+#### Unity C-Sharp reference source code
 
-##### C#
+##### C-Sharp
 
 ## Unity-Technologies/ml-agents
 
 ### ⭐ 19.2k
 
-#### The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning.
+#### The Unity Machine Learning Agents Toolkit (ML-Agents) is an open-source project that enables games and simulations to serve as environments for training intelligent agents using deep reinforcement learning and imitation learning
 
-##### C#
+##### C-Sharp
 
 ###### deep-learning
 
@@ -9852,9 +9852,9 @@
 
 ### ⭐ 1.5k
 
-#### An efficient and versatile input system for Unity.
+#### An efficient and versatile input system for Unity
 
-##### C#
+##### C-Sharp
 
 ###### devices
 
@@ -9870,9 +9870,9 @@
 
 ### ⭐ 700
 
-#### Examples of various Unity 2D Physics components and features.
+#### Examples of various Unity 2D Physics components and features
 
-##### C#
+##### C-Sharp
 
 ###### 2d
 
@@ -9884,7 +9884,7 @@
 
 ### ⭐ 157.6k
 
-#### 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
+#### 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training
 
 ##### Python
 
@@ -9902,7 +9902,7 @@
 
 ### ⭐ 33.0k
 
-#### 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.
+#### 🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch
 
 ##### Python
 
@@ -9938,7 +9938,7 @@
 
 ### ⭐ 978
 
-#### A subtle dark colored UI theme for Atom.
+#### A subtle dark colored UI theme for Atom
 
 ##### Less
 
@@ -10024,7 +10024,7 @@
 
 ### ⭐ 2.3k
 
-#### Chocolate Doom is a Doom source port that is minimalist and historically accurate.
+#### Chocolate Doom is a Doom source port that is minimalist and historically accurate
 
 ##### C
 
@@ -10042,9 +10042,9 @@
 
 ### ⭐ 18.0k
 
-#### rhythm is just a *click* away!
+#### rhythm is just a *click* away
 
-##### C#
+##### C-Sharp
 
 ###### beatmap
 
@@ -10134,7 +10134,7 @@
 
 ### ⭐ 1.6k
 
-#### Free, open-source VHS effect. Standalone application + plugin (After Effects, Premiere, and OpenFX).
+#### Free, open-source VHS effect. Standalone application + plugin (After Effects, Premiere, and OpenFX)
 
 ##### Rust
 
@@ -10148,7 +10148,7 @@
 
 ### ⭐ 4
 
-#### A complete Blender add-on structure that is easily reloadable as changes are made.
+#### A complete Blender add-on structure that is easily reloadable as changes are made
 
 ##### Python
 
@@ -10218,7 +10218,7 @@
 
 ### ⭐ 22
 
-#### Tools for working with Retro game formats. Currently only supports Metroid Prime Remastered.
+#### Tools for working with Retro game formats. Currently only supports Metroid Prime Remastered
 
 ##### Rust
 
@@ -10236,7 +10236,7 @@
 
 ### ⭐ 48
 
-#### A matching decompilation of Metroid Prime 2: Echoes.
+#### A matching decompilation of Metroid Prime 2: Echoes
 
 ##### C++
 
@@ -10262,7 +10262,7 @@
 
 ### ⭐ 1
 
-#### Cross-platform asset viewer for Super Mario Strikers (GC 2005). Requires legitimate game copy - no assets included. Built with C++, OpenGL, and CMake.
+#### Cross-platform asset viewer for Super Mario Strikers (GC 2005). Requires legitimate game copy - no assets included. Built with C++, OpenGL, and CMake
 
 ##### C++
 
@@ -10278,7 +10278,7 @@
 
 ### ⭐ 487
 
-#### An in-progress decompilation of the 1.1 US release of Silent Hill on the Playstation 1.
+#### An in-progress decompilation of the 1.1 US release of Silent Hill on the Playstation 1
 
 ##### C
 
@@ -10346,7 +10346,7 @@
 
 ### ⭐ 9
 
-#### Common Mario Party engine code used in the Hudson Soft titles.
+#### Common Mario Party engine code used in the Hudson Soft titles
 
 ##### C
 
@@ -10402,7 +10402,7 @@
 
 ### ⭐ 24
 
-#### A decompilation of the 5-23-2001 version of the Dolphin SDK Libraries.
+#### A decompilation of the 5-23-2001 version of the Dolphin SDK Libraries
 
 ##### C
 
@@ -10420,15 +10420,15 @@
 
 #### An archive of John Carmack’s .plan files in readable markdown format
 
-###### carmack
+##### carmack
 
-###### doom
+##### doom
 
-###### doom-2
+##### doom-2
 
-###### quake
+##### quake
 
-###### quake-engine
+##### quake-engine
 
 ## RPCS3/rpcs3
 
@@ -10452,7 +10452,7 @@
 
 ### ⭐ 14.7k
 
-#### Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements.
+#### Dolphin is a GameCube / Wii emulator, allowing you to play games for these two platforms on PC with improvements
 
 ##### C++
 
@@ -10514,7 +10514,7 @@
 
 ### ⭐ 4.3k
 
-#### Talk to God on up to 64 cores. Final snapshot of the Third Temple.
+#### Talk to God on up to 64 cores. Final snapshot of the Third Temple
 
 ##### HolyC
 
@@ -10558,7 +10558,7 @@
 
 ### ⭐ 1.3k
 
-#### higan is a multi-system emulator focused on accuracy, preservation, and configurability.
+#### higan is a multi-system emulator focused on accuracy, preservation, and configurability
 
 ##### GLSL
 
@@ -10570,7 +10570,7 @@
 
 ### ⭐ 1.9k
 
-#### bsnes is a Super Nintendo (SNES) emulator focused on performance, features, and ease of use.
+#### bsnes is a Super Nintendo (SNES) emulator focused on performance, features, and ease of use
 
 ##### C++
 
@@ -10586,13 +10586,13 @@
 
 ### ⭐ 12
 
-#### bsnes is a Super Nintendo (SNES) emulator focused on performance, features, and ease of use.
+#### bsnes is a Super Nintendo (SNES) emulator focused on performance, features, and ease of use
 
 ## byuu/higan
 
 ### ⭐ 13
 
-#### higan is a multi-system emulator focused on accuracy, preservation, and configurability.
+#### higan is a multi-system emulator focused on accuracy, preservation, and configurability
 
 ## GraphiteEditor/Graphite
 
@@ -10616,9 +10616,9 @@
 
 ### ⭐ 548
 
-#### OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C#, with capabilities inspired by the best of the 4X genre and lessons learned from modding Civ3.
+#### OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C-Sharp, with capabilities inspired by the best of the 4X genre and lessons learned from modding Civ3
 
-##### C#
+##### C-Sharp
 
 ###### 4x-strategy-game
 
@@ -10650,7 +10650,7 @@
 
 ### ⭐ 437.9k
 
-#### freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
+#### freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free
 
 ##### TypeScript
 
@@ -10676,7 +10676,7 @@
 
 ### ⭐ 14
 
-#### GXT tools for GTA Chinatown Wars.
+#### GXT tools for GTA Chinatown Wars
 
 ##### C++
 
@@ -10702,7 +10702,7 @@
 
 ### ⭐ 1.8k
 
-#### The Ultimate ASI Loader is a proxy DLL that loads custom .asi libraries into any game process.
+#### The Ultimate ASI Loader is a proxy DLL that loads custom .asi libraries into any game process
 
 ##### C++
 
@@ -10718,7 +10718,7 @@
 
 ### ⭐ 55
 
-#### A collection of gifs made out of almost every dialogue in GTA and other games.
+#### A collection of gifs made out of almost every dialogue in GTA and other games
 
 ##### C++
 
@@ -10864,7 +10864,7 @@
 
 ### ⭐ 9.1k
 
-#### PyTorch tutorials.
+#### PyTorch tutorials
 
 ##### Python
 
@@ -10872,7 +10872,7 @@
 
 ### ⭐ 23.8k
 
-#### A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc.
+#### A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc
 
 ##### Python
 
@@ -10920,7 +10920,7 @@
 
 ### ⭐ 4
 
-#### This is a NodeJS designed to import converted RPG Maker 2000/2003 projects into modern RPG Maker MV data files.
+#### This is a NodeJS designed to import converted RPG Maker 2000/2003 projects into modern RPG Maker MV data files
 
 ##### TypeScript
 
@@ -10928,7 +10928,7 @@
 
 ### ⭐ 1
 
-#### A reproducible SQL database of Super Mario 64 data.
+#### A reproducible SQL database of Super Mario 64 data
 
 ##### Python
 
@@ -10952,7 +10952,7 @@
 
 ### ⭐ 573
 
-#### A decompiler targeting MIPS, PowerPC, and ARM.
+#### A decompiler targeting MIPS, PowerPC, and ARM
 
 ##### Python
 
@@ -11078,7 +11078,7 @@
 
 ### ⭐ 4
 
-#### Library for importing and exporting RAGE asset files.
+#### Library for importing and exporting RAGE asset files
 
 ##### Python
 
@@ -11086,7 +11086,7 @@
 
 ### ⭐ 15
 
-#### Experimental fork with Red Dead Redemption 2 support.
+#### Experimental fork with Red Dead Redemption 2 support
 
 ##### Python
 
@@ -11128,31 +11128,31 @@
 
 #### :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games
 
-###### artificial-intelligence
+##### artificial-intelligence
 
-###### awesome
+##### awesome
 
-###### awesome-game
+##### awesome-game
 
-###### awesome-list
+##### awesome-list
 
-###### data-mining
+##### data-mining
 
 ## radek-sprta/awesome-game-remakes
 
 ### ⭐ 1.3k
 
-#### Actively maintained open-source game remakes.
+#### Actively maintained open-source game remakes
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### engine
+##### engine
 
-###### game
+##### game
 
-###### games
+##### games
 
 ## OpenRCT2/OpenRCT2
 
@@ -11176,17 +11176,17 @@
 
 ### ⭐ 1.3k
 
-#### Awesome list of resources for Game Engine Development.
+#### Awesome list of resources for Game Engine Development
 
-###### articles
+##### articles
 
-###### assets
+##### assets
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### computer-graphics
+##### computer-graphics
 
 ## felipefialho/awesome-made-by-brazilians
 
@@ -11194,15 +11194,15 @@
 
 #### 🇧🇷 A collection of amazing open source projects built by brazilian developers
 
-###### awesome
+##### awesome
 
-###### awesome-brazil
+##### awesome-brazil
 
-###### awesome-opensource
+##### awesome-opensource
 
-###### awesomebrazil
+##### awesomebrazil
 
-###### css
+##### css
 
 ## 3D-Vision-World/awesome-NeRF-and-3DGS-SLAM
 
@@ -11210,79 +11210,79 @@
 
 #### A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites
 
-###### 3dgs
+##### 3dgs
 
-###### awesome
+##### awesome
 
-###### gaussiansplatting
+##### gaussiansplatting
 
-###### lidar-slam
+##### lidar-slam
 
-###### nerf
+##### nerf
 
 ## typeddjango/awesome-python-typing
 
 ### ⭐ 1.9k
 
-#### Collection of awesome Python types, stubs, plugins, and tools to work with them.
+#### Collection of awesome Python types, stubs, plugins, and tools to work with them
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### mypy
+##### mypy
 
-###### mypy-plugins
+##### mypy-plugins
 
-###### mypy-stubs
+##### mypy-stubs
 
 ## michelpereira/awesome-games-of-coding
 
 ### ⭐ 2.1k
 
-#### A curated list of games that can teach you how to learn a programming language.
+#### A curated list of games that can teach you how to learn a programming language
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### game
+##### game
 
-###### guido-van-robot
+##### guido-van-robot
 
-###### programming-language
+##### programming-language
 
 ## stevemao/awesome-git-addons
 
 ### ⭐ 2.1k
 
-#### :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
+#### :sunglasses: A curated list of add-ons that extend/enhance the git CLI
 
-###### add-on
+##### add-on
 
-###### add-ons
+##### add-ons
 
-###### addon
+##### addon
 
-###### addons
+##### addons
 
-###### awesome
+##### awesome
 
 ## eug/awesome-opengl
 
 ### ⭐ 2.4k
 
-#### A curated list of awesome OpenGL libraries, debuggers and resources.
+#### A curated list of awesome OpenGL libraries, debuggers and resources
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### computer-graphics
+##### computer-graphics
 
-###### game-development
+##### game-development
 
-###### glsl-editors
+##### glsl-editors
 
 ## michelpereira/awesome-open-source-games
 
@@ -11290,13 +11290,13 @@
 
 #### Collection of Games that have the source code available on GitHub
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### games
+##### games
 
-###### opensource
+##### opensource
 
 ## rekihattori/awesome-programmers
 
@@ -11316,17 +11316,17 @@
 
 ### ⭐ 2.6k
 
-#### Curated list of open-source, free as in freedom software.
+#### Curated list of open-source, free as in freedom software
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### free-software
+##### free-software
 
-###### gnu
+##### gnu
 
-###### gpl
+##### gpl
 
 ## gmh5225/awesome-game-security
 
@@ -11352,15 +11352,15 @@
 
 #### A curated list of awesome PICO-8 resources, carts, tools and more
 
-###### 8-bit-computer
+##### 8-bit-computer
 
-###### 8bit
+##### 8bit
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### cartridge
+##### cartridge
 
 ## dawdle-deer/awesome-learn-gamedev
 
@@ -11368,15 +11368,15 @@
 
 #### A curated collection of game development learning resources
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### education
+##### education
 
-###### game-development
+##### game-development
 
-###### gamedev
+##### gamedev
 
 ## mhxion/awesome-discord-communities
 
@@ -11418,17 +11418,17 @@
 
 ### ⭐ 5.4k
 
-#### A curated list of awesome CMake resources, scripts, modules and examples.
+#### A curated list of awesome CMake resources, scripts, modules and examples
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### cmake
+##### cmake
 
-###### cmake-examples
+##### cmake-examples
 
-###### cmake-modules
+##### cmake-modules
 
 ## sindresorhus/awesome-chatgpt
 
@@ -11436,37 +11436,37 @@
 
 #### 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI
 
-###### ai
+##### ai
 
-###### artificial-intelligence
+##### artificial-intelligence
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### chatgpt
+##### chatgpt
 
 ## agmmnn/awesome-blender
 
 ### ⭐ 6.4k
 
-#### 🪐 A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.
+#### 🪐 A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone
 
-###### 3d
+##### 3d
 
-###### 3d-models
+##### 3d-models
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### blender
+##### blender
 
 ## Kristories/awesome-guidelines
 
 ### ⭐ 10.7k
 
-#### A curated list of high quality coding style conventions and standards.
+#### A curated list of high quality coding style conventions and standards
 
 ##### JavaScript
 
@@ -11484,7 +11484,7 @@
 
 ### ⭐ 16.3k
 
-#### :video_game: :pencil: A list of Game Development resources to make magic happen.
+#### :video_game: :pencil: A list of Game Development resources to make magic happen
 
 ##### Markdown
 
@@ -11504,15 +11504,15 @@
 
 #### ✅ Curated list of resources for developers
 
-###### android
+##### android
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### conferences
+##### conferences
 
-###### hackathon
+##### hackathon
 
 ## e2b-dev/awesome-ai-agents
 
@@ -11520,21 +11520,21 @@
 
 #### A list of AI autonomous agents
 
-###### agent
+##### agent
 
-###### ai
+##### ai
 
-###### artificial-intelligence
+##### artificial-intelligence
 
-###### autogpt
+##### autogpt
 
-###### autonomous-agents
+##### autonomous-agents
 
 ## viatsko/awesome-vscode
 
 ### ⭐ 28.6k
 
-#### 🎨 A curated list of delightful VS Code packages and resources.
+#### 🎨 A curated list of delightful VS Code packages and resources
 
 ##### JavaScript
 
@@ -11552,17 +11552,17 @@
 
 ### ⭐ 55.6k
 
-#### A list of cool features of Git and GitHub.
+#### A list of cool features of Git and GitHub
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### git
+##### git
 
-###### github
+##### github
 
-###### list
+##### list
 
 ## godotengine/awesome-godot
 
@@ -11570,29 +11570,29 @@
 
 #### A curated list of free/libre plugins, scripts and add-ons for Godot
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### game-development
+##### game-development
 
-###### godot
+##### godot
 
-###### godot-engine
+##### godot-engine
 
 ## oz123/awesome-c
 
 ### ⭐ 11.1k
 
-#### A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-... projects out there.
+#### A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-... projects out there
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### c
+##### c
 
-###### list
+##### list
 
 ## eiroca/awesome-list
 
@@ -11600,21 +11600,21 @@
 
 #### Awesome Lists of retrocomputing resources (6502, Apple 2, Atari, ...)
 
-###### 6502
+##### 6502
 
-###### 8080
+##### 8080
 
-###### apple2
+##### apple2
 
-###### atari
+##### atari
 
-###### awesome
+##### awesome
 
 ## vinta/awesome-python
 
 ### ⭐ 286.2k
 
-#### An opinionated list of awesome Python frameworks, libraries, software and resources.
+#### An opinionated list of awesome Python frameworks, libraries, software and resources
 
 ##### Python
 
@@ -11634,37 +11634,37 @@
 
 #### 😎 Awesome lists about all kinds of interesting topics
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### lists
+##### lists
 
-###### resources
+##### resources
 
-###### unicorns
+##### unicorns
 
 ## fffaraz/awesome-cpp
 
 ### ⭐ 70.1k
 
-#### A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
+#### A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### c
+##### c
 
-###### c-plus-plus
+##### c-plus-plus
 
-###### cpp
+##### cpp
 
 ## papers-we-love/papers-we-love
 
 ### ⭐ 103.9k
 
-#### Papers from the computer science community to read and discuss.
+#### Papers from the computer science community to read and discuss
 
 ##### Shell
 
@@ -11700,7 +11700,7 @@
 
 ### ⭐ 898
 
-#### The PCSX-Redux project is a collection of tools, research, hardware design, and libraries aiming at development and reverse engineering on the PlayStation 1. The core product itself, PCSX-Redux, is yet another fork of the Playstation emulator, PCSX.
+#### The PCSX-Redux project is a collection of tools, research, hardware design, and libraries aiming at development and reverse engineering on the PlayStation 1. The core product itself, PCSX-Redux, is yet another fork of the Playstation emulator, PCSX
 
 ##### C++
 
@@ -11710,7 +11710,7 @@
 
 ### ⭐ 1.2k
 
-#### A cycle-accurate Nintendo Game Boy Advance emulator.
+#### A cycle-accurate Nintendo Game Boy Advance emulator
 
 ##### C++
 
@@ -11728,9 +11728,9 @@
 
 ### ⭐ 7
 
-#### Tool for disassembling and re-assembling Nintendo Relocatable Module (.rel) files.
+#### Tool for disassembling and re-assembling Nintendo Relocatable Module (.rel) files
 
-##### C#
+##### C-Sharp
 
 ## Sammi-Husky/Syriinge
 
@@ -11744,7 +11744,7 @@
 
 ### ⭐ 537
 
-#### Research and Reverse-Engineering project of Overwatch!
+#### Research and Reverse-Engineering project of Overwatch
 
 ##### C++
 
@@ -11776,7 +11776,7 @@
 
 ### ⭐ 141
 
-#### Decompilation of Mario Kart Double Dash!!
+#### Decompilation of Mario Kart Double Dash
 
 ##### C++
 
@@ -11784,7 +11784,7 @@
 
 ### ⭐ 19
 
-#### A work-in-progress matching decompilation of Mario Kart Wii.
+#### A work-in-progress matching decompilation of Mario Kart Wii
 
 ##### C
 
@@ -11792,7 +11792,7 @@
 
 ### ⭐ 79
 
-#### A decompilation of Kirby Air Ride brought to you by a bunch of clever folks.
+#### A decompilation of Kirby Air Ride brought to you by a bunch of clever folks
 
 ##### Assembly
 
@@ -11816,7 +11816,7 @@
 
 ### ⭐ 14
 
-#### A decompilation of the 4-20-2004 version of the Dolphin SDK Libraries.
+#### A decompilation of the 4-20-2004 version of the Dolphin SDK Libraries
 
 ##### C
 
@@ -11832,7 +11832,7 @@
 
 ### ⭐ 6
 
-#### A decompilation of the 4-17-2001 version of the Character Pipeline SDK component.
+#### A decompilation of the 4-17-2001 version of the Character Pipeline SDK component
 
 ##### C
 
@@ -11840,7 +11840,7 @@
 
 ### ⭐ 22
 
-#### A decompilation of Naruto: Gekitō Ninja Taisen! 4 brought to you by a bunch of clever folks.
+#### A decompilation of Naruto: Gekitō Ninja Taisen! 4 brought to you by a bunch of clever folks
 
 ##### Assembly
 
@@ -11848,7 +11848,7 @@
 
 ### ⭐ 28
 
-#### A disassembly of Sonic Riders.
+#### A disassembly of Sonic Riders
 
 ##### Assembly
 
@@ -11856,7 +11856,7 @@
 
 ### ⭐ 230
 
-#### A decompilation of Super Mario Sunshine brought to you by a bunch of clever folks.
+#### A decompilation of Super Mario Sunshine brought to you by a bunch of clever folks
 
 ##### C++
 
@@ -11872,7 +11872,7 @@
 
 ### ⭐ 7
 
-#### Blender 彩色渐变流动节点边框和连线(Rainbow Noodles & Borders),增强节点编辑体验, Blender超级技术交流社 多位群有共同完成.
+#### Blender 彩色渐变流动节点边框和连线(Rainbow Noodles & Borders),增强节点编辑体验, Blender超级技术交流社 多位群有共同完成
 
 ##### Python
 
@@ -11902,7 +11902,7 @@
 
 ### ⭐ 427
 
-#### The Blender Niftools Addon is a Blender add-on to enable import and export of NetImmese File Formats including .nif, .kf, .egm.
+#### The Blender Niftools Addon is a Blender add-on to enable import and export of NetImmese File Formats including .nif, .kf, .egm
 
 ##### Python
 
@@ -11928,7 +11928,7 @@
 
 ### ⭐ 137
 
-#### Modern microcode for N64 romhacks. Will make you want to finally ditch HLE.
+#### Modern microcode for N64 romhacks. Will make you want to finally ditch HLE
 
 ##### C
 
@@ -11936,7 +11936,7 @@
 
 ### ⭐ 483
 
-#### A Super Mario 64 decompilation repo based on CrashOveride95/ultrasm64 that aims to provide a flexible, easy-to-use base for creating romhacks.
+#### A Super Mario 64 decompilation repo based on CrashOveride95/ultrasm64 that aims to provide a flexible, easy-to-use base for creating romhacks
 
 ##### C
 
@@ -11944,9 +11944,9 @@
 
 ### ⭐ 5
 
-#### Various utilities for handling files from Sonic & All-Stars Racing Transformed.
+#### Various utilities for handling files from Sonic & All-Stars Racing Transformed
 
-##### C#
+##### C-Sharp
 
 ## Psycrow101/GIMP-hl-sprite-plugin
 
@@ -11976,7 +11976,7 @@
 
 ### ⭐ 23
 
-#### Python utility converting models from Source engine to GoldSource engine. This utility can convert models with any number of polygons.
+#### Python utility converting models from Source engine to GoldSource engine. This utility can convert models with any number of polygons
 
 ##### Python
 
@@ -11994,7 +11994,7 @@
 
 ### ⭐ 289
 
-#### A collection of my Ghidra scripts to facilitate reverse engineering and vulnerability research.
+#### A collection of my Ghidra scripts to facilitate reverse engineering and vulnerability research
 
 ##### Java
 
@@ -12092,7 +12092,7 @@
 
 ### ⭐ 31.6k
 
-#### The fundamental package for scientific computing with Python.
+#### The fundamental package for scientific computing with Python
 
 ##### Python
 
@@ -12124,7 +12124,7 @@
 
 #### Python Enhancement Proposals
 
-###### reStructuredText
+##### reStructuredText
 
 ## python/typeshed
 
@@ -12180,7 +12180,7 @@
 
 ### ⭐ 1
 
-#### Rewrite of elf2rso to do rso2elf instead.
+#### Rewrite of elf2rso to do rso2elf instead
 
 ##### C++
 
@@ -12206,13 +12206,13 @@
 
 #### A Remake of Super Mario Odyssey for the 3DS
 
-##### C#
+##### C-Sharp
 
 ## Radfordhound/HedgeLib
 
 ### ⭐ 117
 
-#### A C++ library and collection of tools that aims to make modding games in the Sonic the Hedgehog franchise easier.
+#### A C++ library and collection of tools that aims to make modding games in the Sonic the Hedgehog franchise easier
 
 ##### C++
 
@@ -12238,7 +12238,7 @@
 
 ### ⭐ 25
 
-#### Build Blender node trees with code.
+#### Build Blender node trees with code
 
 ##### Python
 
@@ -12288,7 +12288,7 @@
 
 #### A Super NES ROM Disassembler
 
-##### C#
+##### C-Sharp
 
 ###### disassembler
 
@@ -12408,7 +12408,7 @@
 
 ### ⭐ 18
 
-#### Decomp of Metroid 2 For the original Gameboy.
+#### Decomp of Metroid 2 For the original Gameboy
 
 ##### Assembly
 
@@ -12440,7 +12440,7 @@
 
 ### ⭐ 10.5k
 
-#### RenderDoc is a stand-alone graphics debugging tool.
+#### RenderDoc is a stand-alone graphics debugging tool
 
 ##### C++
 
@@ -12516,7 +12516,7 @@
 
 ### ⭐ 7
 
-#### Custom code framework for Super Mario Galaxy 2.
+#### Custom code framework for Super Mario Galaxy 2
 
 ##### C++
 
@@ -12526,13 +12526,13 @@
 
 #### a nice code injection engine for Wii games
 
-##### C#
+##### C-Sharp
 
 ## SMGCommunity/Garigari
 
 ### ⭐ 38
 
-#### A decompilation effort for Super Mario Galaxy 2.
+#### A decompilation effort for Super Mario Galaxy 2
 
 ##### C++
 
@@ -12570,21 +12570,21 @@
 
 #### A curated list of awesome game decompilations
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### awesome-lists
+##### awesome-lists
 
-###### curated-list
+##### curated-list
 
-###### decompilation
+##### decompilation
 
 ## SMGCommunity/Petari
 
 ### ⭐ 727
 
-#### Super Mario Galaxy 1 decompilation.
+#### Super Mario Galaxy 1 decompilation
 
 ##### C++
 
@@ -12592,7 +12592,7 @@
 
 ### ⭐ 9
 
-#### A decompilation of Lego Star Wars III: The Clone Wars on Wii brought to you by a bunch of clever folks.
+#### A decompilation of Lego Star Wars III: The Clone Wars on Wii brought to you by a bunch of clever folks
 
 ##### C
 
@@ -12640,7 +12640,7 @@
 
 ### ⭐ 76
 
-#### Tool for generating Clang's JSON Compilation Database files for make-based build systems.
+#### Tool for generating Clang's JSON Compilation Database files for make-based build systems
 
 ##### Go
 
@@ -12688,7 +12688,7 @@
 
 ### ⭐ 5
 
-#### A tool to automatically format MIDIs for Doom 64 EX which are also compatible with ports such as Doom 64 Remaster, Retribution, and DZDoom.
+#### A tool to automatically format MIDIs for Doom 64 EX which are also compatible with ports such as Doom 64 Remaster, Retribution, and DZDoom
 
 ##### MATLAB
 
@@ -12730,7 +12730,7 @@
 
 #### Doom builder modified to create maps for PsxDoom
 
-##### C#
+##### C-Sharp
 
 ## roeming/mssb-dtk
 
@@ -12768,7 +12768,7 @@
 
 ### ⭐ 55
 
-#### Official documentation repository for the Animation Nodes Project.
+#### Official documentation repository for the Animation Nodes Project
 
 ##### HTML
 
@@ -12776,7 +12776,7 @@
 
 ### ⭐ 1.2k
 
-#### Toolbox for molecular animations in Blender, powered by Geometry Nodes.
+#### Toolbox for molecular animations in Blender, powered by Geometry Nodes
 
 ##### Python
 
@@ -12810,7 +12810,7 @@
 
 ### ⭐ 569
 
-#### Grand Theft Auto V modding suite for Blender. This add-on allows the creation of modded game assets: 3D models, maps, interiors, animations, etc.
+#### Grand Theft Auto V modding suite for Blender. This add-on allows the creation of modded game assets: 3D models, maps, interiors, animations, etc
 
 ##### Python
 
@@ -12842,7 +12842,7 @@
 
 ### ⭐ 1
 
-#### Everything I've learned about BG3 files, assets, shaders, Blender importing and material recreation.
+#### Everything I've learned about BG3 files, assets, shaders, Blender importing and material recreation
 
 ##### Python
 
@@ -12864,9 +12864,9 @@
 
 ### ⭐ 1
 
-#### An addon for Blender 5.0 for importing GR2/DAE models that doesn't rely on OpenCOLLADA.
+#### An addon for Blender 5.0 for importing GR2/DAE models that doesn't rely on OpenCOLLADA
 
-##### C#
+##### C-Sharp
 
 ## martin-lorentzon/learn-bpy
 
@@ -12916,7 +12916,7 @@
 
 ### ⭐ 751
 
-#### The single, most comprehensive Game Boy technical reference.
+#### The single, most comprehensive Game Boy technical reference
 
 ##### Markdown
 
@@ -12952,7 +12952,7 @@
 
 ### ⭐ 51
 
-#### A digital repository of of homebrew games, patches, hackroms for old consoles. Provides community submission, tagging and rating features.
+#### A digital repository of of homebrew games, patches, hackroms for old consoles. Provides community submission, tagging and rating features
 
 ##### Python
 
@@ -12970,17 +12970,17 @@
 
 ### ⭐ 4.4k
 
-#### A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.
+#### A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs
 
-###### assembler
+##### assembler
 
-###### awesome
+##### awesome
 
-###### awesome-list
+##### awesome-list
 
-###### cartridge
+##### cartridge
 
-###### dmg
+##### dmg
 
 ## gbdev/rgbds
 
@@ -13030,7 +13030,7 @@
 
 ### ⭐ 15
 
-#### Utility for converting a Doom IWAD into a format for GBA Doom.
+#### Utility for converting a Doom IWAD into a format for GBA Doom
 
 ##### C++
 
@@ -13078,7 +13078,7 @@
 
 ### ⭐ 18
 
-#### Binary package for the Iris Development Option 5.3 C compiler.
+#### Binary package for the Iris Development Option 5.3 C compiler
 
 ##### C++
 
@@ -13086,7 +13086,7 @@
 
 ### ⭐ 267
 
-#### A port of prBoom to the Nintendo GBA.
+#### A port of prBoom to the Nintendo GBA
 
 ##### C
 
@@ -13094,7 +13094,7 @@
 
 ### ⭐ 195
 
-#### A decompilation of Pikmin brought to you by fans of the series.
+#### A decompilation of Pikmin brought to you by fans of the series
 
 ##### C
 
@@ -13110,7 +13110,7 @@
 
 ### ⭐ 28
 
-#### This project should emulate a controller with the Arduino and play TAS on the Nintendo Switch.
+#### This project should emulate a controller with the Arduino and play TAS on the Nintendo Switch
 
 ##### C
 
@@ -13118,7 +13118,7 @@
 
 ### ⭐ 12
 
-#### Collection of headers of Super Mario Odyssey automatically generated from OdysseyDecomp, mainly to be used in mods.
+#### Collection of headers of Super Mario Odyssey automatically generated from OdysseyDecomp, mainly to be used in mods
 
 ##### C++
 
@@ -13140,7 +13140,7 @@
 
 ### ⭐ 20
 
-#### Hot Node is a blender add-on for saving and adding edited nodes across files.
+#### Hot Node is a blender add-on for saving and adding edited nodes across files
 
 ##### Python
 
@@ -13244,7 +13244,7 @@
 
 ### ⭐ 1.8k
 
-#### Fork of <https://github.com/sm64-port/sm64-port> with additional features.
+#### Fork of <https://github.com/sm64-port/sm64-port> with additional features
 
 ##### C
 
@@ -13252,7 +13252,7 @@
 
 ### ⭐ 6.2k
 
-#### Bear is a tool that generates a compilation database for clang tooling.
+#### Bear is a tool that generates a compilation database for clang tooling
 
 ##### Rust
 
@@ -13348,7 +13348,7 @@
 
 ### ⭐ 831
 
-#### A decompilation of Super Smash Bros Melee brought to you by a bunch of clever folks.
+#### A decompilation of Super Smash Bros Melee brought to you by a bunch of clever folks
 
 ##### C
 
@@ -13370,7 +13370,7 @@
 
 ### ⭐ 712
 
-#### Bforartists is a fork of the popular 3D software Blender, with the goal to improve the UI.
+#### Bforartists is a fork of the popular 3D software Blender, with the goal to improve the UI
 
 ##### C++
 
@@ -13388,7 +13388,7 @@
 
 ### ⭐ 36
 
-#### Show code coverage data generated with gcov in Visual Studio code.
+#### Show code coverage data generated with gcov in Visual Studio code
 
 ##### TypeScript
 
@@ -13450,7 +13450,7 @@
 
 ### ⭐ 2
 
-#### A* algorithm with various language.
+#### A* algorithm with various language
 
 ##### JavaScript
 
@@ -13580,7 +13580,7 @@
 
 ### ⭐ 19
 
-#### An implementation of the classic game "Breakout" written for the NES in 100% pure 6502 Assembly.
+#### An implementation of the classic game "Breakout" written for the NES in 100% pure 6502 Assembly
 
 ##### Assembly
 
@@ -13656,21 +13656,21 @@
 
 #### Series of geometry nodes creating a chinese landscape painting, the mountains are created with Vornoi noise in Geometry noise
 
-###### art
+##### art
 
-###### blender
+##### blender
 
-###### chinese
+##### chinese
 
-###### landscape
+##### landscape
 
-###### painting
+##### painting
 
 ## thomalex0/unigine-geometry-nodes
 
 ### ⭐ 23
 
-#### A plugin for UNIGINE Editor utilizing Blender Geometry Nodes functionality for procedural geometry.
+#### A plugin for UNIGINE Editor utilizing Blender Geometry Nodes functionality for procedural geometry
 
 ##### C++
 
@@ -13682,7 +13682,7 @@
 
 ### ⭐ 52.8k
 
-#### 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
+#### 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM
 
 ##### C++
 
@@ -13700,7 +13700,7 @@
 
 ### ⭐ 7.1k
 
-#### Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.
+#### Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage
 
 ##### Rust
 
@@ -13720,11 +13720,11 @@
 
 ##### Python
 
-## yunkezengren/Blender-geometry-node-time.
+## yunkezengren/Blender-geometry-node-time
 
 ### ⭐ 2
 
-#### blender addon: Optimize the display of total time spent on geometric nodes(blender插件:优化几何节点总耗时显示方式).
+#### blender addon: Optimize the display of total time spent on geometric nodes(blender插件:优化几何节点总耗时显示方式)
 
 ##### Python
 
@@ -13732,7 +13732,7 @@
 
 ### ⭐ 2
 
-#### Blender addon: detailed statistics on the number of Blender nodes(节点数量详细统计).
+#### Blender addon: detailed statistics on the number of Blender nodes(节点数量详细统计)
 
 ##### Python
 
@@ -13820,7 +13820,7 @@
 
 ### ⭐ 28.4k
 
-#### Fast C++ logging library.
+#### Fast C++ logging library
 
 ##### C++
 
@@ -13990,7 +13990,7 @@
 
 ### ⭐ 40
 
-#### Repository of user created nnsdk headers.
+#### Repository of user created nnsdk headers
 
 ##### C++
 
@@ -14060,7 +14060,7 @@
 
 #### No description available
 
-##### C#
+##### C-Sharp
 
 ## Psycrow101/Blender-3D-RW-Anm-plugin
 
@@ -14092,7 +14092,7 @@
 
 #### BrawlBox/BrawlTools Fork, Wii File Editor
 
-##### C#
+##### C-Sharp
 
 ###### brawl
 
@@ -14156,7 +14156,7 @@
 
 ### ⭐ 704
 
-#### Visual Studio Code extension for Blender development.
+#### Visual Studio Code extension for Blender development
 
 ##### TypeScript
 
@@ -14164,7 +14164,7 @@
 
 ### ⭐ 2.4k
 
-#### Node based visual scripting system designed for motion graphics in Blender.
+#### Node based visual scripting system designed for motion graphics in Blender
 
 ##### Python
 
@@ -14232,7 +14232,7 @@
 
 ### ⭐ 26
 
-#### Fake BGE API module collection for the code completion.
+#### Fake BGE API module collection for the code completion
 
 ##### Python
 
@@ -14258,7 +14258,7 @@
 
 ### ⭐ 10
 
-#### This package contains the code necessary to run logic nodes alongside a wide array of utility functions and classes.
+#### This package contains the code necessary to run logic nodes alongside a wide array of utility functions and classes
 
 ##### Python
 
@@ -14322,7 +14322,7 @@
 
 ### ⭐ 471
 
-#### A tool for converting Xbox 360 shaders to HLSL.
+#### A tool for converting Xbox 360 shaders to HLSL
 
 ##### C++
 
@@ -14330,7 +14330,7 @@
 
 ### ⭐ 6.3k
 
-#### A tool for recompiling Xbox 360 games to native executables.
+#### A tool for recompiling Xbox 360 games to native executables
 
 ##### C++
 
@@ -14338,7 +14338,7 @@
 
 ### ⭐ 4.7k
 
-#### An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.
+#### An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation
 
 ##### C++
 
@@ -14346,7 +14346,7 @@
 
 ### ⭐ 269
 
-#### Decompilation of Super Mario Odyssey for all versions.
+#### Decompilation of Super Mario Odyssey for all versions
 
 ##### C++
 
@@ -14372,7 +14372,7 @@
 
 ### ⭐ 46
 
-#### Better syntax-highlighting and extra features for Godot files (shaders, assets) in Code. Check Releases for installation instructions.
+#### Better syntax-highlighting and extra features for Godot files (shaders, assets) in Code. Check Releases for installation instructions
 
 ##### TypeScript
 
@@ -14508,15 +14508,15 @@
 
 ### ⭐ 5
 
-#### The collected files from Super Mario RPG - The Seven Sages, a Super Mario RPG Fangame. This is placed on GitHub for withholding until ICU Gigasoft returns, unless permitted to stay active here. Two versions of the game, vanilla and extended edition, and three saved data files are included in this repository.
+#### The collected files from Super Mario RPG - The Seven Sages, a Super Mario RPG Fangame. This is placed on GitHub for withholding until ICU Gigasoft returns, unless permitted to stay active here. Two versions of the game, vanilla and extended edition, and three saved data files are included in this repository
 
-###### fangame
+##### fangame
 
-###### mario
+##### mario
 
-###### mario-game
+##### mario-game
 
-###### rpg
+##### rpg
 
 ## DonaldHays/rgbds-vscode
 
@@ -14530,7 +14530,7 @@
 
 ### ⭐ 13.4k
 
-#### Language Savant. If your repository's language is being reported incorrectly, send us a pull request!
+#### Language Savant. If your repository's language is being reported incorrectly, send us a pull request
 
 ##### Ruby
 
@@ -14572,7 +14572,7 @@
 
 ### ⭐ 336
 
-#### Code for the 6502 microprocessor, mostly for the Replica 1 computer.
+#### Code for the 6502 microprocessor, mostly for the Replica 1 computer
 
 ##### Assembly
 
@@ -14580,7 +14580,7 @@
 
 ### ⭐ 2.2k
 
-#### An updated version of GBDK, C compiler, assembler, linker and set of libraries for the Nintendo Gameboy, Nintendo Entertainment System, Sega Master System, Sega Game Gear.
+#### An updated version of GBDK, C compiler, assembler, linker and set of libraries for the Nintendo Gameboy, Nintendo Entertainment System, Sega Master System, Sega Game Gear
 
 ##### C
 
@@ -14602,7 +14602,7 @@
 
 ### ⭐ 11
 
-#### Disassembly of Dr. Mario NES game.
+#### Disassembly of Dr. Mario NES game
 
 ##### Makefile
 
@@ -14610,7 +14610,7 @@
 
 ### ⭐ 97
 
-#### This is an official read-only mirror.
+#### This is an official read-only mirror
 
 ##### Python
 
@@ -14618,7 +14618,7 @@
 
 ### ⭐ 1.7k
 
-#### Fake Blender Python API module collection for the code completion.
+#### Fake Blender Python API module collection for the code completion
 
 ##### Python
 
@@ -14714,7 +14714,7 @@
 
 ### ⭐ 9.8k
 
-#### A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.
+#### A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2
 
 ##### C++
 
@@ -14732,7 +14732,7 @@
 
 ### ⭐ 14.3k
 
-#### Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc.
+#### Bullet Physics SDK: real-time collision detection and multi-physics simulation for VR, games, visual effects, robotics, machine learning etc
 
 ##### C++
 
@@ -14750,7 +14750,7 @@
 
 ### ⭐ 87
 
-#### A smashin' decompilation of the original Super Smash Bros. for the Nintendo 64.
+#### A smashin' decompilation of the original Super Smash Bros. for the Nintendo 64
 
 ##### C
 
@@ -14774,7 +14774,7 @@
 
 ### ⭐ 386
 
-#### This is an official read-only mirror.
+#### This is an official read-only mirror
 
 ##### Python
 
@@ -14782,7 +14782,7 @@
 
 ### ⭐ 83
 
-#### This is an official read-only mirror.
+#### This is an official read-only mirror
 
 ##### Python
 
@@ -14802,13 +14802,13 @@
 
 #### Cross-platform Half-Life 1 map decompiler
 
-##### C#
+##### C-Sharp
 
 ## twhl-community/halflife-unified-sdk
 
 ### ⭐ 170
 
-#### Half-Life Updated SDK with Opposing Force and Blue Shift merged in, along with other improvements. Check README.md for more information.
+#### Half-Life Updated SDK with Opposing Force and Blue Shift merged in, along with other improvements. Check README.md for more information
 
 ##### C++
 
@@ -14816,7 +14816,7 @@
 
 ### ⭐ 34
 
-#### Half-Life: Blue Shift SDK based on Half-Life Updated, with bug fixes. Check README.md for more information.
+#### Half-Life: Blue Shift SDK based on Half-Life Updated, with bug fixes. Check README.md for more information
 
 ##### C++
 
@@ -14832,7 +14832,7 @@
 
 ### ⭐ 86
 
-#### Half-Life: Opposing Force SDK based on Half-Life Updated, with bug fixes. Check README.md for more information.
+#### Half-Life: Opposing Force SDK based on Half-Life Updated, with bug fixes. Check README.md for more information
 
 ##### C++
 
@@ -14848,7 +14848,7 @@
 
 ### ⭐ 465
 
-#### Half-Life SDK updated to compile under VS2019 and 2022. Check README.md for more information.
+#### Half-Life SDK updated to compile under VS2019 and 2022. Check README.md for more information
 
 ##### C++
 
@@ -14930,7 +14930,7 @@
 
 ### ⭐ 66
 
-#### Modding utils used in most of my projects. Mostly for internal use, but feel free to make use of those!
+#### Modding utils used in most of my projects. Mostly for internal use, but feel free to make use of those
 
 ##### C++
 
@@ -14956,7 +14956,7 @@
 
 #### Open source reimplementation of GTA San Andreas game engine in Unity
 
-##### C#
+##### C-Sharp
 
 ###### game-engine
 
@@ -14994,7 +14994,7 @@
 
 ### ⭐ 176
 
-#### A matching decompilation of libultra by a couple of clever folks.
+#### A matching decompilation of libultra by a couple of clever folks
 
 ##### C
 
@@ -15002,7 +15002,7 @@
 
 ### ⭐ 1.2k
 
-#### A speedy Mario Kart 64 decompilation, brought to you by the cousin of a tame racing driver.
+#### A speedy Mario Kart 64 decompilation, brought to you by the cousin of a tame racing driver
 
 ##### C
 
@@ -15010,7 +15010,7 @@
 
 ### ⭐ 8.5k
 
-#### A Super Mario 64 decompilation, brought to you by a bunch of clever folks.
+#### A Super Mario 64 decompilation, brought to you by a bunch of clever folks
 
 ##### C
 
@@ -15046,7 +15046,7 @@
 
 #### Asset viewer for the Zelda64 Engine
 
-##### C#
+##### C-Sharp
 
 ## zeldaret/3ds_sdk
 
