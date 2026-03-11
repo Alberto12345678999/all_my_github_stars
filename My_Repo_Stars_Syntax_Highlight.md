@@ -4,19 +4,19 @@ Name: mnespor/vscode-color-identifiers-mode
 Stars: ⭐ 22
 Description: No description available
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: PikminGuts92/re-notes
 Stars: ⭐ 7
 Description: My personal reverse engineering notes and templates I've accumlated over the years
 Language: Python
-Tags: 
+Tags:
 
 Name: ZounaModding/RatDecomp
 Stars: ⭐ 23
 Description: Decompilation project of Disney-Pixar Ratatouille (USA) for the Nintendo GameCube
 Language: C++
-Tags: 
+Tags:
 
 Name: microsoft/vscode-textmate
 Stars: ⭐ 660
@@ -34,30 +34,30 @@ Name: php/php-src
 Stars: ⭐ 40.0k
 Description: The PHP Interpreter
 Language: C
-Tags: 
+Tags:
 
 Name: youkidearitai/oniguruma
 Stars: ⭐ 1
 Description: regular expression library
 Language: C
-Tags: 
+Tags:
 
 Name: onethawt/reverseengineering-reading-list
 Stars: ⭐ 2.7k
 Description: A list of Reverse Engineering articles, books, and papers
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Hack-with-Github/Awesome-Hacking
 Stars: ⭐ 108.0k
 Description: A collection of various awesome lists for hackers, pentesters and security researchers
-Language: 
+Language:
 Tags: android; awesome; bug-bounty; fuzzing; hacking
 
 Name: practical-tutorials/project-based-learning
 Stars: ⭐ 260.6k
 Description: Curated list of project-based tutorials
-Language: 
+Language:
 Tags: beginner-project; cpp; golang; javascript; project
 
 Name: x64dbg/x64dbg
@@ -76,43 +76,43 @@ Name: SingleStepTests/spc700
 Stars: ⭐ 4
 Description: Repository for JSMoo-based SPC700 JSON test files for the SNES
 Language: Python
-Tags: 
+Tags:
 
 Name: SingleStepTests/sh4
 Stars: ⭐ 8
 Description: Repository for TomHarte-style tests for Hitachi SH4 variant found in the Dreamcast, made from Reicast's interpreter.
 Language: Python
-Tags: 
+Tags:
 
 Name: SingleStepTests/65816
 Stars: ⭐ 11
 Description: A language-agnostic JSON-encoded instruction-by-instruction test suite for the 65816 that includes bus activity.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: SingleStepTests/z80
 Stars: ⭐ 22
 Description: Repository for JSMoo-based Z80 JSON test files for Z80
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: SingleStepTests/sm83
 Stars: ⭐ 71
 Description: Repository for JSMoo-based SM83 JSON test files for GameBoy
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: SingleStepTests/65x02
 Stars: ⭐ 72
 Description: A language-agnostic JSON-encoded instruction-by-instruction test suite for the 65[c]02 that includes bus activity.
-Language: 
+Language:
 Tags: 6502; 65c02; 65c02-emulation; test; unit-testing
 
 Name: SingleStepTests/m68000
 Stars: ⭐ 38
 Description: Repository for TomHarte-style JSON tests for the Motorola 68000. Generated using the microcoded core in MAME.
 Language: Python
-Tags: 
+Tags:
 
 Name: bbbradsmith/nsfplay
 Stars: ⭐ 306
@@ -124,19 +124,19 @@ Name: scawful/mesen2-oos
 Stars: ⭐ 2
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: scawful/afs
 Stars: ⭐ 1
 Description: agentic file system
 Language: Python
-Tags: 
+Tags:
 
 Name: scawful/z3dk
 Stars: ⭐ 1
 Description: Zelda3 Link to the Past Development Kit
 Language: C++
-Tags: 
+Tags:
 
 Name: scawful/yaze
 Stars: ⭐ 43
@@ -160,13 +160,13 @@ Name: zorchenhimer/nes-tetris
 Stars: ⭐ 7
 Description: A modern re-implentation of Tetris on the NES
 Language: Assembly
-Tags: 
+Tags:
 
 Name: zorchenhimer/nes-game-of-life
 Stars: ⭐ 8
 Description: Conway's Game of Life on the NES
 Language: Assembly
-Tags: 
+Tags:
 
 Name: zorchenhimer/nes-parallax
 Stars: ⭐ 7
@@ -207,32 +207,32 @@ Tags: 6502-assembly; assembly-6502; nes; nes-game; nes-rom
 Name: AxlRocks/Megaman-Super
 Stars: ⭐ 19
 Description: A 16-bit Mesen graphics pack for Megaman 1 on NES
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Rust-SDL2/rust-sdl2
 Stars: ⭐ 2.9k
 Description: SDL2 bindings for Rust
 Language: Rust
-Tags: 
+Tags:
 
 Name: zeta0134/mesen-piano-roll
 Stars: ⭐ 24
 Description: A Lua Script for the Mesen NES emulator. Displays APU activity in realtime during gameplay.
 Language: Lua
-Tags: 
+Tags:
 
 Name: zeta0134/rustico
 Stars: ⭐ 33
 Description: An emulator for Ricoh 2A03-based systems! Runs in the browser and natively on desktop.
 Language: Rust
-Tags: 
+Tags:
 
 Name: empathicqubit/vs65-assembly-project-template
 Stars: ⭐ 1
 Description: A template for VSCode CC65 Assembly projects
 Language: Makefile
-Tags: 
+Tags:
 
 Name: z88dk/techdocs
 Stars: ⭐ 45
@@ -250,37 +250,37 @@ Name: empathicqubit/vs65-c-project-template
 Stars: ⭐ 3
 Description: A template for VSCode CC65 C projects
 Language: Makefile
-Tags: 
+Tags:
 
 Name: cc65/wiki
 Stars: ⭐ 72
 Description: the official cc65 wiki
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: cc65/cc65.github.io
 Stars: ⭐ 10
 Description: the cc65 pages
 Language: HTML
-Tags: 
+Tags:
 
 Name: cc65/ip65
 Stars: ⭐ 143
 Description: IP65 - a TCP/IP stack for 6502 based computers
 Language: Assembly
-Tags: 
+Tags:
 
 Name: cc65/doc
 Stars: ⭐ 34
 Description: the official cc65 documentation
 Language: HTML
-Tags: 
+Tags:
 
 Name: cc65/cc65
 Stars: ⭐ 2.6k
 Description: cc65 - a freeware C compiler for 6502 based systems
 Language: C
-Tags: 
+Tags:
 
 Name: empathicqubit/vscode-cc65-debugger
 Stars: ⭐ 41
@@ -310,7 +310,7 @@ Name: RaphaelIT7/VPhysics-Jolt
 Stars: ⭐ 17
 Description: Volt (VPhysics Jolt) is a replacement physics module for the Source Engine.
 Language: C++
-Tags: 
+Tags:
 
 Name: RaphaelIT7/gmod-cache
 Stars: ⭐ 11
@@ -333,38 +333,38 @@ Tags: garrysmod; gmod; gmod-plugin
 Name: michael-fadely/RSDKv5-Decompilation
 Stars: ⭐ 16
 Description: A complete decompilation of Retro Engine (v5)
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: michael-fadely/sa2-battle-network
 Stars: ⭐ 42
 Description: Online multiplayer for Sonic Adventure 2 PC
 Language: C++
-Tags: 
+Tags:
 
 Name: michael-fadely/sadx-model-view
 Stars: ⭐ 3
 Description: Experimental Sonic Adventure (DX) model viewer.
 Language: C#
-Tags: 
+Tags:
 
 Name: michael-fadely/sadx-dc-lighting
 Stars: ⭐ 47
 Description: Sonic Adventure 1 palette lighting for SADX PC.
 Language: C++
-Tags: 
+Tags:
 
 Name: michael-fadely/Sonic-Mania-Decompilation
 Stars: ⭐ 36
 Description: A complete decompilation of Sonic Mania (2017)
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: erwincoumans/pybullet_robots
 Stars: ⭐ 540
 Description: Prototyping robots for PyBullet (F1/10 MIT Racecar, Sawyer, Baxter and Dobot arm, Boston Dynamics Atlas and Botlab environment)
 Language: Python
-Tags: 
+Tags:
 
 Name: vlazed/toggle-cursor
 Stars: ⭐ 3
@@ -382,7 +382,7 @@ Name: BlueAmulet/SourceRTXTweaks
 Stars: ⭐ 28
 Description: A set of patches for Source Engine games to improve RTX Remix experience
 Language: Python
-Tags: 
+Tags:
 
 Name: Xenthio/garrys-mod-rtx-remixed
 Stars: ⭐ 28
@@ -394,13 +394,13 @@ Name: Xenthio/RTXLauncher
 Stars: ⭐ 18
 Description: Easily Install, Configure and Mod Garry's Mod w/ RTX Remix
 Language: C#
-Tags: 
+Tags:
 
 Name: Xenthio/Snake-NES
 Stars: ⭐ 4
 Description: Snake for NES. Made in C.
 Language: C
-Tags: 
+Tags:
 
 Name: TylerTemp/SaintsField
 Stars: ⭐ 637
@@ -417,38 +417,38 @@ Tag: lua
 Name: LewisJEllis/awesome-lua
 Stars: ⭐ 4.5k
 Description: A curated list of quality Lua packages and resources.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: bluisblu/simpsons-wii
 Stars: ⭐ 2
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: KidWizardOfTheWeb/SR2
 Stars: ⭐ 1
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: HaydnTrigg/Castaway
 Stars: ⭐ 9
 Description: A work-in-progress matching decompilation of The Sims 2: Castaway
 Language: C
-Tags: 
+Tags:
 
 Name: bluisblu/ppc-regex
 Stars: ⭐ 1
 Description: Regex Generator for searching PowerPC disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: bluisblu/SR2Wii
 Stars: ⭐ 1
 Description: A decompilation of Sonic Riders: Zero Gravity (Wii prototype)
 Language: Python
-Tags: 
+Tags:
 
 Name: tsherif/space-shooter.c
 Stars: ⭐ 1.4k
@@ -472,13 +472,13 @@ Name: phoboslab/wipeout-rewrite
 Stars: ⭐ 2.9k
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: neuviemeporte/f15se2-re
 Stars: ⭐ 65
 Description: Reconstructed source code for the Microprose game F-15 Strike Eagle 2 for MS-DOS
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Zal0/ZGB
 Stars: ⭐ 775
@@ -490,13 +490,13 @@ Name: Zal0/ZGB-template
 Stars: ⭐ 27
 Description: a template for projects using ZGB, the engine I developed for the orginal Game Boy
 Language: C
-Tags: 
+Tags:
 
 Name: SlyDogStudios/madwizard
 Stars: ⭐ 6
 Description: 6502 Source for The Mad Wizard on NES
 Language: Assembly
-Tags: 
+Tags:
 
 Name: robotboy655/gmod-hoverboards
 Stars: ⭐ 7
@@ -508,7 +508,7 @@ Name: robotboy655/gmod-lua-menu
 Stars: ⭐ 172
 Description: A Lua powered ( No HTML ) main menu for Garry's Mod.
 Language: Lua
-Tags: 
+Tags:
 
 Name: robotboy655/gmod-addons
 Stars: ⭐ 18
@@ -532,25 +532,25 @@ Name: Facepunch/gmod-html
 Stars: ⭐ 14
 Description: GMod's HTML interface and implementations
 Language: C++
-Tags: 
+Tags:
 
 Name: Facepunch/sbox-vscode
 Stars: ⭐ 18
 Description: Development tools for S&box
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: Facepunch/sbox-walker
 Stars: ⭐ 21
 Description: A map exploration game for s&box
 Language: C#
-Tags: 
+Tags:
 
 Name: Facepunch/gmod-module-base
 Stars: ⭐ 100
 Description: The base interface to create binary modules for Garry's Mod
 Language: C++
-Tags: 
+Tags:
 
 Name: Facepunch/sbox-public
 Stars: ⭐ 3.8k
@@ -580,7 +580,7 @@ Name: luttje/glua-api-snippets
 Stars: ⭐ 39
 Description: Scrapes the Garry's Mod Wiki in order to build Lua Language Server comments that will provide IDE suggestions and autocompletion.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: ZeqMacaw/Crowbar
 Stars: ⭐ 768
@@ -598,25 +598,25 @@ Name: esp8266/Arduino
 Stars: ⭐ 16.6k
 Description: ESP8266 core for Arduino
 Language: C++
-Tags: 
+Tags:
 
 Name: misyltoad/VPhysics-Jolt
 Stars: ⭐ 1.4k
 Description: Volt (VPhysics Jolt) is a replacement physics module for the Source Engine.
 Language: C++
-Tags: 
+Tags:
 
 Name: robotboy655/gmod-animations
 Stars: ⭐ 86
 Description: Source files for Garry's Mod's player model animations and view model hands, automatically exported from <https://code.google.com/p/gmod-animations>
 Language: Batchfile
-Tags: 
+Tags:
 
 Name: handsomematt/freeking
 Stars: ⭐ 1
 Description: Open source reimplementation of Kingpin: Life of Crime
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: TuxSH/TWLSaveTool
 Stars: ⭐ 192
@@ -652,13 +652,13 @@ Name: LordNed/WCommon
 Stars: ⭐ 1
 Description: This is a collection of common framework elements used by various Wind Waker tools providing a common repository for math libraries, WPF extensions, etc.
 Language: C#
-Tags: 
+Tags:
 
 Name: LagoLunatic/DSVania_C_Hacking
 Stars: ⭐ 7
 Description: DSVania romhacking with C
 Language: C
-Tags: 
+Tags:
 
 Name: LagoLunatic/PyFastGBALZ77
 Stars: ⭐ 4
@@ -676,7 +676,7 @@ Name: LagoLunatic/WW_Hacking_API
 Stars: ⭐ 10
 Description: Tools to help write custom code for hacking Wind Waker
 Language: C
-Tags: 
+Tags:
 
 Name: kritiksoman/GIMP-ML
 Stars: ⭐ 1.5k
@@ -688,49 +688,49 @@ Name: vn-tools/arc_unpacker
 Stars: ⭐ 655
 Description: CLI tool for extracting images and sounds from visual novels.
 Language: C++
-Tags: 
+Tags:
 
 Name: RenolY2/dolphin-memory-lib
 Stars: ⭐ 9
 Description: A Python library for reading and writing the memory of an emulated game in Dolphin.
 Language: Python
-Tags: 
+Tags:
 
 Name: ytdl-org/youtube-dl
 Stars: ⭐ 139.8k
 Description: Command-line program to download videos from YouTube.com and other video sites
 Language: Python
-Tags: 
+Tags:
 
 Name: AxioDL/PrimeWorldEditor
 Stars: ⭐ 95
 Description: Modding tools and editor suite for the Metroid Prime series
 Language: C++
-Tags: 
+Tags:
 
 Name: CompVis/stable-diffusion
 Stars: ⭐ 72.7k
 Description: A latent text-to-image diffusion model
 Language: Jupyter Notebook
-Tags: 
+Tags:
 
 Name: Zylann/godot_debug_draw
 Stars: ⭐ 147
 Description: Debug drawing utility for Godot Engine
 Language: GDScript
-Tags: 
+Tags:
 
 Name: AetiasHax/ds-decomp
 Stars: ⭐ 67
 Description: Toolkit for decompiling DS games
 Language: Rust
-Tags: 
+Tags:
 
 Name: zladx/zladx.github.io
 Stars: ⭐ 5
 Description: Sources of the blog website
 Language: CSS
-Tags: 
+Tags:
 
 Name: Xkeeper0/mighty-bomb-jack
 Stars: ⭐ 3
@@ -748,7 +748,7 @@ Name: Xkeeper0/crashterizer
 Stars: ⭐ 3
 Description: Turn your images into NES glitch art (sort of)
 Language: PHP
-Tags: 
+Tags:
 
 Name: Xkeeper0/itadaki-street-2
 Stars: ⭐ 3
@@ -760,19 +760,19 @@ Name: Xkeeper0/tcrf-birthday
 Stars: ⭐ 13
 Description: happy birthday tcrf!
 Language: Assembly
-Tags: 
+Tags:
 
 Name: gradualgames/ggsound
 Stars: ⭐ 39
 Description: GGSound: A lightweight sound engine for your NES homebrew game.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Xkeeper0/smb1
 Stars: ⭐ 32
 Description: super mario bros. 1 disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Xkeeper0/atlantis-no-nazo
 Stars: ⭐ 7
@@ -790,73 +790,73 @@ Name: Stewmath/oracles-save-editor
 Stars: ⭐ 6
 Description: Save editor for Zelda: Oracle of Ages and Seasons
 Language: C++
-Tags: 
+Tags:
 
 Name: Stewmath/libgb
 Stars: ⭐ 2
 Description: Some helper functions for my gameboy stuff
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Stewmath/Kaizo-of-Ages
 Stars: ⭐ 3
 Description: Sources for assembly hacks, scripts, etc. in the Kaizo of Ages romhack
 Language: Assembly
-Tags: 
+Tags:
 
 Name: dannye/pokered-gbc
 Stars: ⭐ 173
 Description: Pokémon Red/Blue overhauled with full GBC support. Made by FroggestSpirit, Drenn, and dannye. Also check out the crysaudio branch.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/BooldozerCore
 Stars: ⭐ 1
 Description: The core code of Booldozer, an all-purpose editor for the 2001 GameCube game Luigi's Mansion.
 Language: C#
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Snake_3DS
 Stars: ⭐ 1
 Description: A homebrew Snake clone written in C++ for the Nintendo 3DS.
 Language: C++
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Pong_3DS
 Stars: ⭐ 1
 Description: A homebrew PONG clone written in C for the Nintendo 3DS.
 Language: C
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Physics_Suite
 Stars: ⭐ 1
 Description: A suite of physics simulations for the 3DS written for practice.
 Language: C++
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Chihuahua
 Stars: ⭐ 2
 Description: A tool and library for working with the event data from Luigi's Mansion and its 3DS remake.
 Language: C#
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/LuigisMansion_Ghidra_NTSC
 Stars: ⭐ 5
 Description: A ghidra project for the NTSC-U version of Luigi's Mansion for the Nintendo GameCube.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Sage-of-Mirrors/libflipper
 Stars: ⭐ 2
 Description: A C++ library providing utilities for dealing with 3D model data meant for the GameCube's GPU, the ATI Flipper.
 Language: HTML
-Tags: 
+Tags:
 
 Name: vhelin/wla-dx
 Stars: ⭐ 591
 Description: WLA DX - Yet Another GB-Z80/Z80/Z80N/6502/65C02/65CE02/65816/68000/6800/6801/6809/8008/8080/HUC6280/SPC-700/SuperFX Multi Platform Cross Assembler Package
 Language: C
-Tags: 
+Tags:
 
 Name: Stewmath/oracles-disasm
 Stars: ⭐ 192
@@ -868,25 +868,25 @@ Name: Stewmath/LynnaLab
 Stars: ⭐ 52
 Description: Level editor for Zelda: Oracle of Ages & Seasons based on the disassembly
 Language: C#
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/J3DUltra
 Stars: ⭐ 10
 Description: A library for rendering Nintendo's BMD and BDL model formats using OpenGL.
 Language: C++
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Stud
 Stars: ⭐ 3
 Description: JStudio engine for Wind Waker, Twilight Princess, Skyward Sword
 Language: C++
-Tags: 
+Tags:
 
 Name: LagoLunatic/ww_model_helpers
 Stars: ⭐ 20
 Description: Scripts to help make custom Wind Waker player models
 Language: Python
-Tags: 
+Tags:
 
 Name: LagoLunatic/GCFT
 Stars: ⭐ 128
@@ -904,7 +904,7 @@ Name: LagoLunatic/ooe
 Stars: ⭐ 23
 Description: Decompilation of Castlevania: Order of Ecclesia
 Language: C
-Tags: 
+Tags:
 
 Name: LagoLunatic/DSVEdit
 Stars: ⭐ 112
@@ -916,37 +916,37 @@ Name: Sage-of-Mirrors/Ocarina-Text-Editor
 Stars: ⭐ 19
 Description: A text editor for The Legend of Zelda: Ocarina of Time.
 Language: C#
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Custom-Wind-Waker-Player-Models
 Stars: ⭐ 81
 Description: A repository containing the player models that can be used with LagoLunatic's TWW Randomizer.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Sage-of-Mirrors/SuperBMD
 Stars: ⭐ 41
 Description: A library to import and export various 3D model formats into the Binary Model (BMD) format.
 Language: C#
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/Booldozer
 Stars: ⭐ 38
 Description: A map editor for the GameCube version of Luigi's Mansion.
 Language: C
-Tags: 
+Tags:
 
 Name: LordNed/Winditor
 Stars: ⭐ 57
 Description: The latest revision of a The Legend of Zelda: The Wind Waker map editor!
 Language: C#
-Tags: 
+Tags:
 
 Name: InLiothixi/stabledecompile
 Stars: ⭐ 61
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: boricj/ghidra-delinker-extension
 Stars: ⭐ 574
@@ -958,13 +958,13 @@ Name: GensokyoClub/satsuki
 Stars: ⭐ 4
 Description: Simple binary comparison helper tool for Touhou 06
 Language: Rust
-Tags: 
+Tags:
 
 Name: GensokyoClub/th08
 Stars: ⭐ 24
 Description: Decompilation of 東方永夜抄　～ Imperishable Night 1.00d
 Language: C++
-Tags: 
+Tags:
 
 Name: GensokyoClub/th06
 Stars: ⭐ 255
@@ -976,61 +976,61 @@ Name: bluisblu/pvz
 Stars: ⭐ 3
 Description: A matching decompilation of Plants vs. Zombies (0.9.9)
 Language: C++
-Tags: 
+Tags:
 
 Name: bluisblu/cttr
 Stars: ⭐ 9
 Description: Decompilation of Crash Tag Team Racing (US) for Gamecube
 Language: C
-Tags: 
+Tags:
 
 Name: hallcristobal/libtp_c
 Stars: ⭐ 3
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: LagoLunatic/gclib
 Stars: ⭐ 7
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: twhl-community/halflife-unified-sdk-assets
 Stars: ⭐ 11
 Description: Asset sources for the Half-Life Unified SDK. See <https://github.com/twhl-community/halflife-unified-sdk>
 Language: Batchfile
-Tags: 
+Tags:
 
 Name: twhl-community/VHLT-V34
 Stars: ⭐ 19
 Description: VHLT V34 source code. Check the branches for versions with ifdefs removed for easier reading
 Language: C++
-Tags: 
+Tags:
 
 Name: twhl-community/HalfLifeSDKHistory
 Stars: ⭐ 3
 Description: Contains the source code for the Half-Life 1 SDK as a series of commits chronicling its history. Contains three branches: singleplayer, multiplayer and 2.3-diff (changes made to go from multiplayer to singleplayer)
 Language: C++
-Tags: 
+Tags:
 
 Name: sm64-port/sm64-port
 Stars: ⭐ 1.2k
 Description: A port of <https://www.github.com/n64decomp/sm64> for modern devices.
 Language: C
-Tags: 
+Tags:
 
 Name: sm64-port/sm64_3ds
 Stars: ⭐ 216
 Description: 3DS fork of sm64-port
 Language: C
-Tags: 
+Tags:
 
 Name: timbergeron/QSS-M
 Stars: ⭐ 50
 Description: QSS-M, a port of ID Software's original Quake, evolved from Quake 1.09 to Fitzquake, Quakespasm, Quakespasm Spiked, and now Quakespasm Spiked Multiplayer. NetQuake competitive multiplayer clients began with ProQuake, progressed to Qrack or Mark V, and arrived at QSS-M, thanks to voluntary contributions
 Language: C
-Tags: 
+Tags:
 
 Name: Novum/vkQuake
 Stars: ⭐ 2.2k
@@ -1048,43 +1048,43 @@ Name: IfcOpenShell/IfcOpenShell
 Stars: ⭐ 2.4k
 Description: Open source IFC library and geometry engine
 Language: C++
-Tags: 
+Tags:
 
 Name: Andrej730/mpir-vs2026
 Stars: ⭐ 1
 Description: Multiple Precision Integers and Rationals
 Language: Assembly
-Tags: 
+Tags:
 
 Name: wbhart/mpir
 Stars: ⭐ 244
 Description: Multiple Precision Integers and Rationals
 Language: Assembly
-Tags: 
+Tags:
 
 Name: BrianGladman/mpir
 Stars: ⭐ 82
 Description: Multiple Precision Integers and Rationals
 Language: Assembly
-Tags: 
+Tags:
 
 Name: openai/skills
 Stars: ⭐ 13.2k
 Description: Skills Catalog for Codex
 Language: Python
-Tags: 
+Tags:
 
 Name: vabold/wii-shop-channel
 Stars: ⭐ 11
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: vabold/bba-wd
 Stars: ⭐ 4
 Description: Matching decompilation of Big Brain Academy: Wii Degree
 Language: Python
-Tags: 
+Tags:
 
 Name: SeekyCt/mkw-structures
 Stars: ⭐ 45
@@ -1096,7 +1096,7 @@ Name: SeekyCt/spm-practice-codes
 Stars: ⭐ 19
 Description: A collection of code mods to help with speedrun practice and reverse engineering for Super Paper Mario.
 Language: C
-Tags: 
+Tags:
 
 Name: ingydotnet/git-subrepo
 Stars: ⭐ 3.5k
@@ -1126,7 +1126,7 @@ Name: vabold/EGG
 Stars: ⭐ 10
 Description: Decompilation of the EGG library across multiple Wii games
 Language: Python
-Tags: 
+Tags:
 
 Name: magcius/noclip.website
 Stars: ⭐ 4.0k
@@ -1150,30 +1150,30 @@ Name: doldecomp/mkw
 Stars: ⭐ 1
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: vabold/Kinoko
 Stars: ⭐ 201
 Description: A reimplementation of Mario Kart Wii's physics engine in C++
 Language: C++
-Tags: 
+Tags:
 
 Name: microsoft/vscode-generator-code
 Stars: ⭐ 1.6k
 Description: Visual Studio Code extension generator
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: microsoft/vscode-discussions
 Stars: ⭐ 253
 Description: The official place to discuss all things VS Code!
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: microsoft/vscode-icons
 Stars: ⭐ 936
 Description: Icons for Visual Studio Code
-Language: 
+Language:
 Tags: figma; icons; visual-studio-code
 
 Name: alefragnani/vscode-bookmarks
@@ -1210,7 +1210,7 @@ Name: EpicGamesExt/raddebugger
 Stars: ⭐ 6.7k
 Description: A native, user-mode, multi-process, graphical debugger.
 Language: C
-Tags: 
+Tags:
 
 Name: penpot/penpot
 Stars: ⭐ 44.6k
@@ -1222,19 +1222,19 @@ Name: microsoft/hve-core
 Stars: ⭐ 832
 Description: A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of all Copilots
 Language: PowerShell
-Tags: 
+Tags:
 
 Name: Emill/ido-static-recomp
 Stars: ⭐ 18
 Description: IDO static recomp
 Language: C++
-Tags: 
+Tags:
 
 Name: mkst/gzip
 Stars: ⭐ 1
 Description: Mirror of GNU gzip but patched to match pre-1.5 compression
 Language: C
-Tags: 
+Tags:
 
 Name: mkst/conker
 Stars: ⭐ 196
@@ -1246,31 +1246,31 @@ Name: decompals/frogress
 Stars: ⭐ 14
 Description: An api for storing and retrieving decomp project progress 🐸
 Language: Python
-Tags: 
+Tags:
 
 Name: mkst/esa-new
 Stars: ⭐ 4
 Description: WIP attempt to decomp Evo's Space Adventures using mix of old and new tech
 Language: C
-Tags: 
+Tags:
 
 Name: microsoft/vscode-vsce
 Stars: ⭐ 989
 Description: VS Code Extension Manager
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: Darkstarrd-dev/tetrominode
 Stars: ⭐ 2
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: PsiLupan/SSBM-Data-Tools
 Stars: ⭐ 3
 Description: PowerPC Assembly and tools providing access to in-game data of Super Smash Bros. Melee for users via EXI<->USB devices, such as the USB Gecko.
 Language: Java
-Tags: 
+Tags:
 
 Name: DucPhamNgoc08/CodeVisualizer
 Stars: ⭐ 497
@@ -1282,7 +1282,7 @@ Name: encounter/mwccwrap
 Stars: ⭐ 6
 Description: Command-line wrapper for CodeWarrior compiler plugin DLLs
 Language: C
-Tags: 
+Tags:
 
 Name: praydog/REFramework
 Stars: ⭐ 4.6k
@@ -1294,66 +1294,66 @@ Name: UnityTechnologies/ShaderGraph_ExampleLibrary
 Stars: ⭐ 1.9k
 Description: A library of Shaders created using Unity's Shader Graph.
 Language: ShaderLab
-Tags: 
+Tags:
 
 Name: James-Yu/LaTeX-Workshop
 Stars: ⭐ 11.9k
 Description: Boost LaTeX typesetting efficiency with preview, compile, autocomplete, colorize, and more.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: kyjohnso/skysplat_blender
 Stars: ⭐ 177
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: cashew-olddew/godot-shader-previewer
 Stars: ⭐ 93
 Description: An addon allowing variable previews for .gdshader files.
 Language: GDScript
-Tags: 
+Tags:
 
 Name: mjbvz/vscode-comment-tagged-templates
 Stars: ⭐ 194
 Description: Syntax highlighting for JS and TS tagged template strings using comments to specify language
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: mjbvz/vscode-github-markdown-preview-style
 Stars: ⭐ 348
 Description: VS Code extension that changes the built-in markdown preview to match Github's styling
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: mjbvz/vscode-fenced-code-block-grammar-injection-example
 Stars: ⭐ 114
 Description: Example of injecting a new grammar into VSCode's builtin markdown syntax highlighting for fenced code blocks
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: mjbvz/vscode-markdown-mermaid
 Stars: ⭐ 893
 Description: Adds Mermaid diagram and flowchart support to VS Code's builtin markdown preview
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: derkork/godot-safe-resource-loader
 Stars: ⭐ 183
 Description: Godot Safe Resource Loader
 Language: GDScript
-Tags: 
+Tags:
 
 Name: rakugoteam/Godot-Icons-Fonts
 Stars: ⭐ 25
 Description: Makes easy to find and use icons from popular icon-fonts in your Godot project
 Language: CSS
-Tags: 
+Tags:
 
 Name: Bungie-net/api
 Stars: ⭐ 1.3k
 Description: Resources for the Bungie.net API
-Language: 
+Language:
 Tags: bnet; bungie; destiny; openapi-spec
 
 Name: Scony/godot-gdscript-toolkit
@@ -1377,8 +1377,8 @@ Tags: formatter; gdscript; godot; godot-engine; rust
 Name: GDQuest/krita-free-brushes
 Stars: ⭐ 321
 Description: A collection of Free Krita brushes, by GDQuest, for concept artists, illustrators and game artists
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: GDQuest/krita-batch-exporter
 Stars: ⭐ 370
@@ -1402,7 +1402,7 @@ Name: mandiant/Ghidrathon
 Stars: ⭐ 778
 Description: The FLARE team's open-source extension to add Python 3 scripting to Ghidra.
 Language: Java
-Tags: 
+Tags:
 
 Name: microsoft/vscode-js-debug
 Stars: ⭐ 1.9k
@@ -1414,7 +1414,7 @@ Name: microsoft/vscode-dwarf-debugging
 Stars: ⭐ 19
 Description: Enables enhanced debugging of WebAssembly in VS Code
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: nathanfranke/gdextension
 Stars: ⭐ 292
@@ -1426,13 +1426,13 @@ Name: microsoft/vscode-codicons
 Stars: ⭐ 1.1k
 Description: The icon font for Visual Studio Code
 Language: Handlebars
-Tags: 
+Tags:
 
 Name: mechatroner/vscode_rainbow_json
 Stars: ⭐ 2
 Description: VS Code Rainbow JSON extension
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: bearcove/arborium
 Stars: ⭐ 380
@@ -1449,20 +1449,20 @@ Tags: awesome; rust
 Name: prakhar1989/awesome-courses
 Stars: ⭐ 66.9k
 Description: :books: List of awesome university courses for learning Computer Science!
-Language: 
+Language:
 Tags: awesome; awesome-list; computer-science; courses
 
 Name: dethrace-labs/carm95_detours
 Stars: ⭐ 2
 Description: Detours stubs for carm95
 Language: C
-Tags: 
+Tags:
 
 Name: dethrace-labs/codegen-output
 Stars: ⭐ 1
 Description: Output from the Watcom symbols codegen tool
 Language: C
-Tags: 
+Tags:
 
 Name: dethrace-labs/dethrace
 Stars: ⭐ 1.1k
@@ -1473,98 +1473,98 @@ Tags: assembly; c; carmageddon; dos; gamedev
 Name: itsgrimetime/melee-guides
 Stars: ⭐ 2
 Description: claude-generated Super Smash Brothers Melee matchup guides
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: monde-lointain/mariogolf64
 Stars: ⭐ 17
 Description: Decompilation of Mario Golf for the Nintendo 64.
 Language: C
-Tags: 
+Tags:
 
 Name: Valps/gta2-tm-scr-decompiler
 Stars: ⭐ 2
 Description: A modified version of TradeMark (T.M.)'s decompiler
 Language: C++
-Tags: 
+Tags:
 
 Name: Valps/Project_Open_Residential
 Stars: ⭐ 1
 Description: An open source version of Residential District from GTA2
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Valps/gta2-re-hub
 Stars: ⭐ 1
 Description: All personal sketches and info on GTA2_re
 Language: Batchfile
-Tags: 
+Tags:
 
 Name: isledecomp/isle.pizza
 Stars: ⭐ 49
 Description: Custom frontend for the Emscripten port of isle-portable
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: isledecomp/isle
 Stars: ⭐ 3.4k
 Description: A decompilation of LEGO Island (1997)
 Language: C++
-Tags: 
+Tags:
 
 Name: isledecomp/isle-portable
 Stars: ⭐ 975
 Description: A portable version of LEGO Island (1997)
 Language: C++
-Tags: 
+Tags:
 
 Name: isledecomp/SIEdit
 Stars: ⭐ 169
 Description: Tools for working with SI files.
 Language: C++
-Tags: 
+Tags:
 
 Name: isledecomp/actionheadergen
 Stars: ⭐ 12
 Description: Generates C++ headers comprised of enums representing LEGO Island Interleaf actions.
 Language: C++
-Tags: 
+Tags:
 
 Name: isledecomp/LEGOIslandRebuilder
 Stars: ⭐ 509
 Description: A launcher and mod/patch tool for the 1997 video game LEGO Island.
 Language: C++
-Tags: 
+Tags:
 
 Name: isledecomp/reccmp
 Stars: ⭐ 106
 Description: Collection of decompilation tools.
 Language: Python
-Tags: 
+Tags:
 
 Name: CriminalRETeam/gta2_re_compile_tools
 Stars: ⭐ 2
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: CriminalRETeam/gta1_re
 Stars: ⭐ 9
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: CriminalRETeam/vscode-gta2-build-helper
 Stars: ⭐ 1
 Description: No description available
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: CriminalRETeam/Manual-DLL-Loader
 Stars: ⭐ 1
 Description: Custom LoadLibrary / GetProcAddress (x86 / x64) - Load DLL and retrieve functions manually
 Language: C++
-Tags: 
+Tags:
 
 Name: CriminalRETeam/gta2_re
 Stars: ⭐ 60
@@ -1576,13 +1576,13 @@ Name: Valps/gta2_re
 Stars: ⭐ 1
 Description: Re-implementation of gta2 10.5 (pc version)
 Language: C++
-Tags: 
+Tags:
 
 Name: itsgrimetime/melee-decomp
 Stars: ⭐ 6
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: deanmalmgren/textract
 Stars: ⭐ 4.5k
@@ -1617,8 +1617,8 @@ Tags: dark-theme; dracula; theme; visual-studio-code
 Name: dracula/dracula-theme
 Stars: ⭐ 23.4k
 Description: 🧛🏻‍♂️ One theme. All platforms.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: raphamorim/awesome-canvas
 Stars: ⭐ 1.8k
@@ -1636,13 +1636,13 @@ Name: christopherpow/nes-test-roms
 Stars: ⭐ 577
 Description: Collection of test ROMs for testing a NES emulator.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: retrio/gb-test-roms
 Stars: ⭐ 596
 Description: Collection of Game Boy test roms.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: raphamorim/rio
 Stars: ⭐ 6.5k
@@ -1660,7 +1660,7 @@ Name: airblast-dev/tree-sitter-gdshader
 Stars: ⭐ 3
 Description: A tree-sitter grammer for the gdshader shader language
 Language: GDShader
-Tags: 
+Tags:
 
 Name: PrestonKnopp/tree-sitter-gdscript
 Stars: ⭐ 93
@@ -1672,13 +1672,13 @@ Name: janus-llm/tree-sitter-ibmhlasm
 Stars: ⭐ 2
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: bearcove/tree-sitter-x86asm
 Stars: ⭐ 31
 Description: tree-sitter grammar for intel x86 assembly
 Language: C
-Tags: 
+Tags:
 
 Name: naclsn/tree-sitter-nasm
 Stars: ⭐ 14
@@ -1696,7 +1696,7 @@ Name: ColinKennedy/tree-sitter-disassembly
 Stars: ⭐ 14
 Description: Parse disassembly files using tree-sitter
 Language: C
-Tags: 
+Tags:
 
 Name: tree-sitter/tree-sitter-c
 Stars: ⭐ 353
@@ -1714,7 +1714,7 @@ Name: RubixDev/tree-sitter-asm
 Stars: ⭐ 48
 Description: Generic assembly grammar for tree-sitter
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: tree-sitter/tree-sitter
 Stars: ⭐ 24.1k
@@ -1744,7 +1744,7 @@ Name: kimjammer/Neuro
 Stars: ⭐ 1.7k
 Description: A recreation of Neuro-Sama originally created in 7 days.
 Language: Python
-Tags: 
+Tags:
 
 Name: moeru-ai/xsai
 Stars: ⭐ 595
@@ -1792,7 +1792,7 @@ Name: johannes-fetz/joengine
 Stars: ⭐ 268
 Description: Jo Engine is an open source 2D and 3D game engine for the Sega Saturn written in C under MIT license
 Language: C
-Tags: 
+Tags:
 
 Name: FreezingMoon/AncientBeast
 Stars: ⭐ 1.8k
@@ -1840,7 +1840,7 @@ Name: Ardour/manual
 Stars: ⭐ 102
 Description: Mirror of the Ardour manual
 Language: HTML
-Tags: 
+Tags:
 
 Name: Ardour/ardour
 Stars: ⭐ 4.8k
@@ -1851,68 +1851,68 @@ Tags: audio; c-plus-plus; daw; jack; lv2
 Name: ReaTeam/Themes
 Stars: ⭐ 22
 Description: Community-maintained collection of themes for REAPER
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: N64Recomp/RecompFrontend
 Stars: ⭐ 12
 Description: Library for N64: Recompiled projects that provides menus and input handling.
 Language: C++
-Tags: 
+Tags:
 
 Name: rt64/rt64
 Stars: ⭐ 1.5k
 Description: RT64 is an N64 graphics renderer for playing with enhancements in emulators and native ports.
 Language: C++
-Tags: 
+Tags:
 
 Name: BanjoRecomp/BanjoRecomp
 Stars: ⭐ 1.6k
 Description: PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac)
 Language: C
-Tags: 
+Tags:
 
 Name: BanjoRecomp/BKRecompModTemplate
 Stars: ⭐ 12
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: BanjoRecomp/BanjoRecompSyms
 Stars: ⭐ 5
 Description: Symbol files for the Banjo: Recompiled project
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: blueskythlikesclouds/HavokAnimationExporter
 Stars: ⭐ 22
 Description: A tool for generating animation & skeleton data for Sonic games that use Havok.
 Language: C++
-Tags: 
+Tags:
 
 Name: blueskythlikesclouds/GenerationsPBRShaders
 Stars: ⭐ 23
 Description: PBR Shaders for Sonic Generations
 Language: C++
-Tags: 
+Tags:
 
 Name: blueskythlikesclouds/ModelConverter
 Stars: ⭐ 15
 Description: Model converter for Hedgehog Engine games
 Language: C++
-Tags: 
+Tags:
 
 Name: blueskythlikesclouds/SkythTools
 Stars: ⭐ 51
 Description: A collection of tools for modern Sonic the Hedgehog games
 Language: MAXScript
-Tags: 
+Tags:
 
 Name: blueskythlikesclouds/GenerationsRaytracing
 Stars: ⭐ 45
 Description: Real-time GPU raytracing in Sonic Generations.
 Language: C++
-Tags: 
+Tags:
 
 Name: blueskythlikesclouds/SonicAudioTools
 Stars: ⭐ 159
@@ -1924,7 +1924,7 @@ Name: blueskythlikesclouds/HedgeGI
 Stars: ⭐ 39
 Description: GI baker for Hedgehog Engine games
 Language: C++
-Tags: 
+Tags:
 
 Name: appulate/vscode-file-watcher
 Stars: ⭐ 45
@@ -1941,13 +1941,13 @@ Tags: svg; vscode-extension
 Name: wesbos/dad-jokes
 Stars: ⭐ 2.7k
 Description: dad jokes
-Language: 
+Language:
 Tags: cringe; dad-jokes; dads; jokes; omg-seriously
 
 Name: wesbos/cobalt2-vscode
 Stars: ⭐ 803
 Description: Cobalt2 Theme for VS Code
-Language: 
+Language:
 Tags: hacktoberfest; vscode
 
 Name: niv/neverwinter.nim
@@ -1960,7 +1960,7 @@ Name: Pictogrammers/Browser-Icon-Picker
 Stars: ⭐ 93
 Description: A cute Material Design Icons icon picker for your web browser.
 Language: Vue
-Tags: 
+Tags:
 
 Name: Pictogrammers/pictogrammers.com
 Stars: ⭐ 122
@@ -1972,7 +1972,7 @@ Name: godot-rust/demo-projects
 Stars: ⭐ 70
 Description: Self-contained examples, built against godot-rust `master` version
 Language: Rust
-Tags: 
+Tags:
 
 Name: godot-rust/gdext
 Stars: ⭐ 4.5k
@@ -1989,7 +1989,7 @@ Tags: alternatives; csharp; customization; developer-tools; dotnet
 Name: Templarian/MaterialDesign
 Stars: ⭐ 11.3k
 Description: ✒7000+ Material Design Icons from the Community
-Language: 
+Language:
 Tags: android; bootstrap; donations; google-material; icons
 
 Name: material-extensions/vscode-material-product-icons
@@ -2020,13 +2020,13 @@ Name: Repiteo/highlightjs-gdscript
 Stars: ⭐ 1
 Description: GDScript support for highlight.js
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: Zylann/godot_voxel
 Stars: ⭐ 3.5k
 Description: Voxel module for Godot Engine
 Language: C++
-Tags: 
+Tags:
 
 Name: heisenshark/blender-krita-link-plugin
 Stars: ⭐ 142
@@ -2037,14 +2037,14 @@ Tags: blender-addon; krita-plugin; python; texturing
 Name: ryanabx/godot-vscode-theme
 Stars: ⭐ 7
 Description: Godot Engine-inspired theme for Visual Studio Code
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: tracefree/DialogueTree
 Stars: ⭐ 5
 Description: An example of how to use Godot's GraphEdit node for a visual dialogue system
 Language: GDScript
-Tags: 
+Tags:
 
 Name: godot-jolt/godot-jolt
 Stars: ⭐ 2.5k
@@ -2062,7 +2062,7 @@ Name: arpinfidel/vscode-chartographer
 Stars: ⭐ 36
 Description: generate function call graphs in vscode
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: beicause/call-graph
 Stars: ⭐ 106
@@ -2104,7 +2104,7 @@ Name: electronicarts/cpp-ml-intro
 Stars: ⭐ 140
 Description: C++ ML Intro
 Language: C++
-Tags: 
+Tags:
 
 Name: electronicarts/EASTL
 Stars: ⭐ 9.2k
@@ -2116,55 +2116,55 @@ Name: electronicarts/ShaderToHuman
 Stars: ⭐ 554
 Description: HLSL/GLSL library for debugging shaders
 Language: HLSL
-Tags: 
+Tags:
 
 Name: cplusplus/LWG
 Stars: ⭐ 107
 Description: Home of the official Library Working Group issues list
 Language: HTML
-Tags: 
+Tags:
 
 Name: queezythegreat/arduino-cmake
 Stars: ⭐ 661
 Description: Arduino CMake Build system
 Language: Shell
-Tags: 
+Tags:
 
 Name: inspectredc/fzerox-expansion-kit
 Stars: ⭐ 17
 Description: F-Zero X Expansion Kit Decompilation
 Language: C
-Tags: 
+Tags:
 
 Name: NWPlayer123/WiiUTools
 Stars: ⭐ 68
 Description: A bunch of tools I've made for creating/editing Wii U file formats.
 Language: Python
-Tags: 
+Tags:
 
 Name: Rainchus/MarioParty3-Recomp
 Stars: ⭐ 13
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: decompals/crunch64
 Stars: ⭐ 13
 Description: Common n64 compression formats implemented in Rust
 Language: Rust
-Tags: 
+Tags:
 
 Name: thug1src/thug
 Stars: ⭐ 260
 Description: Tony Hawk's Underground
 Language: C++
-Tags: 
+Tags:
 
 Name: NWPlayer123/Resources
 Stars: ⭐ 23
 Description: Place to link research into various games
 Language: C
-Tags: 
+Tags:
 
 Name: archshift/llama
 Stars: ⭐ 57
@@ -2176,67 +2176,67 @@ Name: luvvyamy/ctr-elf-python3
 Stars: ⭐ 3
 Description: Converts a 3DS program's EXEFS to an (IDA-loadable) ELF, ported from Python 2.X to Python 3.X!
 Language: Linker Script
-Tags: 
+Tags:
 
 Name: luvvyamy/SwitchMaths
 Stars: ⭐ 1
 Description: Very basic calculator for the switch inspired by Calculator-NX by thomleg
 Language: Makefile
-Tags: 
+Tags:
 
 Name: yuriks/NoiseRay
 Stars: ⭐ 3
 Description: A toy path tracing renderer.
 Language: C
-Tags: 
+Tags:
 
 Name: NWPlayer123/PaperMario2
 Stars: ⭐ 70
 Description: Paper Mario: The Thousand Year Door Decompilation
 Language: C
-Tags: 
+Tags:
 
 Name: ACreTeam/afe-decomp
 Stars: ⭐ 12
 Description: Decompilation of Animal Forest e+ (JP)
 Language: C
-Tags: 
+Tags:
 
 Name: ACreTeam/forest
 Stars: ⭐ 39
 Description: PC Port of Animal Crossing
 Language: C
-Tags: 
+Tags:
 
 Name: ACreTeam/ac-decomp
 Stars: ⭐ 990
 Description: Decompilation in progress of Animal Crossing for the Nintendo GameCube.
 Language: C
-Tags: 
+Tags:
 
 Name: inspectredc/fzerox
 Stars: ⭐ 64
 Description: F-Zero X Decompilation
 Language: C
-Tags: 
+Tags:
 
 Name: cjddmut/Unity-2D-Platformer-Controller
 Stars: ⭐ 973
 Description: A customizable 2D platformer motor that handles mechanics such as double jumps, wall jumps, and corner grabs. Includes a player controlled prefab that can be dropped into any scene for immediate support.
 Language: C#
-Tags: 
+Tags:
 
 Name: squidgy617/XV2ShaderSwap
 Stars: ⭐ 1
 Description: Tool for mass editing .xml files converted from .emms for Xenoverse 2
 Language: C#
-Tags: 
+Tags:
 
 Name: squidgy617/BrawlCodes
 Stars: ⭐ 1
 Description: My personal Gecko/ASM codes for Super Smash Bros. Brawl.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: GitbookIO/gitbook
 Stars: ⭐ 28.7k
@@ -2248,25 +2248,25 @@ Name: rust-lang/mdBook
 Stars: ⭐ 21.3k
 Description: Create book from markdown files. Like Gitbook but implemented in Rust
 Language: Rust
-Tags: 
+Tags:
 
 Name: LaroldsJubilantJunkyard/super-mario-land-remake
 Stars: ⭐ 2
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: LaroldsJubilantJunkyard/alleyway-gameboy
 Stars: ⭐ 7
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: LaroldsJubilantJunkyard/tetris-gameboy
 Stars: ⭐ 8
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: LaroldsJubilantJunkyard/space-invaders-gameboy
 Stars: ⭐ 9
@@ -2278,7 +2278,7 @@ Name: LaroldsJubilantJunkyard/pacman-gameboy
 Stars: ⭐ 11
 Description: Pacman re-made for gameboy color using GBDK.
 Language: C
-Tags: 
+Tags:
 
 Name: LaroldsJubilantJunkyard/flappy-bird-gameboy
 Stars: ⭐ 12
@@ -2290,73 +2290,73 @@ Name: LaroldsJubilantJunkyard/zelda-gbdk
 Stars: ⭐ 11
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: LaroldsJubilantJunkyard/minimal-gameboy-project
 Stars: ⭐ 12
 Description: No description available
 Language: Batchfile
-Tags: 
+Tags:
 
 Name: DonaldHays/event-aurora
 Stars: ⭐ 15
 Description: Event Aurora for Game Boy
 Language: C
-Tags: 
+Tags:
 
 Name: DonaldHays/snake-gb
 Stars: ⭐ 22
 Description: A version of Snake for Game Boy
 Language: Assembly
-Tags: 
+Tags:
 
 Name: DonaldHays/bubblefactory
 Stars: ⭐ 28
 Description: Bubble Factory for Game Boy
 Language: C
-Tags: 
+Tags:
 
 Name: tlgkccampbell/hb65-system
 Stars: ⭐ 1
 Description: No description available
 Language: Assembly
-Tags: 
+Tags:
 
 Name: mist64/msbasic
 Stars: ⭐ 468
 Description: Microsoft BASIC for 6502 (Commodore, Apple, KIM-1, AIM-65, OSI, ...)
 Language: Assembly
-Tags: 
+Tags:
 
 Name: tlgkccampbell/code-ca65
 Stars: ⭐ 32
 Description: A Visual Studio Code extension which provides language support for the ca65 macro assembler.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: cplusplus/fundamentals-ts
 Stars: ⭐ 117
 Description: The draft C++ Library Fundamentals Technical Specification
 Language: HTML
-Tags: 
+Tags:
 
 Name: cplusplus/draft
 Stars: ⭐ 111
 Description: C++ standards drafts
 Language: TeX
-Tags: 
+Tags:
 
 Name: akiselev/ghidra-cli
 Stars: ⭐ 71
 Description: Rust cli to run ghidra headless on files so that Claude Code and other agents can reverse engineer stuff
 Language: Rust
-Tags: 
+Tags:
 
 Name: synamaxmusic/bar-decomp
 Stars: ⭐ 3
 Description: Decompilation of Beetle Adventure Racing!
 Language: C
-Tags: 
+Tags:
 
 Name: Dechrissen/poke-solus-rgb
 Stars: ⭐ 88
@@ -2368,37 +2368,37 @@ Name: TeamOrre/xd-decomp
 Stars: ⭐ 10
 Description: A decompilation of Pokemon XD for the Nintendo GameCube
 Language: C
-Tags: 
+Tags:
 
 Name: JHDev2006/Super-Mario-Bros.-Remastered-Public
 Stars: ⭐ 2.4k
 Description: A Remake / Celebration of the original 'Super Mario Bros.' games. Features new levels, custom modes, new characters, alongside a full level editor / custom level system!
 Language: GDScript
-Tags: 
+Tags:
 
 Name: Boswer811/Super-Mario-World-Remastered-Plus
 Stars: ⭐ 87
 Description: A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements!
 Language: GDScript
-Tags: 
+Tags:
 
 Name: kniEngine/kni
 Stars: ⭐ 309
 Description: KNI is a cross-platform C# game framework.
 Language: C#
-Tags: 
+Tags:
 
 Name: BigheadSMZ/Zelda-LA-DX-HD-Updated
 Stars: ⭐ 470
 Description: A PC Port of The Legend of Zelda: Link's Awakening.
 Language: C#
-Tags: 
+Tags:
 
 Name: FabricMC/mcsrc
 Stars: ⭐ 145
 Description: An online Minecraft source code viewer
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: Vineflower/vineflower
 Stars: ⭐ 2.0k
@@ -2410,79 +2410,79 @@ Name: vicerust/65816-SNES-Assembly
 Stars: ⭐ 9
 Description: No description available
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: RPGHacker/SMW-Workspace
 Stars: ⭐ 11
 Description: My SMW workspace for all of my public stuff. Contributions via pull requests are welcome!
 Language: GLSL
-Tags: 
+Tags:
 
 Name: przemyslawzaworski/Unity3D-CG-programming
 Stars: ⭐ 1.9k
 Description: Various shaders.
-Language: 
+Language:
 Tags: gpu; hlsl; shader; shaders; unity
 
 Name: riscv/riscv-memory-tagging
 Stars: ⭐ 28
 Description: Memory Tagging ISA extension that can be used by software to enforce memory tag checks on memory loads and stores
 Language: Makefile
-Tags: 
+Tags:
 
 Name: riscv/sail-riscv
 Stars: ⭐ 674
 Description: Sail RISC-V model
 Language: Sail
-Tags: 
+Tags:
 
 Name: riscv/riscv-opcodes
 Stars: ⭐ 842
 Description: RISC-V Opcodes
 Language: Python
-Tags: 
+Tags:
 
 Name: riscv/learn
 Stars: ⭐ 1.5k
 Description: Tracking RISC-V Actions on Education, Training, Courses, Monitorships, etc.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: riscv/riscv-docs-base-container-image
 Stars: ⭐ 19
 Description: A base container image populated with the dependencies to build the RISC-V Documentation.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: riscv/riscv-isa-manual
 Stars: ⭐ 4.5k
 Description: RISC-V Instruction Set Manual
 Language: TeX
-Tags: 
+Tags:
 
 Name: riscv-non-isa/riscv-elf-psabi-doc
 Stars: ⭐ 836
 Description: A RISC-V ELF psABI Document
 Language: Python
-Tags: 
+Tags:
 
 Name: riscv-non-isa/riscv-c-api-doc
 Stars: ⭐ 81
 Description: Documentation of the RISC-V C API
 Language: Makefile
-Tags: 
+Tags:
 
 Name: riscv/riscv-arch-test
 Stars: ⭐ 654
 Description: No description available
 Language: Assembly
-Tags: 
+Tags:
 
 Name: riscv-non-isa/riscv-asm-manual
 Stars: ⭐ 1.6k
 Description: RISC-V Assembly Programmer's Manual
 Language: Makefile
-Tags: 
+Tags:
 
 Name: uxmal/reko
 Stars: ⭐ 2.5k
@@ -2512,13 +2512,13 @@ Name: oerg866/win98-quickinstall
 Stars: ⭐ 1.2k
 Description: A framework + installer to (very) quickly install Windows 98 on anything from a 486 up to a modern system
 Language: C
-Tags: 
+Tags:
 
 Name: luizperes/llvm-to-snes
 Stars: ⭐ 49
 Description: LLVM IR → WLA DX (ASM 65c816) → SNES Rom
 Language: LLVM
-Tags: 
+Tags:
 
 Name: zyr2288/zg-assembler
 Stars: ⭐ 13
@@ -2530,7 +2530,7 @@ Name: TheLX5/AsarSyntaxHighlight-VSCode
 Stars: ⭐ 9
 Description: Asar syntax highlight for Visual Studio Code
 Language: Batchfile
-Tags: 
+Tags:
 
 Name: dotnet/interactive
 Stars: ⭐ 3.2k
@@ -2542,7 +2542,7 @@ Name: microsoft/vscode-websearchforcopilot
 Stars: ⭐ 57
 Description: No description available
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: plowteam/donut
 Stars: ⭐ 463
@@ -2554,7 +2554,7 @@ Name: openblack/bw1-decomp
 Stars: ⭐ 25
 Description: Decompilation of Black & White 1
 Language: Assembly
-Tags: 
+Tags:
 
 Name: openblack/openblack
 Stars: ⭐ 1.5k
@@ -2578,25 +2578,25 @@ Name: CoNesTra/zmansion
 Stars: ⭐ 2
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: 0f-0b/rpg-maker-plugins
 Stars: ⭐ 2
 Description: RPG Maker MV/MZ plugins.
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: jellejurre/JellyBoi
 Stars: ⭐ 1
 Description: No description available
 Language: GLSL
-Tags: 
+Tags:
 
 Name: VRLabs/World-Constraint
 Stars: ⭐ 61
 Description: A world-fixed object, held in place with a constraint.
 Language: C#
-Tags: 
+Tags:
 
 Name: VRLabs/Avatars-3.0-Manager
 Stars: ⭐ 285
@@ -2614,13 +2614,13 @@ Name: MicrosoftDocs/Virtualization-Documentation
 Stars: ⭐ 1.9k
 Description: Place to store our documentation, code samples, etc for public consumption.
 Language: PowerShell
-Tags: 
+Tags:
 
 Name: MicrosoftDocs/WSL
 Stars: ⭐ 2.3k
 Description: Source code behind the Windows Subsystem for Linux documentation.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: MicrosoftDocs/PowerShell-Docs
 Stars: ⭐ 2.4k
@@ -2644,31 +2644,31 @@ Name: zsrtww/tww-gz
 Stars: ⭐ 13
 Description: Practice ROM for The Wind Waker (Nintendo GameCube / Wii)
 Language: C++
-Tags: 
+Tags:
 
 Name: anthropics/claude-quickstarts
 Stars: ⭐ 15.1k
 Description: A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API
 Language: Python
-Tags: 
+Tags:
 
 Name: anthropics/courses
 Stars: ⭐ 19.2k
 Description: Anthropic's educational courses
 Language: Jupyter Notebook
-Tags: 
+Tags:
 
 Name: anthropics/prompt-eng-interactive-tutorial
 Stars: ⭐ 33.0k
 Description: Anthropic's Interactive Prompt Engineering Tutorial
 Language: Jupyter Notebook
-Tags: 
+Tags:
 
 Name: anthropics/claude-cookbooks
 Stars: ⭐ 34.5k
 Description: A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 Language: Jupyter Notebook
-Tags: 
+Tags:
 
 Name: anthropics/skills
 Stars: ⭐ 87.2k
@@ -2680,7 +2680,7 @@ Name: anthropics/claude-code
 Stars: ⭐ 75.3k
 Description: Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.
 Language: Shell
-Tags: 
+Tags:
 
 Name: anthropics/claude-plugins-official
 Stars: ⭐ 9.5k
@@ -2710,7 +2710,7 @@ Name: kosmonautdnb/WatcomLibs
 Stars: ⭐ 16
 Description: Some useful libraries converted to WatcomC++.
 Language: C++
-Tags: 
+Tags:
 
 Name: adembudak/CMakeForImGui
 Stars: ⭐ 12
@@ -2728,7 +2728,7 @@ Name: stripe2933/imgui-module
 Stars: ⭐ 38
 Description: C++20 module binding for ImGui.
 Language: C++
-Tags: 
+Tags:
 
 Name: DarknessFX/DFoundryFX
 Stars: ⭐ 130
@@ -2740,7 +2740,7 @@ Name: amuTBKT/ImGuiPlugin
 Stars: ⭐ 61
 Description: ImGui plugin for unreal engine
 Language: C++
-Tags: 
+Tags:
 
 Name: epezent/implot
 Stars: ⭐ 6.0k
@@ -2764,7 +2764,7 @@ Name: CedricGuillemet/ImGuizmo
 Stars: ⭐ 3.8k
 Description: Immediate mode 3D gizmo for scene editing and other controls based on Dear Imgui
 Language: C++
-Tags: 
+Tags:
 
 Name: enkisoftware/imgui_markdown
 Stars: ⭐ 1.3k
@@ -2782,7 +2782,7 @@ Name: ocornut/imgui_club
 Stars: ⭐ 1.1k
 Description: Nice things to use along dear imgui
 Language: C
-Tags: 
+Tags:
 
 Name: ocornut/imgui
 Stars: ⭐ 71.8k
@@ -2794,43 +2794,43 @@ Name: ocornut/meka
 Stars: ⭐ 340
 Description: MEKA - Sega 8-bit emulator with debugging/hacking tools
 Language: C++
-Tags: 
+Tags:
 
 Name: EonTAS/DebugMode
 Stars: ⭐ 7
 Description: No description available
 Language: Assembly
-Tags: 
+Tags:
 
 Name: DotKuribo/BetterSunshineModule
 Stars: ⭐ 3
 Description: Template repository for making modules using Better Sunshine Engine
 Language: C++
-Tags: 
+Tags:
 
 Name: DotKuribo/SunshineHeaderInterface
 Stars: ⭐ 1
 Description: A collection of organized C++ header files used for interfacing with the compiled code in Super Mario Sunshine
 Language: C++
-Tags: 
+Tags:
 
 Name: DotKuribo/BetterSunshineEngine
 Stars: ⭐ 54
 Description: A modification of the SMS engine to provide nifty features like audio streaming, no boot shines, extra shines, and more.
 Language: C++
-Tags: 
+Tags:
 
 Name: DotKuribo/llvm-project
 Stars: ⭐ 4
 Description: The LLVM Project is a collection of modular and reusable compiler and toolchain technologies. Note: the repository does not accept github pull requests at this moment. Please submit your patches at <http://reviews.llvm.org>.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: ilazoja/BrawlStageModule
 Stars: ⭐ 5
 Description: Experimental C++ reimplementation of Super Smash Bros. Brawl stage module (.rel) files
 Language: Assembly
-Tags: 
+Tags:
 
 Name: microsoft/vscode-pull-request-github
 Stars: ⭐ 2.5k
@@ -2842,7 +2842,7 @@ Name: microsoft/mcp
 Stars: ⭐ 2.7k
 Description: Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration
 Language: C#
-Tags: 
+Tags:
 
 Name: microsoft/vscode-react-native
 Stars: ⭐ 2.7k
@@ -2853,26 +2853,26 @@ Tags: debugger; expo; extension; react-native; vscode
 Name: microsoft/AcademicContent
 Stars: ⭐ 2.8k
 Description: Free tech resources for faculty, students, researchers, life-long learners, and academic community builders for use in tech based courses, workshops, and hackathons.
-Language: 
+Language:
 Tags: azure; classroom; computer-science; faculty; hackathons
 
 Name: microsoft/TypeScriptSamples
 Stars: ⭐ 3.2k
 Description: Community Driven Samples for TypeScript
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: bitcrazed/helloworld
 Stars: ⭐ 1
 Description: Simplest C++ Hello World app
 Language: C++
-Tags: 
+Tags:
 
 Name: microsoft/GW-BASIC
 Stars: ⭐ 3.5k
 Description: The original source code of Microsoft GW-BASIC from 1983
 Language: C++
-Tags: 
+Tags:
 
 Name: microsoft/BASIC-M6502
 Stars: ⭐ 4.4k
@@ -2895,8 +2895,8 @@ Tag: vscode
 Name: microsoft/vscode-tips-and-tricks
 Stars: ⭐ 9.1k
 Description: Collection of helpful tips and tricks for VS Code.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: microsoft/inshellisense
 Stars: ⭐ 9.8k
@@ -2914,7 +2914,7 @@ Name: microsoft/STL
 Stars: ⭐ 11.0k
 Description: MSVC's implementation of the C++ Standard Library.
 Language: C++
-Tags: 
+Tags:
 
 Name: microsoft/vcpkg
 Stars: ⭐ 26.7k
@@ -2926,7 +2926,7 @@ Name: microsoft/WSL
 Stars: ⭐ 31.3k
 Description: Windows Subsystem for Linux
 Language: C++
-Tags: 
+Tags:
 
 Name: microsoft/calculator
 Stars: ⭐ 30.9k
@@ -2944,43 +2944,43 @@ Name: microsoft/vscode-extension-samples
 Stars: ⭐ 10.0k
 Description: Sample code illustrating the VS Code extension API.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: sauraen/seq64
 Stars: ⭐ 153
 Description: Sequenced music editor for first-party N64 games
 Language: C++
-Tags: 
+Tags:
 
 Name: Kingcom/armips
 Stars: ⭐ 395
 Description: An assembler for various ARM and MIPS platforms. Builds available at <http://buildbot.orphis.net/armips/>
 Language: C++
-Tags: 
+Tags:
 
 Name: phoboslab/pl_mpeg
 Stars: ⭐ 922
 Description: Single file C library for decoding MPEG1 Video and MP2 Audio
 Language: C
-Tags: 
+Tags:
 
 Name: buu342/N64-Sausage64
 Stars: ⭐ 90
 Description: A Blender 2.7+ plugin and N64 library for hierarchically modeled characters with animations
 Language: C
-Tags: 
+Tags:
 
 Name: Dragorn421/n64homebrew
 Stars: ⭐ 7
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: HailToDodongo/snapper64
 Stars: ⭐ 9
 Description: No description available
 Language: Roff
-Tags: 
+Tags:
 
 Name: jamiepine/voicebox
 Stars: ⭐ 12.7k
@@ -2997,14 +2997,14 @@ Tags: arcade; arcade-game; balls; c-game; game
 Name: microsoft/vscode-remote-repositories-github
 Stars: ⭐ 260
 Description: Quickly browse, search, edit, and commit to any GitHub or Azure Repos repository directly from within Visual Studio Code.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: seaube/vscode-clang-format
 Stars: ⭐ 4
 Description: A Visual Studio Code extension that provides formatting with the use of ClangFormat
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: CodeZombieCH/vscode-gitignore
 Stars: ⭐ 87
@@ -3028,13 +3028,13 @@ Name: mechatroner/vscode_rainbow_csv
 Stars: ⭐ 547
 Description: 🌈Rainbow CSV - VS Code extension: Highlight CSV and TSV files in different rainbow colors to make them more readable
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: microsoft/vscode-python-environments
 Stars: ⭐ 100
 Description: VS Code extension for Python environment and package management
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: rodolphebarbanneau/python-docstring-highlighter
 Stars: ⭐ 60
@@ -3052,13 +3052,13 @@ Name: microsoft/vscode-python
 Stars: ⭐ 4.6k
 Description: Python extension for Visual Studio Code
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: microsoft/vscode-loc
 Stars: ⭐ 702
 Description: VS Code Localization Extension
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: WebFreak001/code-debug
 Stars: ⭐ 441
@@ -3069,7 +3069,7 @@ Tags: debugger; extension; gdb; gdb-server; lldb
 Name: sdras/night-owl-vscode-theme
 Stars: ⭐ 2.9k
 Description: 🌌 NIGHT OWL: A VS Code dark theme for contrast for nighttime coding, 🦉 LIGHT OWL: a daytime light theme
-Language: 
+Language:
 Tags: dark-syntax-theme; dark-theme; dark-vscode-theme; editor-theme; night
 
 Name: MagicStack/MagicPython
@@ -3082,19 +3082,19 @@ Name: tao-cumplido/inspector-hex
 Stars: ⭐ 5
 Description: No description available
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: microsoft/vscode-hexeditor
 Stars: ⭐ 581
 Description: VS Code Hex Editor
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: mateuszchudyk/vscode-hexinspector
 Stars: ⭐ 17
 Description: Visual Studio Code extension that provides fast and easy way to peek other forms of a hexadecimal value.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: GeForceLegend/vscode-glsl
 Stars: ⭐ 32
@@ -3106,7 +3106,7 @@ Name: microsoft/vscode-copilot-chat
 Stars: ⭐ 9.6k
 Description: Copilot Chat extension for VS Code
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: gitkraken/vscode-gitlens
 Stars: ⭐ 9.7k
@@ -3123,7 +3123,7 @@ Tags: bubbletea; charmbracelet; color; color-themes; dark-syntax-theme
 Name: josetr/cmake-language-support
 Stars: ⭐ 41
 Description: CMake Language Support implements your favorite code editor features and is currently available for Visual Studio Code.
-Language: 
+Language:
 Tag: vscode-extension
 
 Name: twxs/vs.language.cmake
@@ -3136,7 +3136,7 @@ Name: RibShark/OmniDrive
 Stars: ⭐ 76
 Description: No description available
 Language: Assembly
-Tags: 
+Tags:
 
 Name: endless-sky/endless-sky
 Stars: ⭐ 7.2k
@@ -3154,7 +3154,7 @@ Name: freemocap/freemocap
 Stars: ⭐ 6.1k
 Description: Free Motion Capture for Everyone 💀✨
 Language: Python
-Tags: 
+Tags:
 
 Name: p-e-w/heretic
 Stars: ⭐ 10.9k
@@ -3178,25 +3178,25 @@ Name: 0x0015/ImNodeFlow
 Stars: ⭐ 1
 Description: Node based editor/blueprints for ImGui
 Language: C++
-Tags: 
+Tags:
 
 Name: HailToDodongo/ImNodeFlow
 Stars: ⭐ 4
 Description: Node based editor/blueprints for ImGui
 Language: C++
-Tags: 
+Tags:
 
 Name: HailToDodongo/repeater64
 Stars: ⭐ 4
 Description: Hard to emulate N64 Demos
 Language: C++
-Tags: 
+Tags:
 
 Name: HailToDodongo/raymarch64
 Stars: ⭐ 9
 Description: Raymarcher on N64
 Language: C++
-Tags: 
+Tags:
 
 Name: HailToDodongo/rspl
 Stars: ⭐ 18
@@ -3208,25 +3208,25 @@ Name: DragonMinded/libnaomi
 Stars: ⭐ 37
 Description: Toolchain and system library enabling hobby/homebrew software to be developed for the Sega Naomi platform.
 Language: C
-Tags: 
+Tags:
 
 Name: DragonMinded/naomidoom
 Stars: ⭐ 29
 Description: Doom for the Sega Naomi.
 Language: C++
-Tags: 
+Tags:
 
 Name: DragonMinded/libdragon
 Stars: ⭐ 1.1k
 Description: Open source library for N64 development.
 Language: C
-Tags: 
+Tags:
 
 Name: HailToDodongo/tiny3d
 Stars: ⭐ 427
 Description: N64 3D ucode for libdragon
 Language: C++
-Tags: 
+Tags:
 
 Name: gopher64/gopher64
 Stars: ⭐ 885
@@ -3244,91 +3244,91 @@ Name: HailToDodongo/pyrite64
 Stars: ⭐ 2.6k
 Description: N64 Game-Engine and Editor using libdragon & tiny3d
 Language: C++
-Tags: 
+Tags:
 
 Name: Unity-Technologies/UniversalRenderingExamples
 Stars: ⭐ 2.3k
 Description: This project contains a collection of Custom Renderer examples. This will be updated as we refine the feature and add more options.
 Language: C#
-Tags: 
+Tags:
 
 Name: Fire-Head/debugmenu_mh
 Stars: ⭐ 6
 Description: Debug menu for Manhunt
 Language: C++
-Tags: 
+Tags:
 
 Name: aap/debugmenu
 Stars: ⭐ 54
 Description: Debug menu for GTA
 Language: C++
-Tags: 
+Tags:
 
 Name: Fire-Head/VCWaterEx
 Stars: ⭐ 8
 Description: an extension for GTA: Vice City that brings PS2 water to PC
 Language: C
-Tags: 
+Tags:
 
 Name: Fire-Head/MHLL
 Stars: ⭐ 5
 Description: Manhunt Language Loader
 Language: C++
-Tags: 
+Tags:
 
 Name: Fire-Head/MHP
 Stars: ⭐ 61
 Description: Manhunt patches
 Language: C++
-Tags: 
+Tags:
 
 Name: Sor3nt/manhunt-toolkit
 Stars: ⭐ 22
 Description: A free and open source toolkit to quickly modify Rockstar`s game Manhunt.
 Language: PHP
-Tags: 
+Tags:
 
 Name: ermaccer/Manhunt2.MH2Menu
 Stars: ⭐ 6
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: ermaccer/CSAExtractor
 Stars: ⭐ 11
 Description: Extract and create .csa archives from Nosferatu: The Wrath of Malachi and Star X series.
 Language: C++
-Tags: 
+Tags:
 
 Name: ermaccer/Manhunt2.CensorshipPatch
 Stars: ⭐ 12
 Description: Remove censorship from PSP version of Manhunt 2.
 Language: C
-Tags: 
+Tags:
 
 Name: ermaccer/Manhunt2.DebugMenu
 Stars: ⭐ 13
 Description: A menu with custom functionality.
 Language: C++
-Tags: 
+Tags:
 
 Name: ermaccer/RockstarAudioTool
 Stars: ⭐ 16
 Description: A tool to edit SFX.RAW/SDT from R*games.
 Language: C++
-Tags: 
+Tags:
 
 Name: ermaccer/Manhunt.AudioFix
 Stars: ⭐ 18
 Description: Fixes audio and music looping.
 Language: C++
-Tags: 
+Tags:
 
 Name: ermaccer/Manhunt2.PluginMH2
 Stars: ⭐ 37
 Description: Firearms execution restoration, 60 fps patch and more!
 Language: C++
-Tags: 
+Tags:
 
 Name: ermaccer/Manhunt.PluginMH
 Stars: ⭐ 37
@@ -3340,7 +3340,7 @@ Name: ermaccer/Manhunt.Fixer
 Stars: ⭐ 145
 Description: A gui tool to fix Manhunt.
 Language: C
-Tags: 
+Tags:
 
 Name: ThirteenAG/XboxRainDroplets
 Stars: ⭐ 110
@@ -3412,7 +3412,7 @@ Name: pret/colosseum-mb
 Stars: ⭐ 27
 Description: Decompilation of the GBA multiboot for Pokémon Colosseum
 Language: C++
-Tags: 
+Tags:
 
 Name: mattcurrie/mgbdis
 Stars: ⭐ 307
@@ -3430,13 +3430,13 @@ Name: pret/berry-fix
 Stars: ⭐ 36
 Description: Decompilation of the Berry Fix Program included in Pokémon Emerald and FireRed/LeafGreen
 Language: C
-Tags: 
+Tags:
 
 Name: pret/ds_disassembly_tools
 Stars: ⭐ 50
 Description: A small collection of scripts designed to assist with the initial setup of a DS disassembly project
 Language: Python
-Tags: 
+Tags:
 
 Name: pret/pokegold-spaceworld
 Stars: ⭐ 378
@@ -3490,19 +3490,19 @@ Name: lemon32767/bf86
 Stars: ⭐ 7
 Description: brainfuck -> x86 compiler
 Language: Brainfuck
-Tags: 
+Tags:
 
 Name: ngagesdk/ccleste
 Stars: ⭐ 27
 Description: A portable Celeste Classic C source port.
 Language: C
-Tags: 
+Tags:
 
 Name: empyreanx/pico_headers
 Stars: ⭐ 502
 Description: Single-header, cross-platform libraries for game development
 Language: C
-Tags: 
+Tags:
 
 Name: r-lyeh/gamebook
 Stars: ⭐ 38
@@ -3520,25 +3520,25 @@ Name: nothings/stb
 Stars: ⭐ 32.9k
 Description: stb single-file public domain libraries for C/C++
 Language: C
-Tags: 
+Tags:
 
 Name: r-lyeh/single_file_libs
 Stars: ⭐ 9.8k
 Description: List of single-file C/C++ libraries, with emphasis on clause-less licenses.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: HebronFramework/Hebron
 Stars: ⭐ 114
 Description: Framework for converting C libraries to other languages
 Language: C#
-Tags: 
+Tags:
 
 Name: rds1983/RacingGame
 Stars: ⭐ 10
 Description: Port of XNA RacingGame Sample to MonoGame/FNA
 Language: C#
-Tags: 
+Tags:
 
 Name: official-stockfish/Stockfish
 Stars: ⭐ 15.0k
@@ -3550,7 +3550,7 @@ Name: Kitware/CMake
 Stars: ⭐ 7.8k
 Description: Mirror of CMake upstream repository
 Language: C
-Tags: 
+Tags:
 
 Name: microsoft/vscode-cmake-tools
 Stars: ⭐ 1.6k
@@ -3604,13 +3604,13 @@ Name: ideasman42/nerd-dictation
 Stars: ⭐ 1.8k
 Description: Simple, hackable offline speech to text - using the VOSK-API.
 Language: Python
-Tags: 
+Tags:
 
 Name: MonoGame/MonoGame.Samples
 Stars: ⭐ 691
 Description: A few cross-platform game samples using MonoGame.
 Language: C#
-Tags: 
+Tags:
 
 Name: MonoGame/MonoGame
 Stars: ⭐ 13.3k
@@ -3622,19 +3622,19 @@ Name: ageless-h/Blender-ComfyUI-Bridge
 Stars: ⭐ 6
 Description: 一个Blender插件，作为在Blender和ComfyUI之间进行实时、双向通信的桥梁。
 Language: Python
-Tags: 
+Tags:
 
 Name: ageless-h/blender-mcp
 Stars: ⭐ 2
 Description: MCP server integration for AI-assisted Blender automation. Features a 4-layer architecture with 26 specialized tools for deep scene perception, node editing, and imperative control.
 Language: Python
-Tags: 
+Tags:
 
 Name: historia-Inc/BlueprintToDoc
 Stars: ⭐ 10
 Description: ブループリントをドキュメント化するプラグインです。
 Language: C++
-Tags: 
+Tags:
 
 Name: nutti/UEPlugin-BlueprintToRSTDoc
 Stars: ⭐ 21
@@ -3652,19 +3652,19 @@ Name: mikepan/GameEngineBook
 Stars: ⭐ 413
 Description: The Complete "Game Development with Blender" Book. Now Free.
 Language: Python
-Tags: 
+Tags:
 
 Name: spitfirex86/Ray2Fix
 Stars: ⭐ 74
 Description: Rayman 2 Graphics & Input Fix
 Language: C
-Tags: 
+Tags:
 
 Name: armory3d/oimo_module
 Stars: ⭐ 8
 Description: Oimo physics engine for Armory
 Language: Haxe
-Tags: 
+Tags:
 
 Name: saharan/OimoPhysics
 Stars: ⭐ 936
@@ -3676,25 +3676,25 @@ Name: Fast-64/f64render
 Stars: ⭐ 12
 Description: Render engine for fast64 materials in Blender
 Language: Python
-Tags: 
+Tags:
 
 Name: Fast-64/fast64-models
 Stars: ⭐ 9
 Description: Example .blend files for the fast64 blender addon
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Fast-64/fast64-docs
 Stars: ⭐ 4
 Description: Source of docs for the Fast64 Blender addon
 Language: Python
-Tags: 
+Tags:
 
 Name: Fast-64/fast64
 Stars: ⭐ 478
 Description: Blender based editor for scenes, meshes, and more in first-party N64 games
 Language: Python
-Tags: 
+Tags:
 
 Name: armory3d/armortools
 Stars: ⭐ 3.8k
@@ -3712,49 +3712,49 @@ Name: IzaZed/Uchronian-Logic-Docs
 Stars: ⭐ 2
 Description: The docs for the upbge logic nodes
 Language: HTML
-Tags: 
+Tags:
 
 Name: modelcontextprotocol/typescript-sdk
 Stars: ⭐ 11.8k
 Description: The official TypeScript SDK for Model Context Protocol servers and clients
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: modelcontextprotocol/python-sdk
 Stars: ⭐ 22.0k
 Description: The official Python SDK for Model Context Protocol servers and clients
 Language: Python
-Tags: 
+Tags:
 
 Name: modelcontextprotocol/modelcontextprotocol
 Stars: ⭐ 7.4k
 Description: Specification and documentation for the Model Context Protocol
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: projectPiki/pik2wii
 Stars: ⭐ 12
 Description: A decompilation of New Play Control! Pikmin 2 (USA) brought to you by fans of the series.
 Language: C++
-Tags: 
+Tags:
 
 Name: projectPiki/pik1wii
 Stars: ⭐ 5
 Description: A decompilation of New Play Control! Pikmin 1 (USA) brought to you by fans of the series.
 Language: C
-Tags: 
+Tags:
 
 Name: projectPiki/p2d-aoi
 Stars: ⭐ 1
 Description: A command-line C# program to clean-up the Pikmin 2 repository before a commit.
 Language: C#
-Tags: 
+Tags:
 
 Name: projectPiki/pikmin1-syscore
 Stars: ⭐ 9
 Description: A logically accurate but not 1:1 decompilation of sysCore.dll
 Language: C++
-Tags: 
+Tags:
 
 Name: projectPiki/pikmin2
 Stars: ⭐ 332
@@ -3766,7 +3766,7 @@ Name: intns/dpostproc
 Stars: ⭐ 12
 Description: A set of tools developed in C# aiding disassembly and conversion of PowerPC to C++
 Language: C#
-Tags: 
+Tags:
 
 Name: intns/mapdas
 Stars: ⭐ 19
@@ -3784,37 +3784,37 @@ Name: DarkRTA/mgolf
 Stars: ⭐ 10
 Description: Disassembly of Mario Golf (GBC)
 Language: Assembly
-Tags: 
+Tags:
 
 Name: doldecomp/sdk_2009-12-11
 Stars: ⭐ 7
 Description: Great repository names are short and memorable. How about musical-system?
 Language: C
-Tags: 
+Tags:
 
 Name: InputEvelution/wp
 Stars: ⭐ 15
 Description: Wii Party
 Language: Python
-Tags: 
+Tags:
 
 Name: Sage-of-Mirrors/zmansion
 Stars: ⭐ 28
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: DarkRTA/rb3
 Stars: ⭐ 105
 Description: A decompilation of Rock Band 3 brought to you by a bunch of clever folks.
 Language: C++
-Tags: 
+Tags:
 
 Name: encounter/objdiff-web
 Stars: ⭐ 9
 Description: objdiff web interface & VS Code extension
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: encounter/powerpc-rs
 Stars: ⭐ 12
@@ -3826,25 +3826,25 @@ Name: encounter/nod
 Stars: ⭐ 37
 Description: Rust crate for reading GameCube and Wii disc images
 Language: Rust
-Tags: 
+Tags:
 
 Name: encounter/cwdemangle
 Stars: ⭐ 20
 Description: CodeWarrior C++ symbol demangler
 Language: Rust
-Tags: 
+Tags:
 
 Name: CelestialAmber/GC-Wii-Decomp-Splitting-Guide
 Stars: ⭐ 3
 Description: <https://celestialamber.github.io/GC-Wii-Decomp-Splitting-Guide/>
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Unity-Technologies/2d-techdemos
 Stars: ⭐ 994
 Description: Tech Demos for Unity 2D Features
 Language: C#
-Tags: 
+Tags:
 
 Name: blocksds/ndstool
 Stars: ⭐ 10
@@ -3862,7 +3862,7 @@ Name: blocksds/squeezer
 Stars: ⭐ 2
 Description: Texture Packer for Game Development Using MaxRects Algorithm
 Language: C
-Tags: 
+Tags:
 
 Name: blocksds/libteak
 Stars: ⭐ 3
@@ -3874,7 +3874,7 @@ Name: felixjones/gba-toolchain
 Stars: ⭐ 138
 Description: CMake based toolchain for GBA homebrew development
 Language: CMake
-Tags: 
+Tags:
 
 Name: blocksds/grit
 Stars: ⭐ 5
@@ -3897,7 +3897,7 @@ Tags: blocksds; nintendo-ds; nintendo-ds-homebrew; nintendo-dsi
 Name: blocksds/awesome-blocksds
 Stars: ⭐ 31
 Description: List of awesome projects related to BlocksDS.
-Language: 
+Language:
 Tags: awesome-list; blocksds; nintendo-ds; nintendo-ds-homebrew; nintendo-dsi
 
 Name: blocksds/libnds
@@ -3916,13 +3916,13 @@ Name: NVIDIAGameWorks/dxvk-remix
 Stars: ⭐ 396
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: devkitPro/buildscripts
 Stars: ⭐ 180
 Description: Scripts for building devkitPro toolchains
 Language: Shell
-Tags: 
+Tags:
 
 Name: angr/angr
 Stars: ⭐ 8.5k
@@ -3970,7 +3970,7 @@ Name: github/copilot-cli
 Stars: ⭐ 9.2k
 Description: GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.
 Language: Shell
-Tags: 
+Tags:
 
 Name: github/opensource.guide
 Stars: ⭐ 15.3k
@@ -3993,13 +3993,13 @@ Tags: ai; github-copilot; hacktoberfest; prompt-engineering
 Name: github/gitignore
 Stars: ⭐ 172.9k
 Description: A collection of useful .gitignore templates
-Language: 
+Language:
 Tags: git; gitignore
 
 Name: StefanoCecere/awesome-opensource-unity
 Stars: ⭐ 1.9k
 Description: a list of curated opensource Unity packages for future proof Game Developers
-Language: 
+Language:
 Tags: assets; awesome; awesome-list; creative-commons; game
 
 Name: CookiePLMonster/SilentPatchNFSUG
@@ -4066,25 +4066,25 @@ Name: kavan010/Atoms
 Stars: ⭐ 530
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: kavan010/black_hole
 Stars: ⭐ 2.3k
 Description: Black hole simulation project:
 Language: C++
-Tags: 
+Tags:
 
 Name: kavan010/gravity_sim
 Stars: ⭐ 521
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: kavan010/trafficlight
 Stars: ⭐ 7
 Description: A computer vision model using CNN's to detect traffic lights using a webcam
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: CookiePLMonster/SilentPatchBully
 Stars: ⭐ 499
@@ -4096,121 +4096,121 @@ Name: lantus/chocolate-doom-nx
 Stars: ⭐ 61
 Description: Chocolate Doom for the Nintendo Switch
 Language: C
-Tags: 
+Tags:
 
 Name: wagrenier/wagrenier
 Stars: ⭐ 1
 Description: Repo About Me
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: wagrenier/GhidraScripts
 Stars: ⭐ 5
 Description: Repository containing useful Ghidra scripts
 Language: Python
-Tags: 
+Tags:
 
 Name: Exant64/CWE
 Stars: ⭐ 12
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: Eukaryot/sonic3air
 Stars: ⭐ 548
 Description: Source and data to build Sonic 3 A.I.R. (Angel Island Revisited) and the Oxygen Engine
 Language: C++
-Tags: 
+Tags:
 
 Name: sonicretro/chaotix
 Stars: ⭐ 36
 Description: Knuckles' Chaotix Disassembly & Toolkit
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/scddisasm
 Stars: ⭐ 11
 Description: No description available
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/skc_disasm
 Stars: ⭐ 24
 Description: Sonic and Knuckles Collection Disassembly
 Language: Batchfile
-Tags: 
+Tags:
 
 Name: sonicretro/scdpc_disasm
 Stars: ⭐ 19
 Description: Sonic CD PC Disassembly
 Language: C#
-Tags: 
+Tags:
 
 Name: sonicretro/s2smsdisasm
 Stars: ⭐ 51
 Description: Sonic 2 SMS Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/s3ddisasm
 Stars: ⭐ 28
 Description: Sonic 3D Blast Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/sad_disasm
 Stars: ⭐ 22
 Description: Sonic Adventure DC Disassembly
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: sonicretro/Generations-Archive-Editor
 Stars: ⭐ 9
 Description: Editor for Sonic Generations .ar.00/.pfd archives
 Language: C#
-Tags: 
+Tags:
 
 Name: sonicretro/ristar
 Stars: ⭐ 28
 Description: Ristar Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/spindisasm
 Stars: ⭐ 35
 Description: Sonic Spinball Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/s2disasm
 Stars: ⭐ 291
 Description: Sonic 2 Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/skdisasm
 Stars: ⭐ 234
 Description: Sonic and Knuckles Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: sonicretro/s1disasm
 Stars: ⭐ 397
 Description: Sonic 1 Disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: NostalgiaNinja/ChaoModding_Docs
 Stars: ⭐ 3
 Description: Chao World Modding Documentation - Central Repository
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: NVIDIA/DLSS
 Stars: ⭐ 1.3k
 Description: NVIDIA DLSS is a new and improved deep learning neural network that boosts frame rates and generates beautiful, sharp images for your games
 Language: C
-Tags: 
+Tags:
 
 Name: Xeeynamo/sotn-decomp
 Stars: ⭐ 862
@@ -4222,67 +4222,67 @@ Name: decompals/ido-static-recomp
 Stars: ⭐ 70
 Description: Static recompilation of IDO 5.3 and 7.1 for modern platforms
 Language: C++
-Tags: 
+Tags:
 
 Name: decompals/ultralib
 Stars: ⭐ 63
 Description: Reverse engineering of libultra
 Language: C
-Tags: 
+Tags:
 
 Name: decompals/yoshis-story
 Stars: ⭐ 71
 Description: In-progress decompilation of Yoshi's Story
 Language: C
-Tags: 
+Tags:
 
 Name: Lameguy64/mkpsxiso
 Stars: ⭐ 287
 Description: ISO disc image maker written specifically for PlayStation homebrew development
 Language: C++
-Tags: 
+Tags:
 
 Name: decompals/old-gcc
 Stars: ⭐ 26
 Description: Downloads, patches and builds old versions of GCC
 Language: Dockerfile
-Tags: 
+Tags:
 
 Name: mkst/maspsx
 Stars: ⭐ 19
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: ser-pounce/rood-reverse
 Stars: ⭐ 76
 Description: a Vagrant Story byte-matching decompilation
 Language: C
-Tags: 
+Tags:
 
 Name: Exant64/dcsplit
 Stars: ⭐ 3
 Description: Dreamcast assembly/data splitting tool (heavily inspired by splat)
 Language: Python
-Tags: 
+Tags:
 
 Name: Exant64/sa2dc
 Stars: ⭐ 19
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: RetroReversing/retroReversing
 Stars: ⭐ 623
 Description: Awesome website for reverse engineering retro games:
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: ladysilverberg/xenogears-decomp
 Stars: ⭐ 52
 Description: Matching decompilation project for Xenogears
 Language: C
-Tags: 
+Tags:
 
 Name: SamidyFR/Game-Decompilations
 Stars: ⭐ 35
@@ -4293,50 +4293,50 @@ Tags: awesome-list; decompilations; game-decompilation; game-decompilations; gam
 Name: mahaloz/decompilation-wiki
 Stars: ⭐ 238
 Description: The Decompilation Wiki: info on all things decompilation
-Language: 
+Language:
 Tags: decompilation; wiki
 
 Name: lab313ru/quackshot_src
 Stars: ⭐ 12
 Description: Quackshot source code (assemble with AS)
 Language: Assembly
-Tags: 
+Tags:
 
 Name: lab313ru/ghidra_sdc_ldr
 Stars: ⭐ 27
 Description: Sega Dreamcast loader for GHIDRA
 Language: Java
-Tags: 
+Tags:
 
 Name: lab313ru/ghidra_amiga_ldr
 Stars: ⭐ 62
 Description: Amiga hunks loader
 Language: Java
-Tags: 
+Tags:
 
 Name: lab313ru/ghidra_sega_ldr
 Stars: ⭐ 93
 Description: Sega Mega Drive / Genesis ROMs loader for GHIDRA
 Language: Java
-Tags: 
+Tags:
 
 Name: Seif-01/low_level_programming01
 Stars: ⭐ 33
 Description: dedicated to learning the C programming language! Whether you're a programming novice or transitioning to C from another language, this repository aims to provide a structured and supportive environment for your learning journey.
 Language: C
-Tags: 
+Tags:
 
 Name: azahar-emu/ArticSetupTool
 Stars: ⭐ 141
 Description: A tool to perform the initial setup using the Artic Protocol
 Language: C
-Tags: 
+Tags:
 
 Name: azahar-emu/azahar
 Stars: ⭐ 6.7k
 Description: An open-source 3DS emulator project based on Citra.
 Language: C++
-Tags: 
+Tags:
 
 Name: PeonPing/peon-ping
 Stars: ⭐ 3.5k
@@ -4348,43 +4348,43 @@ Name: headshot2017/sm64-san-andreas
 Stars: ⭐ 101
 Description: Super Mario 64 in GTA San Andreas
 Language: C
-Tags: 
+Tags:
 
 Name: headshot2017/3dpinball-ps2
 Stars: ⭐ 27
 Description: Port of Space Cadet Pinball decompilation to PlayStation 2
 Language: C++
-Tags: 
+Tags:
 
 Name: fmil95/soul-re
 Stars: ⭐ 61
 Description: Reverse-engineering project of the 1999 PlayStation game Legacy of Kain: Soul Reaver, from MIPS to C.
 Language: C
-Tags: 
+Tags:
 
 Name: fmil95/recvx-gc-decomp
 Stars: ⭐ 22
 Description: Decompilation project of Resident Evil - Code: Veronica X (GC) which aims to reconstruct the source code of the game.
 Language: C
-Tags: 
+Tags:
 
 Name: crowded-street/3s-decomp
 Stars: ⭐ 193
 Description: Decompilation of Street Fighter III: 3rd Strike for PlayStation 2
 Language: C
-Tags: 
+Tags:
 
 Name: fmil95/recv-dc-decomp
 Stars: ⭐ 16
 Description: Decompilation project of Resident Evil - Code: Veronica (DC) which aims to reconstruct the source code of the game.
 Language: C
-Tags: 
+Tags:
 
 Name: Mikompilation/Minakami
 Stars: ⭐ 20
 Description: Fatal Frame 2 Matching Decompilation Project
 Language: C
-Tags: 
+Tags:
 
 Name: Mikompilation/Mikompilation
 Stars: ⭐ 55
@@ -4396,13 +4396,13 @@ Name: Mikompilation/Himuro
 Stars: ⭐ 69
 Description: Fatal Frame 1 Decompilation Project
 Language: C
-Tags: 
+Tags:
 
 Name: fmil95/recvx-decomp
 Stars: ⭐ 141
 Description: Decompilation project of Resident Evil - Code: Veronica X (PS2) which aims to reconstruct the source code of the game.
 Language: C
-Tags: 
+Tags:
 
 Name: libsdl-org/SDL
 Stars: ⭐ 15.0k
@@ -4420,13 +4420,13 @@ Name: macabeus/mizuchi
 Stars: ⭐ 40
 Description: 🐉 Forge C from the ashes of assembly
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: llvm/llvm-project
 Stars: ⭐ 37.3k
 Description: The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
 Language: LLVM
-Tags: 
+Tags:
 
 Name: clangd/clangd
 Stars: ⭐ 2.1k
@@ -4444,19 +4444,19 @@ Name: Warsen/SuperMarioBros-C
 Stars: ⭐ 14
 Description: An attempt to translate the original Super Mario Bros. for the NES to readable C/C++
 Language: C++
-Tags: 
+Tags:
 
 Name: WinterMute/dsdoom
 Stars: ⭐ 3
 Description: Automatically exported from code.google.com/p/dsdoom
 Language: C++
-Tags: 
+Tags:
 
 Name: mardy/wii-memory
 Stars: ⭐ 1
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: jiangzhengwenjz/katam
 Stars: ⭐ 136
@@ -4468,31 +4468,31 @@ Name: froggestspirit/SoAdvance2
 Stars: ⭐ 13
 Description: Disassembly of Sonic Advance 2
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simonlindholm/asm-processor
 Stars: ⭐ 20
 Description: No description available
 Language: Rust
-Tags: 
+Tags:
 
 Name: SAT-R/gbadisasm
 Stars: ⭐ 2
 Description: Game Boy Advance disassembler
 Language: Assembly
-Tags: 
+Tags:
 
 Name: SAT-R/sa3
 Stars: ⭐ 60
 Description: A decompilation of Sonic Advance 3
 Language: C
-Tags: 
+Tags:
 
 Name: SAT-R/sa1
 Stars: ⭐ 79
 Description: WIP decompilation of Sonic Advance (Europe) - a GameBoy Advance game written in C
 Language: C
-Tags: 
+Tags:
 
 Name: pret/agbcc
 Stars: ⭐ 145
@@ -4504,37 +4504,37 @@ Name: Dragorn421/n64checksum
 Stars: ⭐ 6
 Description: Implementation of the checksum computation for N64 rom headers, and research notes
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Dragorn421/z64-romhack-tutorials
 Stars: ⭐ 35
 Description: Romhacking-related tutorials for Zelda64 games
 Language: Python
-Tags: 
+Tags:
 
 Name: z64dev/io_export_objex_2.5
 Stars: ⭐ 2
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: z64dev/z64font
 Stars: ⭐ 18
 Description: The first font editor for Zelda games on the Nintendo 64
 Language: C
-Tags: 
+Tags:
 
 Name: Dragorn421/zelda64-collision-import-blender
 Stars: ⭐ 6
 Description: Import collision from Zelda64 files into Blender 2.8x
 Language: Python
-Tags: 
+Tags:
 
 Name: Dragorn421/zelda64-import-blender
 Stars: ⭐ 16
 Description: A Blender addon for importing models and animations from Zelda N64 games
 Language: Python
-Tags: 
+Tags:
 
 Name: matplotlib/matplotlib
 Stars: ⭐ 22.5k
@@ -4552,7 +4552,7 @@ Name: LumaTeam/luma3ds_exception_dump_parser
 Stars: ⭐ 29
 Description: Luma3DS exception dump parser
 Language: Python
-Tags: 
+Tags:
 
 Name: LumaTeam/Luma3DS
 Stars: ⭐ 6.3k
@@ -4564,7 +4564,7 @@ Name: devkitPro/3ds-hbmenu
 Stars: ⭐ 824
 Description: The 3DS Homebrew Menu (∩ ͡° ͜ʖ ͡°)⊃━☆ﾟ
 Language: C
-Tags: 
+Tags:
 
 Name: devkitPro/3ds-examples
 Stars: ⭐ 557
@@ -4576,7 +4576,7 @@ Name: devkitPro/libnds
 Stars: ⭐ 483
 Description: C library for Nintendo DS
 Language: C
-Tags: 
+Tags:
 
 Name: devkitPro/libogc
 Stars: ⭐ 429
@@ -4594,7 +4594,7 @@ Name: devkitPro/wut
 Stars: ⭐ 310
 Description: Let's try to make a Wii U Toolchain / SDK for creating rpx/rpl.
 Language: C
-Tags: 
+Tags:
 
 Name: devkitPro/citro3d
 Stars: ⭐ 296
@@ -4606,7 +4606,7 @@ Name: devkitPro/libgba
 Stars: ⭐ 218
 Description: C Library for Nintendo GBA
 Language: C
-Tags: 
+Tags:
 
 Name: devkitPro/citro2d
 Stars: ⭐ 199
@@ -4624,7 +4624,7 @@ Name: devkitPro/installer
 Stars: ⭐ 429
 Description: No description available
 Language: NSIS
-Tags: 
+Tags:
 
 Name: vgmstream/vgmstream
 Stars: ⭐ 2.1k
@@ -4636,163 +4636,163 @@ Name: simontime/sph_util
 Stars: ⭐ 2
 Description: Decompilation of "sph_util", the set of speech sample generation utilities from the Game.Com SDK.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/gcdec
 Stars: ⭐ 3
 Description: Tiger Game.com RLE decompressor
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/gcemoji
 Stars: ⭐ 3
 Description: Program & script used for generating the emojis in the game.com Discord server
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/gba-stuff
 Stars: ⭐ 3
 Description: Code dump from me learning to make GBA homebrew
 Language: Makefile
-Tags: 
+Tags:
 
 Name: simontime/pcm4
 Stars: ⭐ 4
 Description: 4-bit PCM encoder/decoder
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simontime/RCRDXDecomp
 Stars: ⭐ 5
 Description: A WIP decompilation of the Switch version of Retro City Rampage DX.
 Language: C++
-Tags: 
+Tags:
 
 Name: simontime/t99crypt
 Stars: ⭐ 5
 Description: Encrypts & hashes / decrypts & verifies Tetris 99 save files.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/ps0tool
 Stars: ⭐ 5
 Description: Decompresses and decrypts files from Phantasy Star 0.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/WEBLINK
 Stars: ⭐ 5
 Description: Tiger Web Link disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simontime/MKDSTTCodeDecoder
 Stars: ⭐ 6
 Description: Decodes Mario Kart DS Time Trial codes and prints info.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/toughshit
 Stars: ⭐ 6
 Description: Lights Out (Tiger Game.com) ROM hack
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simontime/MarioTennisAces0x50Decompressor
 Stars: ⭐ 8
 Description: A decompressor implementation for Mario Tennis Aces' type-0x50 compression made by reverse engineering its code.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/XPR2
 Stars: ⭐ 9
 Description: Extracts/repacks XBOX 360 XPR2 archives, as used in Zuma and possible a few other games
 Language: C#
-Tags: 
+Tags:
 
 Name: simontime/ArikaTools
 Stars: ⭐ 11
 Description: Tools for extracting data from Arika-developed Dr. Mario games.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/SMM2CourseDecryptor
 Stars: ⭐ 90
 Description: Decrypts course data from Super Mario Maker 2.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/snddata
 Stars: ⭐ 1
 Description: Extracts the snddata.obj files from Wave Race: Blue Storm and 1080 Avalanche for Gamecube.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/gcimagetool
 Stars: ⭐ 3
 Description: Game.com image tool
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/gc2bdemo
 Stars: ⭐ 4
 Description: game.com 2-bit ADPCM demo
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simontime/MKDSTTEncoder
 Stars: ⭐ 5
 Description: Accurate decompilation of Mario Kart DS' Time Trial code encoder.
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/gcdocs
 Stars: ⭐ 8
 Description: Game.com reverse engineered documentation
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: simontime/gcbootrom
 Stars: ⭐ 13
 Description: Disassembly of the game.com boot ROM
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simontime/ACNHImageScale
 Stars: ⭐ 17
 Description: Decompilation of ACNH's image upscaling function (WIP)
 Language: C
-Tags: 
+Tags:
 
 Name: simontime/Resead
 Stars: ⭐ 42
 Description: Reverse engineering work of Nintendo's SEAD library.
 Language: C++
-Tags: 
+Tags:
 
 Name: simontime/gc95
 Stars: ⭐ 25
 Description: Tiger Game.com homebrew application to generate a Windows 95 CD Key
 Language: Assembly
-Tags: 
+Tags:
 
 Name: simontime/iQiPack
 Stars: ⭐ 24
 Description: Extracts assets from NVIDIA Shield iQiyi Nintendo games.
 Language: C++
-Tags: 
+Tags:
 
 Name: RootCubed/nsmbw-hashing-toolbox
 Stars: ⭐ 3
 Description: GUI for cracking NSMBW symbols
 Language: C++
-Tags: 
+Tags:
 
 Name: RootCubed/ainby
 Stars: ⭐ 11
 Description: AINB File Viewer
 Language: C++
-Tags: 
+Tags:
 
 Name: ruby/ruby
 Stars: ⭐ 23.5k
@@ -4803,86 +4803,86 @@ Tags: c; jit; language; object-oriented; programming-language
 Name: Xeeynamo/vscode-rsdk
 Stars: ⭐ 2
 Description: Visual Studio Code extension for Sonic the Hedgehog's decompiled RSDK scripts
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: RSDKModding/vscode-rsdk
 Stars: ⭐ 5
 Description: Visual Studio Code extension for Sonic the Hedgehog's decompiled RSDK scripts
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: RSDKModding/RSDKv5-GameAPI
 Stars: ⭐ 25
 Description: Sonic Mania Modding API
 Language: C++
-Tags: 
+Tags:
 
 Name: RSDKModding/RSDKv2-Decompilation
 Stars: ⭐ 50
 Description: a Decompilation of the 2008 Retro-Sonic Engine Demo of Sonic Nexus
 Language: C++
-Tags: 
+Tags:
 
 Name: RSDKModding/RSDKv4-Script-Decompilation
 Stars: ⭐ 126
 Description: No description available
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: RSDKModding/RSDKv5-Decompilation
 Stars: ⭐ 497
 Description: A complete decompilation of Retro Engine (v5)
 Language: C++
-Tags: 
+Tags:
 
 Name: RSDKModding/RSDKv3-Decompilation
 Stars: ⭐ 653
 Description: A Full Decompilation of Sonic CD (2011) & Retro Engine (v3)
 Language: C++
-Tags: 
+Tags:
 
 Name: RSDKModding/RSDKv4-Decompilation
 Stars: ⭐ 1.1k
 Description: A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4)
 Language: C++
-Tags: 
+Tags:
 
 Name: RSDKModding/Sonic-Mania-Decompilation
 Stars: ⭐ 719
 Description: A complete decompilation of Sonic Mania (2017)
 Language: C
-Tags: 
+Tags:
 
 Name: zaps166/NFSIISE
 Stars: ⭐ 705
 Description: Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol!
 Language: C
-Tags: 
+Tags:
 
 Name: zaps166/NFSIISE-CPP
 Stars: ⭐ 11
 Description: This repository is a ASM->CPP translation of NFSIISE
 Language: C++
-Tags: 
+Tags:
 
 Name: zaps166/NFSIISE-ASM
 Stars: ⭐ 3
 Description: Need For Speed™ II SE - real game, dependency for NFSIISE wrapper
 Language: Assembly
-Tags: 
+Tags:
 
 Name: jdvillal/count_primes
 Stars: ⭐ 18
 Description: No description available
 Language: Assembly
-Tags: 
+Tags:
 
 Name: PretendoNetwork/archival-tools
 Stars: ⭐ 50
 Description: A collection of tools dedicated to archiving several types of data from many Nintendo WiiU and 3DS games
 Language: Python
-Tags: 
+Tags:
 
 Name: PretendoNetwork/account
 Stars: ⭐ 89
@@ -4894,19 +4894,19 @@ Name: PretendoNetwork/SSSL
 Stars: ⭐ 210
 Description: No description available
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: PretendoNetwork/.github
 Stars: ⭐ 909
 Description: Information on the WIP Custom Nintendo WiiU/3DS/2DS server and service replacements
-Language: 
+Language:
 Tags: custom-server; custom-service; custom-services; hacktoberfest; reverse-engineering
 
 Name: PretendoNetwork/Inkay
 Stars: ⭐ 210
 Description: Wii U Pretendo Network patches (Aroma)
 Language: C++
-Tags: 
+Tags:
 
 Name: Clownacy/clownassembler
 Stars: ⭐ 77
@@ -4918,19 +4918,19 @@ Name: jrouwe/RayCastTest
 Stars: ⭐ 14
 Description: Source code + article about efficient ray casting against triangles for games
 Language: C++
-Tags: 
+Tags:
 
 Name: jrouwe/TankArena
 Stars: ⭐ 16
 Description: Split screen tank multiplayer game made in 1997
 Language: C
-Tags: 
+Tags:
 
 Name: jrouwe/SweptEllipsoid
 Stars: ⭐ 23
 Description: This project contains the article "Collision Detection with Swept Spheres and Ellipsoids" by Jorrit Rouwé and source code. An article about collision detection between swept ellipsoids and polygons written in 2003.
 Language: C++
-Tags: 
+Tags:
 
 Name: jrouwe/JoltPhysics.js
 Stars: ⭐ 500
@@ -4942,36 +4942,36 @@ Name: jrouwe/JoltPhysicsHelloWorld
 Stars: ⭐ 44
 Description: Demonstrates how to use CMake to include Jolt Physics in your own project
 Language: C++
-Tags: 
+Tags:
 
 Name: kokoko3k/koko-aio-slang
 Stars: ⭐ 164
 Description: Multi purpose crt shader for retroarch
 Language: Slang
-Tags: 
+Tags:
 
 Name: NVIDIA-Omniverse/PhysX
 Stars: ⭐ 4.4k
 Description: NVIDIA PhysX SDK
 Language: C++
-Tags: 
+Tags:
 
 Name: NVIDIAGameWorks/PhysX
 Stars: ⭐ 3.5k
 Description: NVIDIA PhysX SDK
 Language: C++
-Tags: 
+Tags:
 
 Name: NVIDIAGameWorks/GettingStartedWithRTXRayTracing
 Stars: ⭐ 674
 Description: Getting Started with RTX Ray Tracing
 Language: C++
-Tags: 
+Tags:
 
 Name: NVIDIAGameWorks/rtx-remix
 Stars: ⭐ 1.6k
 Description: Combined repo for the RTX-Remix runtime and toolkit
-Language: 
+Language:
 Tags: nvidia; path-tracing; rtx; rtx-remix
 
 Name: nodejs/node
@@ -5013,8 +5013,8 @@ Tags: cmd; command-line; console; contributions-welcome; good-first-issue
 Name: paddy-exe/Godot-RealTimeCaustics
 Stars: ⭐ 96
 Description: RealTime-ish Caustics in the Godot Game Engine
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: paddy-exe/Godot-3D-Stylized-Water
 Stars: ⭐ 43
@@ -5025,14 +5025,14 @@ Tags: godot; godot-engine; minimalistic; shader; shaders
 Name: paddy-exe/ShaderFunction-Extras
 Stars: ⭐ 114
 Description: An addon with a lot of helpful functions for Godot 4.0 to use in custom written shaders
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: paddy-exe/GodotStylizedSkyShader
 Stars: ⭐ 49
 Description: Stylized Sky Shader in Godot 4
 Language: GDScript
-Tags: 
+Tags:
 
 Name: paddy-exe/GodotVisualShader-Extras
 Stars: ⭐ 202
@@ -5050,7 +5050,7 @@ Name: godotengine/godot-headers
 Stars: ⭐ 396
 Description: Headers for the Godot API supplied by the GDNative module.
 Language: C
-Tags: 
+Tags:
 
 Name: godotengine/godot-cpp-template
 Stars: ⭐ 360
@@ -5062,36 +5062,36 @@ Name: godotengine/godot-csharp-visualstudio
 Stars: ⭐ 272
 Description: Godot C# extension for Visual Studio
 Language: C#
-Tags: 
+Tags:
 
 Name: godotengine/godot-csharp-vscode
 Stars: ⭐ 160
 Description: Debugger and utilities for working with Godot C# projects in VSCode
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: godotengine/godot-visual-script
 Stars: ⭐ 129
 Description: VisualScript as a Godot Engine c++ module
 Language: C++
-Tags: 
+Tags:
 
 Name: godotengine/godot-build-scripts
 Stars: ⭐ 107
 Description: Build scripts used for official Godot Engine builds with <https://github.com/godotengine/build-containers>
 Language: Shell
-Tags: 
+Tags:
 
 Name: chriskempson/base16
 Stars: ⭐ 902
 Description: A Framework for building Themes
-Language: 
+Language:
 Tags: base16; colour-schemes; framework; guidelines; themes
 
 Name: godotengine/godot-syntax-themes
 Stars: ⭐ 481
 Description: Syntax themes for the Godot Engine script editor
-Language: 
+Language:
 Tags: ayu; ayu-mirage; ayu-mirage-theme; ayu-theme; darcula
 
 Name: godotengine/godot-git-plugin
@@ -5104,18 +5104,18 @@ Name: godotengine/godot-blender-exporter
 Stars: ⭐ 1.2k
 Description: Addon for Blender to directly export to a Godot Scene
 Language: Python
-Tags: 
+Tags:
 
 Name: godotengine/tps-demo
 Stars: ⭐ 1.3k
 Description: Godot Third Person Shooter with high quality assets and lighting
 Language: GDScript
-Tags: 
+Tags:
 
 Name: mtdvio/every-programmer-should-know
 Stars: ⭐ 98.2k
 Description: A collection of (mostly) technical things every software developer should know about
-Language: 
+Language:
 Tags: cc-by; collection; computer-science; educational; novice
 
 Name: godotengine/godot-docs
@@ -5127,26 +5127,26 @@ Tags: docs; documentation; game-development; game-engine; gamedev
 Name: godotengine/godot-proposals
 Stars: ⭐ 1.4k
 Description: Godot Improvement Proposals (GIPs)
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: godotengine/godot-cpp
 Stars: ⭐ 2.4k
 Description: C++ bindings for the Godot script API
 Language: C++
-Tags: 
+Tags:
 
 Name: godotengine/godot-demo-projects
 Stars: ⭐ 8.3k
 Description: Demonstration and Template Projects
 Language: GDScript
-Tags: 
+Tags:
 
 Name: curtisjamesholt/EasyBPY
 Stars: ⭐ 452
 Description: A module to simplify the use of the Blender Python API.
 Language: Python
-Tags: 
+Tags:
 
 Name: bnpr/Malt
 Stars: ⭐ 1.1k
@@ -5158,79 +5158,79 @@ Name: gcsmith/Pilotwings64Recomp
 Stars: ⭐ 6
 Description: Static recompilation of Pilotwings 64 (WIP).
 Language: C++
-Tags: 
+Tags:
 
 Name: gcsmith/Pilotwings64Decomp
 Stars: ⭐ 9
 Description: Decompilation of Pilotwings 64 (WIP).
 Language: C
-Tags: 
+Tags:
 
 Name: N64Recomp/N64ModernRuntime
 Stars: ⭐ 149
 Description: Runtime for traditional ports or recompilations of N64 games.
 Language: C++
-Tags: 
+Tags:
 
 Name: Zelda64Recomp/Zelda64Recomp
 Stars: ⭐ 6.9k
 Description: Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)
 Language: C
-Tags: 
+Tags:
 
 Name: N64Recomp/N64Recomp
 Stars: ⭐ 7.7k
 Description: Tool to statically recompile N64 games into native executables
 Language: C++
-Tags: 
+Tags:
 
 Name: Mr-Wiseguy/BKRecompRomhackTool
 Stars: ⭐ 4
 Description: Tool for converting Banjo-Kazooie romhacks into recomp mods
 Language: C++
-Tags: 
+Tags:
 
 Name: Mr-Wiseguy/banjo-tooie
 Stars: ⭐ 115
 Description: WIP Banjo Tooie Decompilation w/ Splat
 Language: C
-Tags: 
+Tags:
 
 Name: inkscape/inkscape
 Stars: ⭐ 3.2k
 Description: Project Website: <https://inkscape.org> - Code Repository: <https://gitlab.com/inkscape/inkscape> - Draw freely. 🖌
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: dtlindsey/bifrost-dl-core
 Stars: ⭐ 76
 Description: bifrost nodes and helper scripts
 Language: Mathematica
-Tags: 
+Tags:
 
 Name: flipacholas/Architecture-of-consoles
 Stars: ⭐ 1.0k
 Description: Technical articles about console architecture
-Language: 
+Language:
 Tags: architecture; articles; computer-architecture; console; cpu
 
 Name: GTAmodding/Community-Plugins
 Stars: ⭐ 5
 Description: Curated List of Community Tools and Plugins
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: GTAmodding/ASI-Loader
 Stars: ⭐ 7
 Description: Silent's ASI Loader. For education purposes only.
 Language: C++
-Tags: 
+Tags:
 
 Name: GTAmodding/intothetimecycle
 Stars: ⭐ 9
 Description: In-game TimeCycle editor for III and VC
 Language: C++
-Tags: 
+Tags:
 
 Name: GTAmodding/gta3script-config
 Stars: ⭐ 11
@@ -5242,37 +5242,37 @@ Name: GTAmodding/FramerateVigilante
 Stars: ⭐ 98
 Description: Framerate Vigilante mission is a reverse engineering based side mission in Grand Theft Auto: San Andreas, in which the player is required to chase down and fix the framerate related issues in the game with unlocked framelimiter.
 Language: C++
-Tags: 
+Tags:
 
 Name: doldecomp/assets
 Stars: ⭐ 3
 Description: Static web assets for doldecomp projects.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: GNOME/gimp
 Stars: ⭐ 6.0k
 Description: Read-only mirror of <https://gitlab.gnome.org/GNOME/gimp>
 Language: C
-Tags: 
+Tags:
 
 Name: Unity-Technologies/NavMeshComponents
 Stars: ⭐ 3.1k
 Description: High Level API Components for Runtime NavMesh Building
 Language: C#
-Tags: 
+Tags:
 
 Name: Unity-Technologies/BoatAttack
 Stars: ⭐ 2.7k
 Description: Demo Project using the Universal RP from Unity3D
 Language: C#
-Tags: 
+Tags:
 
 Name: Unity-Technologies/FPSSample
 Stars: ⭐ 5.1k
 Description: A first person multiplayer shooter example project in Unity
 Language: C#
-Tags: 
+Tags:
 
 Name: Unity-Technologies/EntityComponentSystemSamples
 Stars: ⭐ 8.1k
@@ -5284,7 +5284,7 @@ Name: Unity-Technologies/UnityCsReference
 Stars: ⭐ 12.7k
 Description: Unity C# reference source code.
 Language: C#
-Tags: 
+Tags:
 
 Name: Unity-Technologies/ml-agents
 Stars: ⭐ 19.2k
@@ -5350,19 +5350,19 @@ Name: chocolate-doom/chocpkg
 Stars: ⭐ 18
 Description: Chocolate Doom build scripts
 Language: Shell
-Tags: 
+Tags:
 
 Name: chocolate-doom/research
 Stars: ⭐ 6
 Description: Chocolate Doom research files
 Language: C
-Tags: 
+Tags:
 
 Name: chocolate-doom/tools
 Stars: ⭐ 4
 Description: Small scripts and tools used in Chocolate Doom's development
 Language: Ruby
-Tags: 
+Tags:
 
 Name: chocolate-doom/chocolate-doom
 Stars: ⭐ 2.3k
@@ -5386,49 +5386,49 @@ Name: HarbourMasters/Starship
 Stars: ⭐ 1.7k
 Description: SF64 PC Port
 Language: C
-Tags: 
+Tags:
 
 Name: HarbourMasters/Shipwright
 Stars: ⭐ 4.5k
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: HarbourMasters/SpaghettiKart
 Stars: ⭐ 2.1k
 Description: I have spaghetti, now i just need a kart
 Language: C
-Tags: 
+Tags:
 
 Name: HarbourMasters/Ghostship
 Stars: ⭐ 424
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: HarbourMasters/Torch
 Stars: ⭐ 26
 Description: A generic asset processor for games
 Language: C++
-Tags: 
+Tags:
 
 Name: HarbourMasters/2ship2harkinian
 Stars: ⭐ 1.8k
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: CelestialAmber/nddemo
 Stars: ⭐ 10
 Description: Decompilation of the Peach's Castle Tech Demo
 Language: Assembly
-Tags: 
+Tags:
 
 Name: criticalfault/JavaDragonQuest1
 Stars: ⭐ 14
 Description: Dragon Quest 1 / Dragon Warrior 1 implemented in java 8 using only standard libraries (java 2D, AWT, Swing & Java Sound API) so no external libraries required. Video: <https://youtu.be/EjklKCcPskg>
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: ntsc-rs/ntsc-rs
 Stars: ⭐ 1.6k
@@ -5440,13 +5440,13 @@ Name: martin-lorentzon/clean-blender-addon-template
 Stars: ⭐ 4
 Description: A complete Blender add-on structure that is easily reloadable as changes are made.
 Language: Python
-Tags: 
+Tags:
 
 Name: martin-lorentzon/text-editor-for-development
 Stars: ⭐ 2
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: audacity/audacity
 Stars: ⭐ 16.6k
@@ -5482,19 +5482,19 @@ Name: Eebit/fe11-us
 Stars: ⭐ 11
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: yannicksuter/smstrikers-viewer
 Stars: ⭐ 1
 Description: Cross-platform asset viewer for Super Mario Strikers (GC 2005). Requires legitimate game copy - no assets included. Built with C++, OpenGL, and CMake.
 Language: C++
-Tags: 
+Tags:
 
 Name: yannicksuter/smstrikers-decomp
 Stars: ⭐ 21
 Description: Decompilation of Super Mario Strikers
 Language: C++
-Tags: 
+Tags:
 
 Name: Vatuu/silent-hill-decomp
 Stars: ⭐ 487
@@ -5512,90 +5512,90 @@ Name: mariopartyrd/marioparty8
 Stars: ⭐ 17
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: mariopartyrd/mariopartyDS
 Stars: ⭐ 18
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty7
 Stars: ⭐ 21
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty9
 Stars: ⭐ 14
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty6
 Stars: ⭐ 15
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: mariopartyrd/mariopartylib
 Stars: ⭐ 9
 Description: Common Mario Party engine code used in the Hudson Soft titles.
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty2
 Stars: ⭐ 41
 Description: Mario Party 2 US Decomp
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty
 Stars: ⭐ 62
 Description: Mario Party 1 US Decomp
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty5
 Stars: ⭐ 24
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty3
 Stars: ⭐ 50
 Description: Decompilation of Mario Party 3 for N64
 Language: C
-Tags: 
+Tags:
 
 Name: vibe-slop/mario-party-4-recomp
 Stars: ⭐ 1
 Description: AI Slop recompilation of Mario Party 4
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/dolsdk2001-dec
 Stars: ⭐ 6
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/dolsdk2001
 Stars: ⭐ 24
 Description: A decompilation of the 5-23-2001 version of the Dolphin SDK Libraries.
 Language: C
-Tags: 
+Tags:
 
 Name: nixeagle/nass
 Stars: ⭐ 7
 Description: assembler written in lisp
 Language: Common Lisp
-Tags: 
+Tags:
 
 Name: oliverbenns/john-carmack-plan
 Stars: ⭐ 372
 Description: An archive of John Carmack’s .plan files in readable markdown format
-Language: 
+Language:
 Tags: carmack; doom; doom-2; quake; quake-engine
 
 Name: RPCS3/rpcs3
@@ -5626,7 +5626,7 @@ Name: CookiePLMonster/GXT-Extractor
 Stars: ⭐ 14
 Description: Extractor for GXT files from GTA games
 Language: Python
-Tags: 
+Tags:
 
 Name: cia-foundation/TempleOS
 Stars: ⭐ 4.3k
@@ -5644,7 +5644,7 @@ Name: minexew/Bahamut-mirror
 Stars: ⭐ 7
 Description: SFC/SNES Emulator for TempleOS
 Language: HolyC
-Tags: 
+Tags:
 
 Name: higan-emu/higan
 Stars: ⭐ 1.3k
@@ -5661,14 +5661,14 @@ Tags: emulation; emulator; snes; snes-emulator
 Name: byuu/bsnes
 Stars: ⭐ 12
 Description: bsnes is a Super Nintendo (SNES) emulator focused on performance, features, and ease of use.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: byuu/higan
 Stars: ⭐ 13
 Description: higan is a multi-system emulator focused on accuracy, preservation, and configurability.
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: GraphiteEditor/Graphite
 Stars: ⭐ 24.6k
@@ -5686,13 +5686,13 @@ Name: RenderKit/oidn
 Stars: ⭐ 2.0k
 Description: Intel® Open Image Denoise library
 Language: C++
-Tags: 
+Tags:
 
 Name: z64a/star-rod
 Stars: ⭐ 25
 Description: Tools for editing Paper Mario 64 assets
 Language: Java
-Tags: 
+Tags:
 
 Name: freeCodeCamp/freeCodeCamp
 Stars: ⭐ 437.9k
@@ -5704,7 +5704,7 @@ Name: cleolibrary/NewOpcodes
 Stars: ⭐ 7
 Description: NewOpcodes plugin by DK22Pac
 Language: C++
-Tags: 
+Tags:
 
 Name: DK22Pac/ctw-gxt-tools
 Stars: ⭐ 14
@@ -5716,7 +5716,7 @@ Name: DK22Pac/dffapi
 Stars: ⭐ 8
 Description: read/write library for Grand Theft Auto and Manhunt
 Language: C
-Tags: 
+Tags:
 
 Name: ThirteenAG/Ultimate-ASI-Loader
 Stars: ⭐ 1.8k
@@ -5752,19 +5752,19 @@ Name: qweasdd/manga-colorization
 Stars: ⭐ 26
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: qweasdd/manga-colorization-v2
 Stars: ⭐ 256
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: marijnvdwerf/ultra64
 Stars: ⭐ 1
 Description: Detect N64 library signatures in ROM files
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: DSLitvinov/difference-machine
 Stars: ⭐ 3
@@ -5782,31 +5782,31 @@ Name: ValveSoftware/halflife
 Stars: ⭐ 4.3k
 Description: Half-Life 1 engine based games
 Language: C++
-Tags: 
+Tags:
 
 Name: ValveSoftware/source-sdk-2013
 Stars: ⭐ 9.6k
 Description: The 2013 edition of the Source SDK
 Language: C++
-Tags: 
+Tags:
 
 Name: Techokami/SonicWorldsNext
 Stars: ⭐ 179
 Description: Official development repository for the successor to Sonic Worlds Delta
 Language: GDScript
-Tags: 
+Tags:
 
 Name: pytorch/tutorials
 Stars: ⭐ 9.1k
 Description: PyTorch tutorials.
 Language: Python
-Tags: 
+Tags:
 
 Name: pytorch/examples
 Stars: ⭐ 23.8k
 Description: A set of examples around pytorch in Vision, Text, Reinforcement Learning, etc.
 Language: Python
-Tags: 
+Tags:
 
 Name: pytorch/pytorch
 Stars: ⭐ 98.1k
@@ -5818,43 +5818,43 @@ Name: marijnvdwerf/agent-skills
 Stars: ⭐ 2
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: ekeeke/Genesis-Plus-GX
 Stars: ⭐ 885
 Description: An enhanced port of Genesis Plus - accurate & portable Sega 8/16 bit emulator
 Language: C
-Tags: 
+Tags:
 
 Name: bates64/samurai-programmer
 Stars: ⭐ 3
 Description: How Alex learned programming
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: a2937/RPG-Maker-2000-TO-MV
 Stars: ⭐ 4
 Description: This is a NodeJS designed to import converted RPG Maker 2000/2003 projects into modern RPG Maker MV data files.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: matt-kempster/sm64.sql
 Stars: ⭐ 1
 Description: A reproducible SQL database of Super Mario 64 data.
 Language: Python
-Tags: 
+Tags:
 
 Name: simonlindholm/asm-differ
 Stars: ⭐ 154
 Description: Assembly diff script
 Language: Python
-Tags: 
+Tags:
 
 Name: ethteck/m2ctx
 Stars: ⭐ 13
 Description: mips_to_c context generator
 Language: Python
-Tags: 
+Tags:
 
 Name: matt-kempster/m2c
 Stars: ⭐ 573
@@ -5866,19 +5866,19 @@ Name: ethteck/pokemonstadium
 Stars: ⭐ 40
 Description: Decompilation of Pokemon Stadium
 Language: Assembly
-Tags: 
+Tags:
 
 Name: ethteck/n64decompress
 Stars: ⭐ 14
 Description: Compression / decompression tools for N64 games
 Language: C
-Tags: 
+Tags:
 
 Name: pmret/binutils-papermario
 Stars: ⭐ 6
 Description: GNU Binutils 2.9.1 with patches for building Paper Mario
 Language: C
-Tags: 
+Tags:
 
 Name: bates64/vscode-star-rod
 Stars: ⭐ 10
@@ -5890,7 +5890,7 @@ Name: pmret/gcc-papermario
 Stars: ⭐ 7
 Description: GCC 2.8.1 with patches to support building Paper Mario
 Language: C
-Tags: 
+Tags:
 
 Name: Decompollaborate/rabbitizer
 Stars: ⭐ 176
@@ -5902,13 +5902,13 @@ Name: Decompollaborate/spimdisasm
 Stars: ⭐ 68
 Description: MIPS disassembler
 Language: Python
-Tags: 
+Tags:
 
 Name: ethteck/kh1
 Stars: ⭐ 84
 Description: Decompilation of Kingdom Hearts (PS2)
 Language: C
-Tags: 
+Tags:
 
 Name: decompme/decomp.me
 Stars: ⭐ 552
@@ -5926,7 +5926,7 @@ Name: Sollumz/szio
 Stars: ⭐ 4
 Description: Library for importing and exporting RAGE asset files.
 Language: Python
-Tags: 
+Tags:
 
 Name: Sollumz/Sollumz_RDR
 Stars: ⭐ 15
@@ -5944,18 +5944,18 @@ Name: openai/gpt-oss
 Stars: ⭐ 19.9k
 Description: gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
 Language: Python
-Tags: 
+Tags:
 
 Name: leomaurodesenv/game-datasets
 Stars: ⭐ 1.0k
 Description: :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games
-Language: 
+Language:
 Tags: artificial-intelligence; awesome; awesome-game; awesome-list; data-mining
 
 Name: radek-sprta/awesome-game-remakes
 Stars: ⭐ 1.3k
 Description: Actively maintained open-source game remakes.
-Language: 
+Language:
 Tags: awesome; awesome-list; engine; game; games
 
 Name: OpenRCT2/OpenRCT2
@@ -5967,49 +5967,49 @@ Tags: c-plus-plus; cmake; cpp; discord; game
 Name: stevinz/awesome-game-engine-dev
 Stars: ⭐ 1.3k
 Description: Awesome list of resources for Game Engine Development.
-Language: 
+Language:
 Tags: articles; assets; awesome; awesome-list; computer-graphics
 
 Name: felipefialho/awesome-made-by-brazilians
 Stars: ⭐ 1.8k
 Description: 🇧🇷 A collection of amazing open source projects built by brazilian developers
-Language: 
+Language:
 Tags: awesome; awesome-brazil; awesome-opensource; awesomebrazil; css
 
 Name: 3D-Vision-World/awesome-NeRF-and-3DGS-SLAM
 Stars: ⭐ 1.9k
 Description: A comprehensive list of Implicit Representations, NeRF and 3D Gaussian Splatting papers relating to SLAM/Robotics domain, including papers, videos, codes, and related websites
-Language: 
+Language:
 Tags: 3dgs; awesome; gaussiansplatting; lidar-slam; nerf
 
 Name: typeddjango/awesome-python-typing
 Stars: ⭐ 1.9k
 Description: Collection of awesome Python types, stubs, plugins, and tools to work with them.
-Language: 
+Language:
 Tags: awesome; awesome-list; mypy; mypy-plugins; mypy-stubs
 
 Name: michelpereira/awesome-games-of-coding
 Stars: ⭐ 2.1k
 Description: A curated list of games that can teach you how to learn a programming language.
-Language: 
+Language:
 Tags: awesome; awesome-list; game; guido-van-robot; programming-language
 
 Name: stevemao/awesome-git-addons
 Stars: ⭐ 2.1k
 Description: :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
-Language: 
+Language:
 Tags: add-on; add-ons; addon; addons; awesome
 
 Name: eug/awesome-opengl
 Stars: ⭐ 2.4k
 Description: A curated list of awesome OpenGL libraries, debuggers and resources.
-Language: 
+Language:
 Tags: awesome; awesome-list; computer-graphics; game-development; glsl-editors
 
 Name: michelpereira/awesome-open-source-games
 Stars: ⭐ 2.6k
 Description: Collection of Games that have the source code available on GitHub
-Language: 
+Language:
 Tags: awesome; awesome-list; games; opensource
 
 Name: rekihattori/awesome-programmers
@@ -6021,7 +6021,7 @@ Tags: awesome; best-software-engineers; software-engineers
 Name: johnjago/awesome-free-software
 Stars: ⭐ 2.6k
 Description: Curated list of open-source, free as in freedom software.
-Language: 
+Language:
 Tags: awesome; awesome-list; free-software; gnu; gpl
 
 Name: gmh5225/awesome-game-security
@@ -6033,13 +6033,13 @@ Tags: android; anti; anticheat; antidebug; awesome
 Name: pico-8/awesome-PICO-8
 Stars: ⭐ 3.0k
 Description: A curated list of awesome PICO-8 resources, carts, tools and more
-Language: 
+Language:
 Tags: 8-bit-computer; 8bit; awesome; awesome-list; cartridge
 
 Name: dawdle-deer/awesome-learn-gamedev
 Stars: ⭐ 3.3k
 Description: A curated collection of game development learning resources
-Language: 
+Language:
 Tags: awesome; awesome-list; education; game-development; gamedev
 
 Name: mhxion/awesome-discord-communities
@@ -6057,19 +6057,19 @@ Tags: awesome; graphics-programming; posteffect; shader; shaderlab
 Name: onqtam/awesome-cmake
 Stars: ⭐ 5.4k
 Description: A curated list of awesome CMake resources, scripts, modules and examples.
-Language: 
+Language:
 Tags: awesome; awesome-list; cmake; cmake-examples; cmake-modules
 
 Name: sindresorhus/awesome-chatgpt
 Stars: ⭐ 6.1k
 Description: 🤖 Awesome list for ChatGPT — an artificial intelligence chatbot developed by OpenAI
-Language: 
+Language:
 Tags: ai; artificial-intelligence; awesome; awesome-list; chatgpt
 
 Name: agmmnn/awesome-blender
 Stars: ⭐ 6.4k
 Description: 🪐 A curated list of awesome Blender addons, tools, tutorials; and 3D resources for everyone.
-Language: 
+Language:
 Tags: 3d; 3d-models; awesome; awesome-list; blender
 
 Name: Kristories/awesome-guidelines
@@ -6087,13 +6087,13 @@ Tags: art; awesome; awesome-list; board-games; curated
 Name: dipakkr/A-to-Z-Resources-for-Students
 Stars: ⭐ 21.5k
 Description: ✅ Curated list of resources for developers
-Language: 
+Language:
 Tags: android; awesome; awesome-list; conferences; hackathon
 
 Name: e2b-dev/awesome-ai-agents
 Stars: ⭐ 26.3k
 Description: A list of AI autonomous agents
-Language: 
+Language:
 Tags: agent; ai; artificial-intelligence; autogpt; autonomous-agents
 
 Name: viatsko/awesome-vscode
@@ -6105,25 +6105,25 @@ Tags: awesome; awesome-list; list; visual-studio; visual-studio-code
 Name: tiimgreen/github-cheat-sheet
 Stars: ⭐ 55.6k
 Description: A list of cool features of Git and GitHub.
-Language: 
+Language:
 Tags: awesome; awesome-list; git; github; list
 
 Name: godotengine/awesome-godot
 Stars: ⭐ 9.5k
 Description: A curated list of free/libre plugins, scripts and add-ons for Godot
-Language: 
+Language:
 Tags: awesome; awesome-list; game-development; godot; godot-engine
 
 Name: oz123/awesome-c
 Stars: ⭐ 11.1k
 Description: A curated list of awesome C frameworks, libraries, resources and other shiny things. Inspired by all the other awesome-... projects out there.
-Language: 
+Language:
 Tags: awesome; awesome-list; c; list
 
 Name: eiroca/awesome-list
 Stars: ⭐ 80
 Description: Awesome Lists of retrocomputing resources (6502, Apple 2, Atari, ...)
-Language: 
+Language:
 Tags: 6502; 8080; apple2; atari; awesome
 
 Name: vinta/awesome-python
@@ -6135,13 +6135,13 @@ Tags: awesome; collections; python; python-framework; python-library
 Name: sindresorhus/awesome
 Stars: ⭐ 443.8k
 Description: 😎 Awesome lists about all kinds of interesting topics
-Language: 
+Language:
 Tags: awesome; awesome-list; lists; resources; unicorns
 
 Name: fffaraz/awesome-cpp
 Stars: ⭐ 70.1k
 Description: A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
-Language: 
+Language:
 Tags: awesome; awesome-list; c; c-plus-plus; cpp
 
 Name: papers-we-love/papers-we-love
@@ -6172,121 +6172,121 @@ Name: Sammi-Husky/reltools
 Stars: ⭐ 7
 Description: Tool for disassembling and re-assembling Nintendo Relocatable Module (.rel) files.
 Language: C#
-Tags: 
+Tags:
 
 Name: Sammi-Husky/Syriinge
 Stars: ⭐ 13
 Description: Experimental project for runtime hooking Wii games with C++
 Language: C++
-Tags: 
+Tags:
 
 Name: saturn-xvi/prometheus
 Stars: ⭐ 537
 Description: Research and Reverse-Engineering project of Overwatch!
 Language: C++
-Tags: 
+Tags:
 
 Name: Sammi-Husky/BrawlModules
 Stars: ⭐ 11
 Description: Experimental C++ reimplementation of Super Smash Bros. Brawl module (.rel) files
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Sammi-Husky/open_rvl
 Stars: ⭐ 3
 Description: Decompilation of the RVL SDK
 Language: C
-Tags: 
+Tags:
 
 Name: Sammi-Husky/BrawlHeaders
 Stars: ⭐ 10
 Description: Repository of MWCC compatible header files for Super Smash Bros. Brawl
 Language: C++
-Tags: 
+Tags:
 
 Name: doldecomp/mkdd
 Stars: ⭐ 141
 Description: Decompilation of Mario Kart Double Dash!!
 Language: C++
-Tags: 
+Tags:
 
 Name: encounter/mkw_old
 Stars: ⭐ 19
 Description: A work-in-progress matching decompilation of Mario Kart Wii.
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/kar
 Stars: ⭐ 79
 Description: A decompilation of Kirby Air Ride brought to you by a bunch of clever folks.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: doldecomp/ttyd
 Stars: ⭐ 97
 Description: A work-in-progress matching decompilation of Paper Mario: The Thousand Year Door
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/decomp-training
 Stars: ⭐ 10
 Description: Building a GameCube/Wii executable for analysis
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/dolsdk2004
 Stars: ⭐ 14
 Description: A decompilation of the 4-20-2004 version of the Dolphin SDK Libraries.
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/sadx
 Stars: ⭐ 40
 Description: Sonic Adventure DX
 Language: Python
-Tags: 
+Tags:
 
 Name: doldecomp/dolcp-apr2001
 Stars: ⭐ 6
 Description: A decompilation of the 4-17-2001 version of the Character Pipeline SDK component.
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/gnt4
 Stars: ⭐ 22
 Description: A decompilation of Naruto: Gekitō Ninja Taisen! 4 brought to you by a bunch of clever folks.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: doldecomp/sonicriders
 Stars: ⭐ 28
 Description: A disassembly of Sonic Riders.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: doldecomp/sms
 Stars: ⭐ 230
 Description: A decompilation of Super Mario Sunshine brought to you by a bunch of clever folks.
 Language: C++
-Tags: 
+Tags:
 
 Name: doldecomp/ogws
 Stars: ⭐ 143
 Description: A work-in-progress matching decompilation of Wii Sports
 Language: C
-Tags: 
+Tags:
 
 Name: yunkezengren/colorful_connections
 Stars: ⭐ 7
 Description: Blender 彩色渐变流动节点边框和连线(Rainbow Noodles & Borders),增强节点编辑体验, Blender超级技术交流社 多位群有共同完成.
 Language: Python
-Tags: 
+Tags:
 
 Name: yunkezengren/node-note
 Stars: ⭐ 1
 Description: Powerful Blender node notes with text and images/强大的Blender节点图文笔记工具
 Language: Python
-Tags: 
+Tags:
 
 Name: SomeRandoLameo/Re-Craft-3DS
 Stars: ⭐ 21
@@ -6304,25 +6304,25 @@ Name: HackerN64/HackerOoT
 Stars: ⭐ 85
 Description: A Zelda: Ocarina of Time decompilation repo based on zeldaret/oot that aims to provide a flexible, easy-to-use base for creating romhacks
 Language: C
-Tags: 
+Tags:
 
 Name: HackerN64/F3DEX3
 Stars: ⭐ 137
 Description: Modern microcode for N64 romhacks. Will make you want to finally ditch HLE.
 Language: C
-Tags: 
+Tags:
 
 Name: HackerN64/HackerSM64
 Stars: ⭐ 483
 Description: A Super Mario 64 decompilation repo based on CrashOveride95/ultrasm64 that aims to provide a flexible, easy-to-use base for creating romhacks.
 Language: C
-Tags: 
+Tags:
 
 Name: ennuo/SlMod
 Stars: ⭐ 5
 Description: Various utilities for handling files from Sonic & All-Stars Racing Transformed.
 Language: C#
-Tags: 
+Tags:
 
 Name: Psycrow101/GIMP-hl-sprite-plugin
 Stars: ⭐ 17
@@ -6334,7 +6334,7 @@ Name: WeaselOnaStick/map-data-editor
 Stars: ⭐ 10
 Description: Edit SHAR map data like road networks, fences, paths, locators and level Tree
 Language: Python
-Tags: 
+Tags:
 
 Name: mrglaster/S2GConverter
 Stars: ⭐ 23
@@ -6358,31 +6358,31 @@ Name: NaufalFajri/gta_dat_camera
 Stars: ⭐ 5
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: expenses/hyperwfc
 Stars: ⭐ 2
 Description: A very, very fast 2D/3D grid Wave Function Collapse solver
 Language: Rust
-Tags: 
+Tags:
 
 Name: RootCubed/nsmbw-symbols
 Stars: ⭐ 2
 Description: Collection of NSMBW symbols, hosted at <https://rootcubed.dev/nsmbw-symbols>
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: NSMBW-Community/NSMBW-Decomp
 Stars: ⭐ 92
 Description: A decompilation of New Super Mario Bros. Wii
 Language: C
-Tags: 
+Tags:
 
 Name: blender/gitea
 Stars: ⭐ 16
 Description: Git with a cup of tea, painless self-hosted git service
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: go-gitea/gitea
 Stars: ⭐ 54.2k
@@ -6394,7 +6394,7 @@ Name: petermost/Sourcetrail
 Stars: ⭐ 676
 Description: Sourcetrail - free and open-source interactive source explorer
 Language: C++
-Tags: 
+Tags:
 
 Name: numpy/numpy
 Stars: ⭐ 31.6k
@@ -6412,7 +6412,7 @@ Name: python/peps
 Stars: ⭐ 4.9k
 Description: Python Enhancement Proposals
 Language: reStructuredText
-Tags: 
+Tags:
 
 Name: python/typeshed
 Stars: ⭐ 5.0k
@@ -6430,37 +6430,37 @@ Name: python/cpython
 Stars: ⭐ 71.9k
 Description: The Python programming language
 Language: Python
-Tags: 
+Tags:
 
 Name: 3DWCommunity/3dcomp
 Stars: ⭐ 36
 Description: A decompilation effort for Super Mario 3D World + Bowser's Fury
 Language: C++
-Tags: 
+Tags:
 
 Name: Moddimation/rso2elf
 Stars: ⭐ 1
 Description: Rewrite of elf2rso to do rso2elf instead.
 Language: C++
-Tags: 
+Tags:
 
 Name: Moddimation/KinokoDecomp-S
 Stars: ⭐ 1
 Description: Decompilation of Captain Toad: Treasure Tracker for the Nintendo Switch (1.3.0)
 Language: C++
-Tags: 
+Tags:
 
 Name: Moddimation/Yasiki
 Stars: ⭐ 14
 Description: Decompilation of Luigi's Mansion (GameCube, 2001)
 Language: C
-Tags: 
+Tags:
 
 Name: Moddimation/smo3ds
 Stars: ⭐ 17
 Description: A Remake of Super Mario Odyssey for the 3DS
 Language: C#
-Tags: 
+Tags:
 
 Name: Radfordhound/HedgeLib
 Stars: ⭐ 117
@@ -6472,13 +6472,13 @@ Name: al1brn/geonodes
 Stars: ⭐ 129
 Description: Create Blender geometry nodes with python script
 Language: Python
-Tags: 
+Tags:
 
 Name: BradyAJohnston/nodebpy
 Stars: ⭐ 25
 Description: Build Blender node trees with code.
 Language: Python
-Tags: 
+Tags:
 
 Name: Psycrow101/Blender-3D-SH-Dma-plugin
 Stars: ⭐ 7
@@ -6496,7 +6496,7 @@ Name: RPGHacker/asar
 Stars: ⭐ 241
 Description: (Now) official repository of the SNES assembler Asar, originally created by Alcaro
 Language: C++
-Tags: 
+Tags:
 
 Name: DizTools/DiztinGUIsh
 Stars: ⭐ 326
@@ -6508,13 +6508,13 @@ Name: IsoFrieze/SMWDisX
 Stars: ⭐ 161
 Description: SMW Disassembly X
 Language: Assembly
-Tags: 
+Tags:
 
 Name: snesrev/sm
 Stars: ⭐ 522
 Description: early version
 Language: C
-Tags: 
+Tags:
 
 Name: halo-re/halo
 Stars: ⭐ 286
@@ -6526,7 +6526,7 @@ Name: snesrev/zelda3
 Stars: ⭐ 4.6k
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: lhsazevedo/tbg-decomp
 Stars: ⭐ 31
@@ -6550,19 +6550,19 @@ Name: kaspermeerts/supermarioland
 Stars: ⭐ 63
 Description: Super Mario Land disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Vashy777/metroid2
 Stars: ⭐ 18
 Description: Decomp of Metroid 2 For the original Gameboy.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Herringway/ebbinex
 Stars: ⭐ 14
 Description: Earthbound Binary Extractor
 Language: D
-Tags: 
+Tags:
 
 Name: Herringway/ebsrc
 Stars: ⭐ 171
@@ -6580,7 +6580,7 @@ Name: Xeeynamo/ff7-decomp
 Stars: ⭐ 63
 Description: Matching decomp of Final Fantasy VII for PlayStation 1
 Language: C
-Tags: 
+Tags:
 
 Name: OpenDriver2/REDRIVER2
 Stars: ⭐ 1.2k
@@ -6591,14 +6591,14 @@ Tags: decompilation; decompile; disassemble; driver2; game
 Name: Owen-Splat/las-decomp
 Stars: ⭐ 3
 Description: Decompilation of Link's Awakening Switch (2019 remake) for Nintendo Switch
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: zeldaret/st
 Stars: ⭐ 19
 Description: Decompilation of The Legend of Zelda: Spirit Tracks
 Language: C++
-Tags: 
+Tags:
 
 Name: pret/pokered
 Stars: ⭐ 4.6k
@@ -6610,31 +6610,31 @@ Name: SMGCommunity/Syati
 Stars: ⭐ 7
 Description: Custom code framework for Super Mario Galaxy 2.
 Language: C++
-Tags: 
+Tags:
 
 Name: Treeki/Kamek
 Stars: ⭐ 90
 Description: a nice code injection engine for Wii games
 Language: C#
-Tags: 
+Tags:
 
 Name: SMGCommunity/Garigari
 Stars: ⭐ 38
 Description: A decompilation effort for Super Mario Galaxy 2.
 Language: C++
-Tags: 
+Tags:
 
 Name: archshift/ctr-elf
 Stars: ⭐ 41
 Description: Converts a 3DS program's EXEFS to an (IDA-loadable) ELF
 Language: Linker Script
-Tags: 
+Tags:
 
 Name: NWPlayer123/ctr-elf2
 Stars: ⭐ 38
 Description: Rewrite of ctr-elf to convert 3DS code.bin to .elf
 Language: Python
-Tags: 
+Tags:
 
 Name: 3dsdecomp/RedPepper
 Stars: ⭐ 96
@@ -6645,62 +6645,62 @@ Tags: decompilation; mario
 Name: CharlotteCross1998/awesome-game-decompilations
 Stars: ⭐ 286
 Description: A curated list of awesome game decompilations
-Language: 
+Language:
 Tags: awesome; awesome-list; awesome-lists; curated-list; decompilation
 
 Name: SMGCommunity/Petari
 Stars: ⭐ 727
 Description: Super Mario Galaxy 1 decompilation.
 Language: C++
-Tags: 
+Tags:
 
 Name: ThePlayerRolo/LegoCloneWarsWii
 Stars: ⭐ 9
 Description: A decompilation of Lego Star Wars III: The Clone Wars on Wii brought to you by a bunch of clever folks.
 Language: C
-Tags: 
+Tags:
 
 Name: Joschuka/Project-G1M
 Stars: ⭐ 83
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: Nazar-Okruzhko/NinjaRipper-RIP-to-OBJ
 Stars: ⭐ 3
 Description: NinjaRipper 1.7.1 RIP to OBJ Multi file converter
 Language: Python
-Tags: 
+Tags:
 
 Name: Nazar-Okruzhko/RenderDoc-OBJ-to-CSV
 Stars: ⭐ 1
 Description: RenderDoc OBJ to CSV Multi file converter
 Language: Python
-Tags: 
+Tags:
 
 Name: Nazar-Okruzhko/OBJ-Texture-Mapper
 Stars: ⭐ 1
 Description: Simple and very efficient texture adder/applier for .OBJ models
 Language: Python
-Tags: 
+Tags:
 
 Name: Nazar-Okruzhko/RenderDoc-CSV-to-OBJ
 Stars: ⭐ 5
 Description: RenderDoc CSV to OBJ Multi file converter
 Language: Python
-Tags: 
+Tags:
 
 Name: fcying/compiledb-go
 Stars: ⭐ 76
 Description: Tool for generating Clang's JSON Compilation Database files for make-based build systems.
 Language: Go
-Tags: 
+Tags:
 
 Name: HighwayFrogs/frogger-psx
 Stars: ⭐ 51
 Description: A compileable setup of Frogger 1997 for the Sony PlayStation. A perfect byte-match to the retail version
 Language: C
-Tags: 
+Tags:
 
 Name: fgsfdsfgs/quakepsx
 Stars: ⭐ 44
@@ -6712,79 +6712,79 @@ Name: lab313ru/ghidra_psx_ldr
 Stars: ⭐ 299
 Description: Sony Playstation PSX executables loader for GHIDRA
 Language: Java
-Tags: 
+Tags:
 
 Name: Hydr8gon/sodium64
 Stars: ⭐ 302
 Description: A SNES emulator for the N64, written in assembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: Immorpher/MIDI-64nicator
 Stars: ⭐ 5
 Description: A tool to automatically format MIDIs for Doom 64 EX which are also compatible with ports such as Doom 64 Remaster, Retribution, and DZDoom.
 Language: MATLAB
-Tags: 
+Tags:
 
 Name: BodbDearg/PsyDoom
 Stars: ⭐ 505
 Description: A backport of PSX Doom to PC
 Language: C++
-Tags: 
+Tags:
 
 Name: krikzz/doom-68k
 Stars: ⭐ 53
 Description: Doom port for Genesis
 Language: C++
-Tags: 
+Tags:
 
 Name: ps2dev/ps2sdk
 Stars: ⭐ 1.1k
 Description: Homebrew PS2 SDK
 Language: C
-Tags: 
+Tags:
 
 Name: Erick194/D64TOOL
 Stars: ⭐ 7
 Description: Tool for Doom 64 N64
 Language: C++
-Tags: 
+Tags:
 
 Name: Erick194/DoomBuilderPSX
 Stars: ⭐ 18
 Description: Doom builder modified to create maps for PsxDoom
 Language: C#
-Tags: 
+Tags:
 
 Name: roeming/mssb-dtk
 Stars: ⭐ 10
 Description: A decompilation of Mario Superstar Baseball using dtk
 Language: C
-Tags: 
+Tags:
 
 Name: Erick194/PSXDOOM-RE
 Stars: ⭐ 154
 Description: Psx Doom Reverse Engineering By [GEC]
 Language: C
-Tags: 
+Tags:
 
 Name: Erick194/DoomRPG-RE
 Stars: ⭐ 131
 Description: Doom RPG Reverse Engineering By [GEC]
 Language: C
-Tags: 
+Tags:
 
 Name: Erick194/DOOM64-RE
 Stars: ⭐ 228
 Description: Doom 64 Reverse Engineering By [GEC]
 Language: C
-Tags: 
+Tags:
 
 Name: JacquesLucke/animation_nodes_manual
 Stars: ⭐ 55
 Description: Official documentation repository for the Animation Nodes Project.
 Language: HTML
-Tags: 
+Tags:
 
 Name: BradyAJohnston/MolecularNodes
 Stars: ⭐ 1.2k
@@ -6796,13 +6796,13 @@ Name: nortikin/sverchok
 Stars: ⭐ 2.4k
 Description: Sverchok
 Language: Python
-Tags: 
+Tags:
 
 Name: davidm494/blender_addons
 Stars: ⭐ 4
 Description: Collection of blender addons
 Language: Python
-Tags: 
+Tags:
 
 Name: Sollumz/Sollumz
 Stars: ⭐ 569
@@ -6820,31 +6820,31 @@ Name: harpoonlobotomy/harpoonlobotomy.github.io
 Stars: ⭐ 1
 Description: Everything I've learned about BG3 files, assets, shaders, Blender importing and material recreation.
 Language: Python
-Tags: 
+Tags:
 
 Name: harpoonlobotomy/geometrynodes
 Stars: ⭐ 2
 Description: Preset Geometry Nodes Addon for Blender
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: harpoonlobotomy/blender-API-helper
 Stars: ⭐ 1
 Description: A helper to convert scripts across different versions of the Blender API
 Language: HTML
-Tags: 
+Tags:
 
 Name: harpoonlobotomy/GR2_importer_for_blender_5
 Stars: ⭐ 1
 Description: An addon for Blender 5.0 for importing GR2/DAE models that doesn't rely on OpenCOLLADA.
 Language: C#
-Tags: 
+Tags:
 
 Name: martin-lorentzon/learn-bpy
 Stars: ⭐ 2
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: gbdev/rgbobj
 Stars: ⭐ 7
@@ -6879,7 +6879,7 @@ Tags: emulator; game-boy; hacktoberfest; homebrew; homebrew-hub
 Name: gbdev/awesome-gbdev
 Stars: ⭐ 4.4k
 Description: A curated list of Game Boy development resources such as tools, docs, emulators, related projects and open-source ROMs.
-Language: 
+Language:
 Tags: assembler; awesome; awesome-list; cartridge; dmg
 
 Name: gbdev/rgbds
@@ -6898,55 +6898,55 @@ Name: felixjones/gba-plusplus
 Stars: ⭐ 72
 Description: C++ library for writing Game Boy Advance apps and games
 Language: C++
-Tags: 
+Tags:
 
 Name: doomhack/GbaWadUtil
 Stars: ⭐ 15
 Description: Utility for converting a Doom IWAD into a format for GBA Doom.
 Language: C++
-Tags: 
+Tags:
 
 Name: n64decomp/qemu-irix
 Stars: ⭐ 100
 Description: adding Irix (and, to a lesser extent, Solaris) userland emulation to QEMU
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/banjo-kazooie
 Stars: ⭐ 618
 Description: A decompilation of Banjo Kazooie. (MIRROR of <https://gitlab.com/banjo.decomp/banjo-kazooie>)
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/007
 Stars: ⭐ 506
 Description: A decompilation of Goldeneye 007 brought to you by a bunch of clever folks. (MIRROR of <https://gitlab.com/kholdfuzion/goldeneye_src>)
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/perfect_dark
 Stars: ⭐ 783
 Description: A decompilation of Perfect Dark. (MIRROR of <https://gitlab.com/ryandwyer/perfect-dark>)
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/ido
 Stars: ⭐ 36
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/ido5.3_cc
 Stars: ⭐ 18
 Description: Binary package for the Iris Development Option 5.3 C compiler.
 Language: C++
-Tags: 
+Tags:
 
 Name: doomhack/GBADoom
 Stars: ⭐ 267
 Description: A port of prBoom to the Nintendo GBA.
 Language: C
-Tags: 
+Tags:
 
 Name: projectPiki/pikmin
 Stars: ⭐ 195
@@ -6958,13 +6958,13 @@ Name: MonsterDruide1/ArduinoTAS
 Stars: ⭐ 28
 Description: This project should emulate a controller with the Arduino and play TAS on the Nintendo Switch.
 Language: C
-Tags: 
+Tags:
 
 Name: MonsterDruide1/OdysseyHeaders
 Stars: ⭐ 12
 Description: Collection of headers of Super Mario Odyssey automatically generated from OdysseyDecomp, mainly to be used in mods.
 Language: C++
-Tags: 
+Tags:
 
 Name: AIGODLIKE/ComfyUI-BlenderAI-node
 Stars: ⭐ 1.4k
@@ -6999,20 +6999,20 @@ Tags: 3d-graphics; blender; blender-addon; gpu-computing; luxcorerender
 Name: RandalLinden/ACCESS
 Stars: ⭐ 41
 Description: ACCESS Amiga Development Toolchain for NES, SNES, SuperFX
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: RandalLinden/DOOM-FX
 Stars: ⭐ 1.2k
 Description: Doom/FX for Super Nintendo with SuperFX GSU2A
 Language: Assembly
-Tags: 
+Tags:
 
 Name: panreyes/godotfest25_rawrlab_slides
 Stars: ⭐ 5
 Description: Slides used in Pablo Navarro's talk about porting & publishing small Godot games on Nintendo Switch
 Language: GDScript
-Tags: 
+Tags:
 
 Name: NationalSecurityAgency/ghidra
 Stars: ⭐ 65.5k
@@ -7024,7 +7024,7 @@ Name: sm64pc/sm64ex
 Stars: ⭐ 1.8k
 Description: Fork of <https://github.com/sm64-port/sm64-port> with additional features.
 Language: C
-Tags: 
+Tags:
 
 Name: rizsotto/Bear
 Stars: ⭐ 6.2k
@@ -7042,25 +7042,25 @@ Name: Gerstmann-Bradley/Bradley-Presets-Add-on
 Stars: ⭐ 61
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: snailspeed3/mkw
 Stars: ⭐ 379
 Description: Decompilation of Mario Kart Wii
 Language: C
-Tags: 
+Tags:
 
 Name: Gerstmann-Bradley/GN-Mograph-Presets-Manual
 Stars: ⭐ 1
 Description: No description available
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Gerstmann-Bradley/Mograph-Presets-of-Geometry-Nodes
 Stars: ⭐ 138
 Description: No description available
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: DarklightGames/io_scene_psk_psa
 Stars: ⭐ 577
@@ -7072,31 +7072,31 @@ Name: roblabla/ghidra-ci
 Stars: ⭐ 41
 Description: Nightly builds of NSA's Ghidra
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: RootCubed/ghidra-ci
 Stars: ⭐ 10
 Description: Nightly builds of RootCubed's Ghidra
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: doldecomp/melee
 Stars: ⭐ 831
 Description: A decompilation of Super Smash Bros Melee brought to you by a bunch of clever folks.
 Language: C
-Tags: 
+Tags:
 
 Name: doldecomp/brawl
 Stars: ⭐ 50
 Description: A work-in-progress matching decompilation of Super Smash Bros. Brawl
 Language: C++
-Tags: 
+Tags:
 
 Name: Bforartists/Manual
 Stars: ⭐ 20
 Description: The Bforartists Manual
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Bforartists/Bforartists
 Stars: ⭐ 712
@@ -7108,7 +7108,7 @@ Name: JacquesLucke/gcov-viewer
 Stars: ⭐ 36
 Description: Show code coverage data generated with gcov in Visual Studio code.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: carson-katri/geometry-script
 Stars: ⭐ 319
@@ -7126,7 +7126,7 @@ Name: WannesMalfait/Blender-Add-ons
 Stars: ⭐ 115
 Description: This contains multiple free to use add-ons for blender
 Language: Python
-Tags: 
+Tags:
 
 Name: Leonardo-Pike-Excell/node-arrange
 Stars: ⭐ 20
@@ -7138,7 +7138,7 @@ Name: nutti/AstarAlgorithm
 Stars: ⭐ 2
 Description: A* algorithm with various language.
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: nutti/DeepLearning-In-Blender
 Stars: ⭐ 10
@@ -7150,43 +7150,43 @@ Name: id-Software/DOOM-3-BFG
 Stars: ⭐ 5.3k
 Description: Doom 3 BFG Edition
 Language: C++
-Tags: 
+Tags:
 
 Name: id-Software/Quake-2
 Stars: ⭐ 3.2k
 Description: Quake 2 GPL Source Release
 Language: C
-Tags: 
+Tags:
 
 Name: id-Software/Quake-III-Arena
 Stars: ⭐ 7.9k
 Description: Quake III Arena GPL Source Release
 Language: C
-Tags: 
+Tags:
 
 Name: id-Software/DOOM-3
 Stars: ⭐ 3.5k
 Description: Doom 3 GPL source release
 Language: C++
-Tags: 
+Tags:
 
 Name: id-Software/wolf3d
 Stars: ⭐ 2.5k
 Description: The original open source release of Wolfenstein 3D
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: id-Software/Quake
 Stars: ⭐ 5.7k
 Description: Quake GPL Source Release
 Language: C
-Tags: 
+Tags:
 
 Name: id-Software/DOOM
 Stars: ⭐ 18.2k
 Description: DOOM Open Source Release
 Language: C++
-Tags: 
+Tags:
 
 Name: Naxela/The_Lightmapper
 Stars: ⭐ 791
@@ -7198,55 +7198,55 @@ Name: lordloki/EasyOnline
 Stars: ⭐ 5
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: IzaZed/bricky-nodes
 Stars: ⭐ 5
 Description: Node wrappers for UPBGE's logic bricks to make them easier to organize
 Language: Python
-Tags: 
+Tags:
 
 Name: rsandor/StackAllocator
 Stars: ⭐ 1
 Description: Basic stack allocator written in C++
 Language: C++
-Tags: 
+Tags:
 
 Name: rsandor/rsandor.github.io
 Stars: ⭐ 1
 Description: My Professional Resume, GHP Style
 Language: CSS
-Tags: 
+Tags:
 
 Name: rsandor/NES-Breakout
 Stars: ⭐ 19
 Description: An implementation of the classic game "Breakout" written for the NES in 100% pure 6502 Assembly.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: rsandor/Medieval-Village
 Stars: ⭐ 2
 Description: A middle ages village simulator
 Language: CoffeeScript
-Tags: 
+Tags:
 
 Name: rsandor/decay
 Stars: ⭐ 1
 Description: NES Music & Sound Engine
 Language: Assembly
-Tags: 
+Tags:
 
 Name: rsandor/6502asm-tmbundle
 Stars: ⭐ 2
 Description: A TextMate bundle for 6502 Assembly (DASM syntax)
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: Nessphoro/sublimeassembly
 Stars: ⭐ 109
 Description: Provides actually decent code highlighting for x86-64 assembly in Sublime Text
 Language: Python
-Tags: 
+Tags:
 
 Name: mikomikotaishi/c.tmbundle
 Stars: ⭐ 2
@@ -7258,7 +7258,7 @@ Name: godotengine/godot-vscode-plugin
 Stars: ⭐ 2.0k
 Description: Godot development tools for VSCode
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: TheAlgorithms/Python
 Stars: ⭐ 218.4k
@@ -7269,7 +7269,7 @@ Tags: algorithm; algorithm-competitions; algorithms-implemented; algos; communit
 Name: IRCSS/Procedural-Chinese-Landscape-Painting-Blender-3D
 Stars: ⭐ 76
 Description: Series of geometry nodes creating a chinese landscape painting, the mountains are created with Vornoi noise in Geometry noise
-Language: 
+Language:
 Tags: art; blender; chinese; landscape; painting
 
 Name: thomalex0/unigine-geometry-nodes
@@ -7288,91 +7288,91 @@ Name: mozilla/sccache
 Stars: ⭐ 7.1k
 Description: Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cloud storage options, or alternatively, in local storage.
 Language: Rust
-Tags: 
+Tags:
 
 Name: ninja-build/ninja
 Stars: ⭐ 12.7k
 Description: a small build system with a focus on speed
 Language: C++
-Tags: 
+Tags:
 
 Name: yunkezengren/Blender-addons-Node-Utilities
 Stars: ⭐ 20
 Description: Blender addon: 命名属性列表-节点对齐-几何节点耗时
 Language: Python
-Tags: 
+Tags:
 
 Name: yunkezengren/Blender-geometry-node-time.
 Stars: ⭐ 2
 Description: blender addon: Optimize the display of total time spent on geometric nodes(blender插件:优化几何节点总耗时显示方式).
 Language: Python
-Tags: 
+Tags:
 
 Name: yunkezengren/Blender-Node-Count
 Stars: ⭐ 2
 Description: Blender addon: detailed statistics on the number of Blender nodes(节点数量详细统计).
 Language: Python
-Tags: 
+Tags:
 
 Name: yunkezengren/learn_git
 Stars: ⭐ 1
 Description: learn git
 Language: Python
-Tags: 
+Tags:
 
 Name: yunkezengren/node_pie
 Stars: ⭐ 1
 Description: A blender addon that adds a pie menu for adding new nodes to the node editor quickly
 Language: Python
-Tags: 
+Tags:
 
 Name: yunkezengren/Group-input-helper
 Stars: ⭐ 1
 Description: Blender addon: 快速添加拆分合并移动组输入节点-快速添加输入输出接口
 Language: Python
-Tags: 
+Tags:
 
 Name: encounter/decomp.dev
 Stars: ⭐ 43
 Description: Decompilation progress website & GitHub bot
 Language: Rust
-Tags: 
+Tags:
 
 Name: FIX94/fixNES
 Stars: ⭐ 41
 Description: Yet Another NES Emulator
 Language: C
-Tags: 
+Tags:
 
 Name: AxioDL/jbus
 Stars: ⭐ 3
 Description: JoyBus server library for use with GameBoy Advance emulators
 Language: C++
-Tags: 
+Tags:
 
 Name: AxioDL/kabufuda
 Stars: ⭐ 3
 Description: Virtual Gamecube CARD API
 Language: C++
-Tags: 
+Tags:
 
 Name: AxioDL/libjpeg-turbo
 Stars: ⭐ 1
 Description: Fork of libjpeg-turbo; modified to decode Nintendo THP video frames directly
 Language: C
-Tags: 
+Tags:
 
 Name: AxioDL/musyx
 Stars: ⭐ 10
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: AxioDL/zeus
 Stars: ⭐ 1
 Description: Optimized geometry and math classes
 Language: C++
-Tags: 
+Tags:
 
 Name: gabime/spdlog
 Stars: ⭐ 28.4k
@@ -7384,7 +7384,7 @@ Name: AxioDL/nod
 Stars: ⭐ 19
 Description: Nintendo Optical Disc traversal and generation
 Language: C
-Tags: 
+Tags:
 
 Name: AxioDL/metaforce
 Stars: ⭐ 662
@@ -7420,49 +7420,49 @@ Name: zeldaret/oot-gc
 Stars: ⭐ 133
 Description: Decompilation of the Gamecube Emulator for Ocarina of Time (JP-CE)
 Language: C
-Tags: 
+Tags:
 
 Name: krimtonz/gzinject
 Stars: ⭐ 26
 Description: Injector for gz
 Language: C
-Tags: 
+Tags:
 
 Name: simonlindholm/decomp-permuter
 Stars: ⭐ 185
 Description: Randomly permute C files to better match a target binary
 Language: Python
-Tags: 
+Tags:
 
 Name: zeldaret/oot-vc
 Stars: ⭐ 84
 Description: Decompilation of the Wii Virtual Console Emulator for Ocarina of Time (JP)
 Language: C
-Tags: 
+Tags:
 
 Name: open-ead/NintendoSDK-NEX
 Stars: ⭐ 3
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: open-ead/nx-decomp-tools
 Stars: ⭐ 25
 Description: No description available
 Language: Rust
-Tags: 
+Tags:
 
 Name: open-ead/nx-decomp-tools-binaries
 Stars: ⭐ 5
 Description: No description available
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: open-ead/botw-decomp-www
 Stars: ⭐ 10
 Description: Website for the Breath of the Wild decompilation project
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: open-ead/nnheaders
 Stars: ⭐ 40
@@ -7498,7 +7498,7 @@ Name: dexyfex/CodeWalker
 Stars: ⭐ 673
 Description: No description available
 Language: C#
-Tags: 
+Tags:
 
 Name: Psycrow101/Blender-3D-RW-Anm-plugin
 Stars: ⭐ 41
@@ -7509,8 +7509,8 @@ Tags: animation; blender; blender-addon; renderware; sonic-the-hedgehog
 Name: PiOverFour/NodeToPython
 Stars: ⭐ 1
 Description: Convert Blender node groups to a Python add-on
-Language: 
-Tags: 
+Language:
+Tags:
 
 Name: soopercool101/BrawlCrate
 Stars: ⭐ 185
@@ -7522,7 +7522,7 @@ Name: 3b1b/3Blue1Brown.com
 Stars: ⭐ 640
 Description: No description available
 Language: MDX
-Tags: 
+Tags:
 
 Name: CGCookie/retopoflow
 Stars: ⭐ 3.0k
@@ -7540,13 +7540,13 @@ Name: JacquesLucke/core_debug_tools_for_blender
 Stars: ⭐ 6
 Description: No description available
 Language: Python
-Tags: 
+Tags:
 
 Name: JacquesLucke/blender_vscode
 Stars: ⭐ 704
 Description: Visual Studio Code extension for Blender development.
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: JacquesLucke/animation_nodes
 Stars: ⭐ 2.4k
@@ -7582,13 +7582,13 @@ Name: UPBGE/upbge.github.io
 Stars: ⭐ 15
 Description: Official UPBGE Website
 Language: JavaScript
-Tags: 
+Tags:
 
 Name: UPBGE/uplogic
 Stars: ⭐ 10
 Description: This package contains the code necessary to run logic nodes alongside a wide array of utility functions and classes.
 Language: Python
-Tags: 
+Tags:
 
 Name: UPBGE/UPBGE-logicnodes
 Stars: ⭐ 56
@@ -7600,19 +7600,19 @@ Name: ActualMandM/HedgeDllMods
 Stars: ⭐ 2
 Description: My DLL mods for Hedgehog Engine games
 Language: C++
-Tags: 
+Tags:
 
 Name: blueskythlikesclouds/DllMods
 Stars: ⭐ 27
 Description: My DLL mods for various games
 Language: C++
-Tags: 
+Tags:
 
 Name: hyperbx/Code-Mods
 Stars: ⭐ 10
 Description: A repository containing code mods for various software
 Language: C++
-Tags: 
+Tags:
 
 Name: DarioSamo/libgens-sonicglvl
 Stars: ⭐ 67
@@ -7624,25 +7624,25 @@ Name: hedge-dev/XenosRecomp
 Stars: ⭐ 471
 Description: A tool for converting Xbox 360 shaders to HLSL.
 Language: C++
-Tags: 
+Tags:
 
 Name: hedge-dev/XenonRecomp
 Stars: ⭐ 6.3k
 Description: A tool for recompiling Xbox 360 games to native executables.
 Language: C++
-Tags: 
+Tags:
 
 Name: hedge-dev/UnleashedRecomp
 Stars: ⭐ 4.7k
 Description: An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.
 Language: C++
-Tags: 
+Tags:
 
 Name: MonsterDruide1/OdysseyDecomp
 Stars: ⭐ 269
 Description: Decompilation of Super Mario Odyssey for all versions.
 Language: C++
-Tags: 
+Tags:
 
 Name: bean-mhm/flim
 Stars: ⭐ 54
@@ -7660,7 +7660,7 @@ Name: p2r3/bf16
 Stars: ⭐ 167
 Description: Visual Brainfuck game runtime
 Language: C
-Tags: 
+Tags:
 
 Name: UPBGE/upbge
 Stars: ⭐ 1.7k
@@ -7684,13 +7684,13 @@ Name: blank63/j3dview
 Stars: ⭐ 14
 Description: View BMD/BDL files
 Language: Python
-Tags: 
+Tags:
 
 Name: Gumball2415/bisqwit-example-nes-ntsc
 Stars: ⭐ 2
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: gianlucag/mos6502
 Stars: ⭐ 348
@@ -7702,7 +7702,7 @@ Name: Psycrow101/io_scene_gta_ifp
 Stars: ⭐ 44
 Description: Import and export GTA 3/VC/SA animations (.ifp) into Blender 3D
 Language: Python
-Tags: 
+Tags:
 
 Name: Parik27/DragonFF
 Stars: ⭐ 480
@@ -7713,14 +7713,14 @@ Tags: addon; blender; dff; gta
 Name: Setnour6/Super-Mario-RPG-The-Seven-Sages
 Stars: ⭐ 5
 Description: The collected files from Super Mario RPG - The Seven Sages, a Super Mario RPG Fangame. This is placed on GitHub for withholding until ICU Gigasoft returns, unless permitted to stay active here. Two versions of the game, vanilla and extended edition, and three saved data files are included in this repository.
-Language: 
+Language:
 Tags: fangame; mario; mario-game; rpg
 
 Name: DonaldHays/rgbds-vscode
 Stars: ⭐ 78
 Description: Visual Studio Code language extension for RGBDS GBZ80 Assembly
 Language: TypeScript
-Tags: 
+Tags:
 
 Name: github-linguist/linguist
 Stars: ⭐ 13.4k
@@ -7732,7 +7732,7 @@ Name: threecreepio/smb-disassembly
 Stars: ⭐ 20
 Description: ca65 version of doppelgangers fantastic smb1 disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: jeff-hykin/better-cpp-syntax
 Stars: ⭐ 175
@@ -7744,7 +7744,7 @@ Name: jefftranter/6502
 Stars: ⭐ 336
 Description: Code for the 6502 microprocessor, mostly for the Replica 1 computer.
 Language: Assembly
-Tags: 
+Tags:
 
 Name: gbdk-2020/gbdk-2020
 Stars: ⭐ 2.2k
@@ -7756,19 +7756,19 @@ Name: dctucker/gb-tetris
 Stars: ⭐ 5
 Description: Game Boy Tetris disassembly
 Language: Assembly
-Tags: 
+Tags:
 
 Name: brianhuffman/drmario
 Stars: ⭐ 11
 Description: Disassembly of Dr. Mario NES game.
 Language: Makefile
-Tags: 
+Tags:
 
 Name: blender/blender-addons-contrib
 Stars: ⭐ 97
 Description: This is an official read-only mirror.
 Language: Python
-Tags: 
+Tags:
 
 Name: nutti/fake-bpy-module
 Stars: ⭐ 1.7k
@@ -7804,7 +7804,7 @@ Name: FoxdieTeam/mgs_reversing
 Stars: ⭐ 670
 Description: Metal Gear Solid PSX reimpl repo
 Language: C
-Tags: 
+Tags:
 
 Name: jrouwe/JoltPhysics
 Stars: ⭐ 9.8k
@@ -7822,31 +7822,31 @@ Name: VetriTheRetri/ssb-decomp-re
 Stars: ⭐ 87
 Description: A smashin' decompilation of the original Super Smash Bros. for the Nintendo 64.
 Language: C
-Tags: 
+Tags:
 
 Name: mariopartyrd/marioparty4
 Stars: ⭐ 626
 Description: No description available
 Language: C
-Tags: 
+Tags:
 
 Name: dpjudas/SurrealEngine
 Stars: ⭐ 1.0k
 Description: Unreal Engine 1 Reimplementation
 Language: C++
-Tags: 
+Tags:
 
 Name: blender/blender-addons
 Stars: ⭐ 386
 Description: This is an official read-only mirror.
 Language: Python
-Tags: 
+Tags:
 
 Name: blender/blender-dev-tools
 Stars: ⭐ 83
 Description: This is an official read-only mirror.
 Language: Python
-Tags: 
+Tags:
 
 Name: blender/cycles
 Stars: ⭐ 556
@@ -7858,13 +7858,13 @@ Name: twhl-community/HalfLife.UnifiedSdk.MapDecompiler
 Stars: ⭐ 83
 Description: Cross-platform Half-Life 1 map decompiler
 Language: C#
-Tags: 
+Tags:
 
 Name: twhl-community/halflife-unified-sdk
 Stars: ⭐ 170
 Description: Half-Life Updated SDK with Opposing Force and Blue Shift merged in, along with other improvements. Check README.md for more information.
 Language: C++
-Tags: 
+Tags:
 
 Name: twhl-community/halflife-bs-updated
 Stars: ⭐ 34
@@ -7912,7 +7912,7 @@ Name: CookiePLMonster/ModUtils
 Stars: ⭐ 66
 Description: Modding utils used in most of my projects. Mostly for internal use, but feel free to make use of those!
 Language: C++
-Tags: 
+Tags:
 
 Name: CookiePLMonster/SilentPatch
 Stars: ⭐ 877
@@ -7936,25 +7936,25 @@ Name: n64decomp/sdk-tools
 Stars: ⭐ 141
 Description: Decompilation of the Nintendo 64 SDK developer tools
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/libreultra
 Stars: ⭐ 176
 Description: A matching decompilation of libultra by a couple of clever folks.
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/mk64
 Stars: ⭐ 1.2k
 Description: A speedy Mario Kart 64 decompilation, brought to you by the cousin of a tame racing driver.
 Language: C
-Tags: 
+Tags:
 
 Name: n64decomp/sm64
 Stars: ⭐ 8.5k
 Description: A Super Mario 64 decompilation, brought to you by a bunch of clever folks.
 Language: C
-Tags: 
+Tags:
 
 Name: encounter/objdiff
 Stars: ⭐ 433
@@ -7966,55 +7966,55 @@ Name: zeldaret/ss
 Stars: ⭐ 102
 Description: Decompilation of The Legend of Zelda: Skyward Sword
 Language: C++
-Tags: 
+Tags:
 
 Name: zeldaret/Z64Utils
 Stars: ⭐ 22
 Description: Asset viewer for the Zelda64 Engine
 Language: C#
-Tags: 
+Tags:
 
 Name: zeldaret/3ds_sdk
 Stars: ⭐ 11
 Description: No description available
 Language: C++
-Tags: 
+Tags:
 
 Name: zeldaret/ph
 Stars: ⭐ 67
 Description: Decompilation of The Legend of Zelda: Phantom Hourglass
 Language: C++
-Tags: 
+Tags:
 
 Name: zeldaret/oot3d
 Stars: ⭐ 64
 Description: Decompilation of The Legend of Zelda: Ocarina of Time 3D
 Language: C++
-Tags: 
+Tags:
 
 Name: zeldaret/af
 Stars: ⭐ 268
 Description: Decompilation of Animal Forest
 Language: C
-Tags: 
+Tags:
 
 Name: zeldaret/tww
 Stars: ⭐ 617
 Description: Decompilation of The Legend of Zelda: The Wind Waker
 Language: C++
-Tags: 
+Tags:
 
 Name: zeldaret/tmc
 Stars: ⭐ 758
 Description: Decompilation of The Legend of Zelda: The Minish Cap (USA/JP/EU)
 Language: C
-Tags: 
+Tags:
 
 Name: zeldaret/tp
 Stars: ⭐ 1.6k
 Description: Decompilation of The Legend of Zelda: Twilight Princess
 Language: C++
-Tags: 
+Tags:
 
 Name: zeldaret/mm
 Stars: ⭐ 1.6k
@@ -8032,7 +8032,7 @@ Name: zeldaret/oot
 Stars: ⭐ 5.3k
 Description: Decompilation of The Legend of Zelda: Ocarina of Time
 Language: C
-Tags: 
+Tags:
 
 Name: blender/blender
 Stars: ⭐ 17.7k

@@ -2,10 +2,10 @@
     "workbench.editorAssociations": {
         "*.copilotmd": "vscode.markdown.preview.editor",
         "{hexdiff}:/**/*.*": "hexEditor.hexedit",
-        "*.md": "markdownEditorOptimized.editor",
-        "*.markdown": "markdownEditorOptimized.editor",
-        "*.mdx": "markdownEditorOptimized.editor",
-        "*.mdc": "markdownEditorOptimized.editor",
+        "*.md": "default",
+        "*.markdown": "default",
+        "*.mdx": "default",
+        "*.mdc": "default",
         "git:/**/*.md": "default",
         "git:/**/*.markdown": "default",
         "git:/**/*.mdx": "default",
@@ -21,8 +21,6 @@
         "chat-editing-text-model:**/*.md": "default",
         "chat-editing-text-model:**/*.markdown": "default",
         "chat-editing-text-model:**/*.mdx": "default",
-        "chat-editing-text-model:**/*.mdc": "default",
-        "\\c:\\Users\\apilo\\Documents\\all_my_github_stars\\scripts\\Convert-JoinedRepoStarsToStructured.ps1": "default",
-        "/c:/Users/apilo/Documents/all_my_github_stars/scripts/Convert-JoinedRepoStarsToStructured.ps1": "default"
+        "chat-editing-text-model:**/*.mdc": "default"
     }
 }
