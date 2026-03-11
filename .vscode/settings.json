@@ -21,6 +21,9 @@
         "chat-editing-text-model:**/*.md": "default",
         "chat-editing-text-model:**/*.markdown": "default",
         "chat-editing-text-model:**/*.mdx": "default",
-        "chat-editing-text-model:**/*.mdc": "default"
-    }
+        "chat-editing-text-model:**/*.mdc": "default",
+        "\\c:\\Users\\apilo\\Documents\\all_my_github_stars\\scripts\\Convert-JoinedRepoStarsToStructured.ps1": "default",
+        "/c:/Users/apilo/Documents/all_my_github_stars/scripts/Convert-JoinedRepoStarsToStructured.ps1": "default"
+    },
+    "markdownEditorOptimized.useAsDefault": false
 }
